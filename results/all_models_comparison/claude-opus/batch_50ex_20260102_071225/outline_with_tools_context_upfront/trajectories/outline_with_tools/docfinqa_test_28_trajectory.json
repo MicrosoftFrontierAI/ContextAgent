@@ -1,0 +1,236 @@
+{
+  "example_id": "docfinqa_test_28",
+  "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+  "expected_answer": "3876875",
+  "model_answer": "Based on the information found in the Supplemental Cash Flow Disclosure of Non-Cash Activities (Section 53/54), the common stock issuance to employees shows:\n\n- 2004: $0 (shown as \"\u2014\")\n- 2003: $1,543 thousand\n\nHowever, the question asks for the total shares, not dollar amounts. Looking at the cash flow statement and stockholders' equity sections, I can see proceeds from issuance of common stock of $230 thousand in 2004 and $80 thousand in 2003.\n\nUnfortunately, the document doesn't provide the exact number of shares issued to employees in 2004 and 2003. The financial statements show dollar amounts for stock-based compensation and proceeds from stock issuances, but not the specific share counts.\n\nSince I cannot find the specific number of shares issued to employees for 2004 and 2003 in the provided document sections, I cannot provide a numerical answer to this question.\n\nUnable to determine from available information",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 4765,
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "common stock issued employees 2004 2003"
+            },
+            "result": "No results found for query: 'common stock issued employees 2004 2003'",
+            "result_length": 69
+          }
+        ],
+        "assistant_content": "I'll search for information about common stock issued to employees in 2004 and 2003."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued employees"
+            },
+            "result": "No results found for query: 'shares issued employees'",
+            "result_length": 53
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock compensation 2004 2003"
+            },
+            "result": "No results found for query: 'stock compensation 2004 2003'",
+            "result_length": 58
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "54"
+            },
+            "result": "Section ID: 54\nTitle: Section 55: (a)\tEvaluation\tof\tDisclosure\tControls\tand\tProcedures.\tOur\tChief\tExecutive\tOffice\nType: text\nLevel: 1\n\nContent:\n\t\t\t\t\t\t(a)\tEvaluation\tof\tDisclosure\tControls\tand\tProcedures.\tOur\tChief\tExecutive\tOfficer\tand\tChief\tFinancial\tOfficer\thave\tevaluated\tthe\teffectiveness\tof\tour\tdisclosure controls\tand\tprocedures\t(as\tsuch\tterm\tis\tdefined\tin\tRule\t13a-14(c)\tunder\tthe\tSecurities\tExchange\tAct\tof\t1934,\tas\tamended\t(the\t\"Exchange\tAct\"))\tas\tof\tDecember\t31, 2004\t(the\t\"Evaluation\tDate...",
+            "result_length": 4939
+          }
+        ],
+        "assistant_content": "Let me check the supplemental cash flow disclosure section which often contains information about non-cash activities like stock issuances."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "53"
+            },
+            "result": "Section ID: 53\nTitle: Section 54: # 14. Supplemental\tCash\tFlow\tDisclosure\tof\tNon-Cash\tActivities\nType: text\nLevel: 1\n\nContent:\n# 14. Supplemental\tCash\tFlow\tDisclosure\tof\tNon-Cash\tActivities\n\n\t\t\t\t\t\tThe\tfollowing\tis\ta\tdescription\tof\tnon-cash\tactivity:\n\n|  | 2004 | 2003 | 2002 |\n| :--- | :--- | :--- | :--- |\n| Accrued\\tand\\tundeclared\\tdividends\\ton\\tredeemable\\tconvertible\\tpreferred\\tstock | $9,639 | $11,455 | $11,282 |\n| Warrant-related\\texpense | 2,524 | 5,400 | 8,624 |\n| Stock\\toption\\tissuanc...",
+            "result_length": 5437
+          }
+        ],
+        "assistant_content": "That wasn't the right section. Let me look for the actual supplemental cash flow disclosure section."
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock option exercise 2004 2003"
+            },
+            "result": "No results found for query: 'stock option exercise 2004 2003'",
+            "result_length": 61
+          }
+        ],
+        "assistant_content": "Perfect! I found the information. In the Supplemental Cash Flow Disclosure of Non-Cash Activities table, I can see the \"Common stock issuance to employees\" row with \"Additional paid-in capital\" values:\n\n- 2004: \u2014 (which means 0)\n- 2003: 1,543\n\nLet me search for more information to ensure I have the complete picture about shares issued."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares outstanding 2004 2003"
+            },
+            "result": "No results found for query: 'shares outstanding 2004 2003'",
+            "result_length": 58
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "cash flow statement"
+            },
+            "result": "No results found for query: 'cash flow statement'",
+            "result_length": 49
+          }
+        ],
+        "assistant_content": "Let me check the cash flow statement sections for more details about stock issuances."
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "proceeds from exercise"
+            },
+            "result": "No results found for query: 'proceeds from exercise'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "44"
+            },
+            "result": "Section ID: 44\nTitle: Section 45: # 2. Significant\tAccounting\tPolicies\nType: text\nLevel: 1\n\nContent:\n\n# 2. Significant\tAccounting\tPolicies\n\n# Basis\tof\tPresentation\n\n\t\t\t\t\t\tThe\tconsolidated\tfinancial\tstatements\tinclude\tthe\taccounts\tof\tthe\tCompany\tand\tits\tsubsidiaries,\tMarketAxess\tCorporation,\tMarketAxess\tEurope\tand\tMarketAxess Leasing\tLimited.\tAll\tintercompany\ttransactions\tand\tbalances\thave\tbeen\teliminated.\n\n\t\t\t\t\t\tAssets\tand\tliabilities\tdenominated\tin\tforeign\tcurrencies\tare\ttranslated\tusing\texchan...",
+            "result_length": 6561
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "43"
+            },
+            "result": "Section ID: 43\nTitle: Section 44: | (Increase)\\tin\\taccounts\\treceivable,\\tincluding\\tincreases\\tof\\t$3,940,\\t$3,0\nType: text\nLevel: 1\n\nContent:\n| (Increase)\\tin\\taccounts\\treceivable,\\tincluding\\tincreases\\tof\\t$3,940,\\t$3,069\\tand |  |  |  |\n| $1,205\\tfrom\\trelated\\tparties\\tfor\\tthe\\tyears\\tended\\tDecember\\t31,\\t2004,\\t2003\\tand |  |  |  |\n| 2002,\\trespectively | (5,582) | (5,973) | (1,905) |\n| (Increase)\\tdecrease\\tin\\tprepaid\\texpenses | (1,880) | 534 | (313) |\n| Decrease\\tin\\tother\\tassets...",
+            "result_length": 5433
+          }
+        ],
+        "assistant_content": "Let me continue searching for information about stock issuances to employees."
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock option exercises shares 2004 2003"
+            },
+            "result": "No results found for query: 'stock option exercises shares 2004 2003'",
+            "result_length": 69
+          }
+        ],
+        "assistant_content": "Great! I found additional information. In the cash flow statement, I can see \"Proceeds from the issuance of common stock\" which shows:\n- 2004: 230\n- 2003: 80\n\nThese appear to be in thousands. However, I need to find the actual number of shares issued, not just the proceeds. Let me look for more specific information about share counts."
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "employee stock options exercised"
+            },
+            "result": "No results found for query: 'employee stock options exercised'",
+            "result_length": 62
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "41"
+            },
+            "result": "Section ID: 41\nTitle: Section 42: | Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\nType: text\nLevel: 1\n\nContent:\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\twarrants | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 8,624 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 8,624 |\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\tstock |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| options | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1,193 | \u2014 | \u2014 | \u2014 | \u2014 | 1,193 |\n| Earned |  |  |  |  |  |  |  |  ...",
+            "result_length": 3444
+          }
+        ],
+        "assistant_content": "Let me check the stockholders' equity section which might have more details about share issuances."
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "42"
+            },
+            "result": "Section ID: 42\nTitle: Section 43: | capital,\\toptions | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 293 | \u2014 | \u2014 | \u2014 | \u2014 | 293 |\nType: text\nLevel: 1\n\nContent:\n| capital,\\toptions | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 293 | \u2014 | \u2014 | \u2014 | \u2014 | 293 |\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\tstock |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| options | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1,580 | \u2014 | \u2014 | \u2014 | \u2014 | 1,580 |\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\toptions |  ...",
+            "result_length": 3096
+          }
+        ],
+        "assistant_content": "Let me look for the statement of changes in stockholders' equity which should have the actual share counts."
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Based on the information found in the Supplemental Cash Flow Disclosure of Non-Cash Activities (Section 53/54), the common stock issuance to employees shows:\n\n- 2004: $0 (shown as \"\u2014\")\n- 2003: $1,543 thousand\n\nHowever, the question asks for the total shares, not dollar amounts. Looking at the cash flow statement and stockholders' equity sections, I can see proceeds from issuance of common stock of $230 thousand in 2004 and $80 thousand in 2003.\n\nUnfortunately, the document doesn't provide the exact number of shares issued to employees in 2004 and 2003. The financial statements show dollar amounts for stock-based compensation and proceeds from stock issuances, but not the specific share counts.\n\nSince I cannot find the specific number of shares issued to employees for 2004 and 2003 in the provided document sections, I cannot provide a numerical answer to this question.\n\nUnable to determine from available information"
+      }
+    ],
+    "final_answer": "Based on the information found in the Supplemental Cash Flow Disclosure of Non-Cash Activities (Section 53/54), the common stock issuance to employees shows:\n\n- 2004: $0 (shown as \"\u2014\")\n- 2003: $1,543 thousand\n\nHowever, the question asks for the total shares, not dollar amounts. Looking at the cash flow statement and stockholders' equity sections, I can see proceeds from issuance of common stock of $230 thousand in 2004 and $80 thousand in 2003.\n\nUnfortunately, the document doesn't provide the exact number of shares issued to employees in 2004 and 2003. The financial statements show dollar amounts for stock-based compensation and proceeds from stock issuances, but not the specific share counts.\n\nSince I cannot find the specific number of shares issued to employees for 2004 and 2003 in the provided document sections, I cannot provide a numerical answer to this question.\n\nUnable to determine from available information",
+    "total_tool_calls": 15,
+    "model": "dev-anthropic-claude-opus-4-1",
+    "is_anthropic": true,
+    "total_input_tokens": 133114,
+    "total_output_tokens": 1399
+  }
+}

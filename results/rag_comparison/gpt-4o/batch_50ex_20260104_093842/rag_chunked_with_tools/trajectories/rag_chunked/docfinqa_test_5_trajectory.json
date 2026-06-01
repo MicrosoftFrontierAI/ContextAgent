@@ -1,0 +1,242 @@
+{
+  "example_id": "docfinqa_test_5",
+  "question": "what percent of total recourse debt is current?",
+  "expected_answer": "10%",
+  "model_answer": "0%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 8436,
+    "question": "what percent of total recourse debt is current?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "recourse debt",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 1185,\n    \"snippet\": \"...te\\toption\\tagreements\\tin\\tan\\taggregate\\tnotional\\tprincipal\\tamount\\tof\\tapproximately\\t$4.3\\tbillion\\ton\\tnon-recourse debt\\toutstanding\\tat\\tDecember\\t31,\\t2010.\\tThe\\tswap\\tagreements\\teconomically\\tchange\\tthe\\tvariable\\tinterest\\trat...\"\n  }\n]",
+            "result_length": 298
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current recourse debt'",
+            "result_length": 44
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "recourse debt",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 1185,\n    \"snippet\": \"...te\\toption\\tagreements\\tin\\tan\\taggregate\\tnotional\\tprincipal\\tamount\\tof\\tapproximately\\t$4.3\\tbillion\\ton\\tnon-recourse debt\\toutstanding\\tat\\tDecember\\t31,\\t2010.\\tThe\\tswap\\tagreements\\teconomically\\tchange\\tthe\\tvariable\\tinterest\\trat...\"\n  }\n]",
+            "result_length": 298
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "total recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'total recourse debt'",
+            "result_length": 42
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current debt'",
+            "result_length": 35
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of debt'",
+            "result_length": 46
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of recourse debt'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of total debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of total debt'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of long-term debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of long-term debt'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of long term recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of long term recourse debt'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of long term debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of long term debt'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of long term recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of long term recourse debt'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of long term recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of long term recourse debt'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of long term recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of long term recourse debt'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "current portion of long term recourse debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'current portion of long term recourse debt'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "0%"
+      }
+    ],
+    "final_answer": "0%",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 59986,
+    "total_output_tokens": 371
+  }
+}

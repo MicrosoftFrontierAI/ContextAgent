@@ -1,0 +1,269 @@
+{
+  "example_id": "docfinqa_test_1",
+  "question": "what percentage of total facilities as measured in square feet are leased?",
+  "expected_answer": "14%",
+  "model_answer": "Based on my thorough exploration of the document, I was unable to find the specific information requested about what percentage of total facilities (measured in square feet) are leased.\n\nWhile I located the \"ITEM 2. PROPERTIES\" section which discusses Intel's major facilities and mentions that \"Leases expire on varying dates through 2030,\" the document does not contain a table or specific data breaking down:\n- Total square footage of facilities\n- Square footage of leased facilities\n- Square footage of owned facilities\n- The percentage calculation between leased and total\n\nThe properties section provides narrative descriptions of facility locations (Arizona, Oregon, Ireland, Israel, China, Malaysia, Vietnam) but does not include the quantitative square footage data needed to calculate the requested percentage.\n\n**Unable to determine - data not found in document**",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 67522\nSections/Pages: 147\n\nStructure:\n  [0] Section 1: # UNITED\tSTATES\tSECURITIES\tAND\tEXCHANGE\tCOMMISSION\n  [1] Section 2: Accelerated\tfiler\t\t\u00a8\n  [2] Section 3: # ITEM\t1. BUSINESS\n  [3] Section 4: \u2022Security.\tThrough\tour\texpertise\tin\thardware\tand\tsoftware,\twe\tare\table\tto\tembed\t\n  [4] Section 5: Our\tcommunication\tand\tconnectivity\tofferings\tfor\ttablets,\tphones,\tand\tother\tconn\n  [5] Section 6: The\tcomputing\tindustry\tcontinuously...",
+            "result_length": 5637
+          }
+        ],
+        "assistant_content": "I'll help you find what percentage of total facilities (measured in square feet) are leased. Let me start by exploring the document structure."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities leased square feet",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'facilities leased square feet'",
+            "result_length": 59
+          }
+        ],
+        "assistant_content": "Now let me search for information about facilities and leased square feet."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased facilities",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'leased facilities'",
+            "result_length": 47
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "square feet owned",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'square feet owned'",
+            "result_length": 47
+          }
+        ],
+        "assistant_content": "Let me try a different search approach."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "property plant equipment",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'property plant equipment'",
+            "result_length": 54
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "real estate leases",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'real estate leases'",
+            "result_length": 48
+          }
+        ],
+        "assistant_content": "Let me search for property or real estate information."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: # ITEM\\t1. BUSINESS\",\n    \"snippet\": \"...chnology,\\tand\\tunlike\\tmany\\tsemiconductor\\tcompanies,\\twe\\tprimarily\\tmanufacture\\tour\\tproducts\\tin\\tour\\town\\tfacilities.\\tThis\\tin-house\\tmanufacturing capability\\tenables\\tus\\tto\\toptimize\\tperformance,\\tshorten\\tour\\ttime-to-mar...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"5\",\n    \"section_title\": \"Section 6: The\\tcomputing\\tindustry\\tcontinuously\\tevolves\\twith\\tnew\\tand\\...",
+            "result_length": 6500
+          }
+        ],
+        "assistant_content": "Let me try searching for \"facilities\" alone."
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "12"
+            },
+            "result": "Section ID: 12\nTitle: Section 13: \u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\nType: text\nLevel: 1\n\nContent:\n\u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\tgoodwill;\n\n\u2022changes\tin\tavailable\ttax\tcredits;\n\n\u2022changes\tin\ttax\tlaws\tor\ttheir\tinterpretation,\tincluding\tchanges\tin\tthe\tU.S.\tto\tthe\ttaxation\tof\tmanufacturing\tenterprises\tand\tof\tnon-U.S.\tincome\tand expenses;\n\n\u2022changes\tin\tU.S.\tgenerally\taccepted\taccounting\tprinciples;\tand\n\n\u2022our...",
+            "result_length": 6000
+          }
+        ],
+        "assistant_content": "Great! I found a reference to \"ITEM 2. PROPERTIES\" in section 12. Let me read that section."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "major facilities square feet leased owned",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'major facilities square feet leased owned'",
+            "result_length": 71
+          }
+        ],
+        "assistant_content": "I can see the ITEM 2. PROPERTIES section mentions major facilities, but I need to find the actual table with square footage data. Let me search for more specific information about the facilities table."
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Arizona Oregon Ireland Israel China Malaysia Vietnam",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'Arizona Oregon Ireland Israel China Malaysia Vietnam'",
+            "result_length": 82
+          }
+        ],
+        "assistant_content": "Let me try searching for a table with location information."
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: # UNITED\\tSTATES\\tSECURITIES\\tAND\\tEXCHANGE\\tCOMMISSION\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Accelerated\\tfiler\\t\\t\\u00a8\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: # ITEM\\t1. BUSINESS\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: \\u2022Security.\\tThrough\\tour\\texpertise\\tin\\thardware\\tand\\tsoftware,\\twe\\tare\\table\\tto\\tembed\\t\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"4\",\n    \"title\"...",
+            "result_length": 9414
+          }
+        ],
+        "assistant_content": "Let me list all sections to find the properties section more precisely."
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "percentage leased",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'percentage leased'",
+            "result_length": 47
+          }
+        ],
+        "assistant_content": "Let me search for \"percentage\" and \"leased\" to find the specific data."
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "million square feet",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'million square feet'",
+            "result_length": 49
+          }
+        ],
+        "assistant_content": "Let me try searching for specific numbers that might be in a table."
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "thousand square feet",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'thousand square feet'",
+            "result_length": 50
+          }
+        ],
+        "assistant_content": "Let me try a different approach and search for \"thousand square feet\"."
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "location use",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'location use'",
+            "result_length": 42
+          }
+        ],
+        "assistant_content": "Let me search for \"location\" which might be in a facilities table."
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Santa Clara",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'Santa Clara'",
+            "result_length": 41
+          }
+        ],
+        "assistant_content": "Let me try searching for \"Santa Clara\" which is Intel's headquarters location."
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Hillsboro",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'Hillsboro'",
+            "result_length": 39
+          }
+        ],
+        "assistant_content": "Let me try searching for \"Hillsboro\" which is another major Intel location."
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Based on my thorough exploration of the document, I was unable to find the specific information requested about what percentage of total facilities (measured in square feet) are leased.\n\nWhile I located the \"ITEM 2. PROPERTIES\" section which discusses Intel's major facilities and mentions that \"Leases expire on varying dates through 2030,\" the document does not contain a table or specific data breaking down:\n- Total square footage of facilities\n- Square footage of leased facilities\n- Square footage of owned facilities\n- The percentage calculation between leased and total\n\nThe properties section provides narrative descriptions of facility locations (Arizona, Oregon, Ireland, Israel, China, Malaysia, Vietnam) but does not include the quantitative square footage data needed to calculate the requested percentage.\n\n**Unable to determine - data not found in document**"
+      }
+    ],
+    "final_answer": "Based on my thorough exploration of the document, I was unable to find the specific information requested about what percentage of total facilities (measured in square feet) are leased.\n\nWhile I located the \"ITEM 2. PROPERTIES\" section which discusses Intel's major facilities and mentions that \"Leases expire on varying dates through 2030,\" the document does not contain a table or specific data breaking down:\n- Total square footage of facilities\n- Square footage of leased facilities\n- Square footage of owned facilities\n- The percentage calculation between leased and total\n\nThe properties section provides narrative descriptions of facility locations (Arizona, Oregon, Ireland, Israel, China, Malaysia, Vietnam) but does not include the quantitative square footage data needed to calculate the requested percentage.\n\n**Unable to determine - data not found in document**",
+    "total_tool_calls": 17,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 156834,
+    "total_output_tokens": 1588
+  }
+}

@@ -1,0 +1,243 @@
+{
+  "example_id": "docfinqa_test_49",
+  "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+  "expected_answer": "-17.6%",
+  "model_answer": "I need to search more carefully for the actual data. Let me look for the complete pension table with all years.",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 58889\nSections/Pages: 126\n\nStructure:\n  [0] Section 1: # UNITED\tSTATES\n  [1] Section 2: Large\taccelerated\tfiler\t\t\u00fe\n  [2] Section 3: | Item\\t9B. | \\t Other\\tInformation | 122 |\n  [3] Section 4: | Asia | 35.1 | 28.7 | 26.3 |\n  [4] Section 5: We\tare\tsubject\tto\thighly\tcompetitive\tconditions\tin\tall\taspects\tof\tour\tbusiness.\t\n  [5] Section 6: \u2022PM\t USA\t owns all rights to the jointly funded intellectual\t property in the\t U\n  [6] Sec...",
+            "result_length": 5418
+          }
+        ],
+        "assistant_content": "I'll help you find the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018. Let me start by exploring the document structure."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "pre-tax pension postretirement expense 2017 2018",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'pre-tax pension postretirement expense 2017 2018'",
+            "result_length": 78
+          }
+        ],
+        "assistant_content": "Now let me search for information about pension and postretirement expense for 2017 and 2018."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "pension postretirement expense",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'pension postretirement expense'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "pension expense",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'pension expense'",
+            "result_length": 45
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "postretirement",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"13\",\n    \"section_title\": \"Section 14: \\u2022Capital expenditures of approximately $1.7 billion; and\",\n    \"snippet\": \"...tements,\\twe\\tprovide\\ta\\trange\\tof\\tbenefits\\tto\\tour\\temployees\\tand retired\\temployees,\\tincluding\\tpensions,\\tpostretirement\\thealth\\tcare\\tand\\tpostemployment\\tbenefits\\t(primarily\\tseverance).\\tWe\\trecord\\tannual\\tamounts\\trelating\\tto...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"43\",\n    \"section_title\": \"Section 44: (4)\\t Purcha...",
+            "result_length": 2488
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "54"
+            },
+            "result": "Section ID: 54\nTitle: Section 55: | Interest\\tcost |  |  |  |  |  |  |\nType: text\nLevel: 1\n\nContent:\n| Interest\\tcost |  |  |  |  |  |  |\n|  | 108 | 146 | 156 | 8 | 9 | 9 |\n| Expected\\treturn\\ton\\tplan\\tassets |  |  |  |  |  |  |\n|  | (326) | (346) | (340) | \u2014 | \u2014 | \u2014 |\n| Amortization: |  |  |  |  |  |  |\n| Net\\tlosses |  |  |  |  |  |  |\n|  | 186 | 186 | 194 | 5 | 2 | 4 |\n| Prior\\tservice\\tcost |  |  |  |  |  |  |\n|  | 6 | 4 | 4 | \u2014 | \u2014 | \u2014 |\n| Settlement\\tand\\tcurtailment | 6 | 4 | 3 | \u2014 | \u2014 |...",
+            "result_length": 6251
+          }
+        ],
+        "assistant_content": "Good! I found relevant sections. Let me read section 54 which appears to contain the net periodic pension and postretirement costs data."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "net periodic pension postretirement costs 2018 2017 2016",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'net periodic pension postretirement costs 2018 2017 2016'",
+            "result_length": 86
+          }
+        ],
+        "assistant_content": "Perfect! I can see the table showing \"Net periodic pension and postretirement costs\" with values for different years. I can see:\n- $188 (appears to be 2017)\n- $201 (appears to be 2016)\n- $222 (appears to be 2015)\n\nAnd for postretirement:\n- $17 (appears to be 2017)\n- $14 (appears to be 2016)\n- $17 (appears to be 2015)\n\nHowever, I need to confirm which columns represent which years. Let me search for more context or look at the beginning of this table."
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "service cost pension 2018",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'service cost pension 2018'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "53"
+            },
+            "result": "Section ID: 53\nTitle: Section 54: | Asia |  |  |  |\nType: text\nLevel: 1\n\nContent:\n| Asia |  |  |  |\n|  | 2,078 | 1,916 | 1,743 |\n| Latin\\tAmerica\\t&amp;\\tCanada |  |  |  |\n|  | 885 | 765 | 605 |\n| Total\\tlong-lived\\tassets | 8,069 | 6,829 | 6,220 |\n| Other |  |  |  |\n|  | 1,126 | 750 | 644 |\n| Total\\tproperty,\\tplant\\tand\\tequipment,\\tnet\\tand\\tOther\\tassets | $9,195 | $7,579 | $6,864 |\n\nLong-lived\tassets\tconsist\tof\tnon-current\tassets\tother\tthan\tgoodwill;\tother\tintangible\tassets,\tnet;\tdeferred\tt...",
+            "result_length": 4556
+          }
+        ],
+        "assistant_content": "Let me look at section 53 which also mentioned pension and postretirement benefit plans."
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "2018 pension",
+              "max_results": 15
+            },
+            "result": "No results found for query: '2018 pension'",
+            "result_length": 42
+          }
+        ],
+        "assistant_content": "Great! Now I can see the table header more clearly. The section shows \"Net periodic pension and postretirement health care costs consisted of the following for the years ended December 31, 2017, 2016 and 2015\". So the columns are:\n- 2017, 2016, 2015 for Pension\n- 2017, 2016, 2015 for Postretirement\n\nFrom section 54, I saw:\n- Net periodic pension and postretirement costs: $188 (2017), $201 (2016), $222 (2015) for Pension\n- Net periodic pension and postretirement costs: $17 (2017), $14 (2016), $17 (2015) for Postretirement\n\nBut I need 2018 data. Let me search for 2018 information."
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "December 31 2018",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'December 31 2018'",
+            "result_length": 46
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_stats",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"type\": \"text\",\n  \"total_words\": 58889,\n  \"total_sections\": 67,\n  \"total_pages\": 126\n}",
+            "result_length": 113
+          }
+        ],
+        "assistant_content": "It seems this document is from 2017 (fiscal year ending December 31, 2017), so it wouldn't have 2018 data yet. Let me check the document stats and look for what year this document covers."
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Form 10-K fiscal year",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'Form 10-K fiscal year'",
+            "result_length": 51
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "0"
+            },
+            "result": "Section ID: 0\nTitle: Section 1: # UNITED\tSTATES\nType: text\nLevel: 1\n\nContent:\n# UNITED\tSTATES\n\n# SECURITIES\tAND\tEXCHANGE\tCOMMISSION\n\n\u00fd ANNUAL\tREPORT\tPURSUANT\tTO\tSECTION\t13\tOR\t15(d)\tOF\tTHE\tSECURITIES\tEXCHANGE\tACT\tOF\t1934\n\nFor\tthe\tfiscal\tyear\tended\tDecember\t31,\t2017\n\n# TRANSITION\tREPORT\tPURSUANT\tTO\tSECTION\t13\tOR\t15(d)\tOF\tTHE\tSECURITIES\tEXCHANGE\tACT\tOF\t1934\n\n# \tPHILIP\tMORRIS\tINTERNATIONAL\tINC.\n\n(Exact\tname\tof\tregistrant\tas\tspecified\tin\tits\tcharter)\n\nVirginia\n\n(State\tor\tother\tjurisdiction\tof incorpo...",
+            "result_length": 2858
+          }
+        ],
+        "assistant_content": "Let me look at the first section to understand what document this is."
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "years ended December 31",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'years ended December 31'",
+            "result_length": 53
+          }
+        ],
+        "assistant_content": "Good! This is the 2017 10-K (fiscal year ended December 31, 2017). So this document would not have 2018 data. However, the question asks for the percentage change from 2017 to 2018. Let me search more carefully - perhaps there's a different section or the document might actually be a 2018 10-K that includes 2017 comparative data."
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "I need to search more carefully for the actual data. Let me look for the complete pension table with all years."
+      }
+    ],
+    "final_answer": "I need to search more carefully for the actual data. Let me look for the complete pension table with all years.",
+    "total_tool_calls": 15,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 121410,
+    "total_output_tokens": 1656
+  }
+}

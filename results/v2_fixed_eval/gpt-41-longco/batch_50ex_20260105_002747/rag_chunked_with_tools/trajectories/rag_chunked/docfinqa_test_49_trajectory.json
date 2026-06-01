@@ -1,0 +1,125 @@
+{
+  "example_id": "docfinqa_test_49",
+  "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+  "expected_answer": "-17.6%",
+  "model_answer": "-17.6%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 1123,
+    "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "pre-tax pension and postretirement expense"
+            },
+            "result": "No matches found for 'pre-tax pension and postretirement expense'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "pension and postretirement expense"
+            },
+            "result": "No matches found for 'pension and postretirement expense'",
+            "result_length": 57
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "pension expense"
+            },
+            "result": "No matches found for 'pension expense'",
+            "result_length": 38
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "postretirement expense"
+            },
+            "result": "No matches found for 'postretirement expense'",
+            "result_length": 45
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "pension"
+            },
+            "result": "[\n  {\n    \"chunk_id\": 110,\n    \"snippet\": \"...ancial\\tstatements,\\twe\\tprovide\\ta\\trange\\tof\\tbenefits\\tto\\tour\\temployees\\tand retired\\temployees,\\tincluding\\tpensions,\\tpostretirement\\thealth\\tcare\\tand\\tpostemployment\\tbenefits\\t(primarily\\tseverance).\\tWe\\trecord\\tannual\\tam...\"\n  },\n  {\n    \"chunk_id\": 111,\n    \"snippet\": \"...loyees,\\tincluding\\tpensions,\\tpostretirement\\thealth\\tcare\\tand\\tpostemployment\\tbenefits\\t(primarily\\tseverance).\\tWe\\trecord\\tannual\\tam...\"\n  },\n  {\n    \"chunk_id\"...",
+            "result_length": 2692
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "pre-tax"
+            },
+            "result": "[\n  {\n    \"chunk_id\": 112,\n    \"snippet\": \"...\\tand\\tpostretirement\\tplans\\tare\\tas\\tfollows:\\n\\nWe\\tanticipate\\tthat\\tassumption\\tchanges\\twill\\tdecrease\\t2018\\tpre-tax\\tpension\\tand\\tpostretirement\\texpense\\tto\\tapproximately\\t$164\\tmillion\\tas\\tcompared\\twith\\tapproximately $19...\"\n  },\n  {\n    \"chunk_id\": 144,\n    \"snippet\": \"...arketing,\\t administration\\t and research\\t costs ($210\\t million) and\\n\\n\\u2022the\\tnon-recurrence\\tof\\tthe\\t2015\\tpre-tax\\tcharges\\tfor\\tasset\\timpairment\\tand\\tex...",
+            "result_length": 2555
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 112,
+              "context_chunks": 2
+            },
+            "result": "Chunks 110 to 114 (target: 112):\n\n\n--- Chunk 110 ---\ncustomers,\tmanagement\tcontinually\tassesses\tand\testimates,\tby\tcustomer,\t the\t likelihood\tof\t the\tcustomer's\tachieving\t the specified\ttargets,\tand\trecords\tthe\treduction\tof\trevenue\tas\tthe\tsales\tare\tmade.\tFor\tother\ttrade\tpromotions,\tmanagement\trelies\ton\testimated\tutilization\trates\tthat\thave\tbeen developed\tfrom\thistorical\texperience.\tChanges\tin\tthe\tassumptions\tused\tin\testimating\tthe\tcost\tof\tany\tindividual\tmarketing\tprogram\twould\tnot\tresult\tin\ta\tmat...",
+            "result_length": 3164
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "-17.6%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "-17.6%",
+    "total_tool_calls": 7,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 14234,
+    "total_output_tokens": 139
+  }
+}

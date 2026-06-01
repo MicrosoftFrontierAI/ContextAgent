@@ -1,0 +1,129 @@
+{
+  "example_id": "docfinqa_test_77",
+  "question": "by what percentage did total residential mortgages increase from 2011 to 2012?",
+  "expected_answer": "45.9%",
+  "model_answer": "7.3%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 14929,
+    "question": "by what percentage did total residential mortgages increase from 2011 to 2012?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total residential mortgages increase from 2011 to 2012"
+            },
+            "result": "No results found for query: 'total residential mortgages increase from 2011 to 2012'",
+            "result_length": 84
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "residential mortgages 2011 2012"
+            },
+            "result": "No results found for query: 'residential mortgages 2011 2012'",
+            "result_length": 61
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "residential mortgage loan origination volume 2011 2012"
+            },
+            "result": "No results found for query: 'residential mortgage loan origination volume 2011 2012'",
+            "result_length": 84
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "residential mortgage"
+            },
+            "result": "[\n  {\n    \"section_id\": \"7\",\n    \"section_title\": \"Section 8: Effective\\tDecember\\t9,\\t2011,\\tPNC\\tacquired\\t27\\tbranches\\tin\\tthe\\tnorthern metropolita\",\n    \"snippet\": \"...risk\\tand\\texpense\\tmanagement.\\n\\nResidential\\tMortgage\\tBanking\\tdirectly\\toriginates\\tprimarily\\tfirst\\tlien\\tresidential mortgage\\tloans\\ton\\ta\\tnationwide\\tbasis\\twith\\ta\\tsignificant\\tpresence\\twithin\\tthe\\tretail banking\\tfootprint,\\tand\\tal...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"8\",\n    \"section_...",
+            "result_length": 4471
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "residential mortgage increase 2011 2012"
+            },
+            "result": "No results found for query: 'residential mortgage increase 2011 2012'",
+            "result_length": 69
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"4\",\n    \"title\": \"Section 5: | 21 | Retail\\\\tBankin...",
+            "result_length": 24489
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "78"
+            },
+            "result": "Section ID: 78\nTitle: Section 79: Combined\tloan-to-value\tratio\t(CLTV)\t\u2013\tThis\tis\tthe\taggregate\tprincipal balance(s)\nType: text\nLevel: 1\n\nContent:\n\nCombined\tloan-to-value\tratio\t(CLTV)\t\u2013\tThis\tis\tthe\taggregate\tprincipal balance(s)\tof\tthe\tmortgages\ton\ta\tproperty\tdivided\tby\tits\tappraised\tvalue\tor purchase\tprice.\n\nCommercial\tmortgage\tbanking\tactivities\t\u2013\tIncludes\tcommercial\tmortgage servicing,\toriginating\tcommercial\tmortgages\tfor\tsale\tand\trelated\thedging activities.\tCommercial\tmortgage\tbanking\tactiviti...",
+            "result_length": 6791
+          },
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "106"
+            },
+            "result": "Section ID: 106\nTitle: Section 107: | :--- | :--- | :--- | :--- | :--- |\nType: text\nLevel: 1\n\nContent:\n| :--- | :--- | :--- | :--- | :--- |\n| December\\t31,\\t2011\\t-\\tin\\tmillions | 1st\\tLiens | 2nd\\tLiens |  | Total |\n| Current\\testimated\\tLTV\\tratios\\t(c)\\t(d) |  |  |  |  |\n| Greater\\tthan\\tor\\tequal\\tto\\t125%\\tand\\tupdated\\tFICO\\tscores: |  |  |  |  |\n| Greater\\tthan\\t660 | $481 | $3,222 | $1,845 | $5,548 |\n| Less\\tthan\\tor\\tequal\\tto\\t660\\t(e)\\t(f) | 78 | 747 | 463 | 1,288 |\n| Missing\\tFICO |...",
+            "result_length": 4858
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "7.3%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "7.3%",
+    "total_tool_calls": 8,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 78112,
+    "total_output_tokens": 182
+  }
+}

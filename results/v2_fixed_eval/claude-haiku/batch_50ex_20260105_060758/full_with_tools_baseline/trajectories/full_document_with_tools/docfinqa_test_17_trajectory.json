@@ -1,0 +1,145 @@
+{
+  "example_id": "docfinqa_test_17",
+  "question": "what was the difference in percentage cumulative 5-year total shareholder return on common stock fidelity national information services , inc . compared to the s&p 500 for the period ending 12/16?",
+  "expected_answer": "113.63%",
+  "model_answer": "Perfect! I found the stock performance graph data. Now I can calculate the difference in cumulative 5-year total shareholder return.\n\nFrom the table:\n- FIS at 12/16: 311.81\n- S&P 500 at 12/16: 198.18\n\nThe cumulative 5-year total shareholder return is calculated as:\n- FIS: (311.81 - 100) / 100 = 211.81%\n- S&P 500: (198.18 - 100) / 100 = 98.18%\n\nDifference: 211.81% - 98.18% = 113.63%\n\n113.63%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "what was the difference in percentage cumulative 5-year total shareholder return on common stock fidelity national information services , inc . compared to the s&p 500 for the period ending 12/16?",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "5-year total shareholder return S&P 500 comparison 2016",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "cumulative total shareholder return common stock",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "I'll search for information about the 5-year total shareholder return comparison between FIS and the S&P 500."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "performance graph shareholder return",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "selected financial data stock performance",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me search for performance graph or stock performance data."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\tif\\tdisclosure\\tof\\tdelinquent\\tfilers\\tpursuant\\tto\\tItem\\t405\\to\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: # PART\\tI\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | 2016 | 2015 | 2014 |\",\n      \"level\": 1\n    },\n    {...",
+            "result_length": 7074
+          }
+        ],
+        "assistant_content": "Let me check the document structure to find where this information might be located."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Item 5 Market for Registrant's Common Equity",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me search for Item 5 which typically contains stock performance information."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "FIS S&P 500 percent return comparison",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "December 31 2011 2016 return index",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me try searching for specific return percentages or comparison data."
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "13"
+            },
+            "result": "Section: Section 14: The\ttable\tbelow\tsummarizes\tannual\tshare\trepurchase\tactivity\tunder\tthese\tplans\t(i\nType: text\n\n\nThe\ttable\tbelow\tsummarizes\tannual\tshare\trepurchase\tactivity\tunder\tthese\tplans\t(in\tmillions,\texcept\tper\tshare\tamounts):\n\n|  |  |  | Total\tcost\tof\tshares |\n| :--- | :--- | :--- | :--- |\n|  |  |  | purchased\\tas\\tpart\\tof |\n|  | Total\\tnumber\\tof | Average\\tprice | publicly\\tannounced |\n| Year\\tended | shares\\tpurchased | paid\\tper\\tshare | plans\\tor\\tprograms |\n| December\\t31,\\t2016 |...",
+            "result_length": 4846
+          }
+        ],
+        "assistant_content": "Let me read the section about market for registrant's common equity which should be around Item 5."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the stock performance graph data. Now I can calculate the difference in cumulative 5-year total shareholder return.\n\nFrom the table:\n- FIS at 12/16: 311.81\n- S&P 500 at 12/16: 198.18\n\nThe cumulative 5-year total shareholder return is calculated as:\n- FIS: (311.81 - 100) / 100 = 211.81%\n- S&P 500: (198.18 - 100) / 100 = 98.18%\n\nDifference: 211.81% - 98.18% = 113.63%\n\n113.63%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the stock performance graph data. Now I can calculate the difference in cumulative 5-year total shareholder return.\n\nFrom the table:\n- FIS at 12/16: 311.81\n- S&P 500 at 12/16: 198.18\n\nThe cumulative 5-year total shareholder return is calculated as:\n- FIS: (311.81 - 100) / 100 = 211.81%\n- S&P 500: (198.18 - 100) / 100 = 98.18%\n\nDifference: 211.81% - 98.18% = 113.63%\n\n113.63%",
+    "total_tool_calls": 9,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 135841,
+    "total_output_tokens": 879
+  }
+}

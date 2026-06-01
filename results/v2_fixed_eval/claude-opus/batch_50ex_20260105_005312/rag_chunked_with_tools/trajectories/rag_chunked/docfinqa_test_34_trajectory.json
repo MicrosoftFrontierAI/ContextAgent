@@ -1,0 +1,141 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "Perfect! Now I have the complete information I need. From the data in Section 116, I can see:\n\n**December 31, 2012:**\n- Total securities available for sale (amortized cost): $49,447 million\n- Total securities held to maturity (amortized cost): $10,354 million\n- Total investment securities (amortized cost): $49,447 + $10,354 = $59,801 million\n\n**December 31, 2011:**\n- Total securities available for sale (amortized cost): $48,609 million\n- Total securities held to maturity (amortized cost): $12,066 million (from Section 117)\n- Total investment securities (amortized cost): $48,609 + $12,066 = $60,675 million\n\nLet me calculate the percentage for both years:\n\n**2012:** Securities held to maturity / Total investment securities = $10,354 / $59,801 = 17.3%\n\n**2011:** Securities held to maturity / Total investment securities = $12,066 / $60,675 = 19.9%\n\n17.3%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9673,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities held to maturity"
+            },
+            "result": "No matches found for 'securities held to maturity'",
+            "result_length": 50
+          }
+        ],
+        "assistant_content": "I need to find information about investment securities, specifically the breakdown between securities held to maturity and total investment securities. Let me search for more specific information about investment securities."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "SECURITIES HELD TO MATURITY"
+            },
+            "result": "No matches found for 'securities held to maturity'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "investment securities total carrying amount securities available for sale held to maturity"
+            },
+            "result": "Found 5 similar excerpts:\n\n\n--- Chunk 1070 (similarity: 0.283) ---\n,\tand\t(iii)\tqualitative\t(judgmental)\treserves.\tSee Note\t6\tPurchased\tLoans\tfor\tadditional\tALLL\tinformation.\tThe\treserve calculation\tand\tdetermination\tprocess\tis\tdependent\ton\tthe\tuse\tof\tkey assumptions.\tKey\treserve\tassumptions\tand\testimation\tprocesses\treact\tto\tand\tare influenced\tby\tobserved\tchanges\tin\tloan\tportfolio\tperformance\texperience,\tthe financial\tstrength\tof\tthe\tborrower,\tand\teconomic\tconditions.\tKey\treserve assumptions\tare\t...",
+            "result_length": 4295
+          }
+        ],
+        "assistant_content": "Let me search for investment securities information more broadly."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities available for sale"
+            },
+            "result": "No matches found for 'securities available for sale'",
+            "result_length": 52
+          }
+        ],
+        "assistant_content": "Let me search for more specific information about securities portfolios and their breakdown."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Total securities"
+            },
+            "result": "No matches found for 'total securities'",
+            "result_length": 39
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n      \"leve...",
+            "result_length": 26356
+          }
+        ],
+        "assistant_content": "Let me look at the document structure to find the securities section."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "116"
+            },
+            "result": "Section: Section 117: | Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\nType: text\n\n| Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,332 | 50 |  |  | 1,382 |\n| Non-agency | 3,467 | 108 |  | (2) | 3,573 |\n| Asset-backed | 1,251 | 14 |  | (3) | 1,262 |\n| State\\tand\\tmunicipal | 671 | 31 |  |  | 702 |\n| Other\\tdebt | 363 | 16 |  |  | 379 |\n| Total\\tsecurities\\theld\\tto\\tmaturity | \\t\\t $12...",
+            "result_length": 4938
+          }
+        ],
+        "assistant_content": "Let me search for the securities section in the financial statements."
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "115"
+            },
+            "result": "Section: Section 116: |  | Amortized |  | Unrealized |  | Fair |\nType: text\n\n|  | Amortized |  | Unrealized |  | Fair |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| In\\tmillions | Cost | Gains |  | Losses | Value |\n| December\\t31,\\t2012 |  |  |  |  |  |\n| SECURITIES\\tAVAILABLE\\tFOR\\tSALE |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |\n| US\\tTreasury\\tand\\tgovernment\\tagencies | \\t\\t $2,868 | \\t\\t $245 |  |  | $3,113 |\n| Residential\\tmortgage-backed |  |  |  |  |  |\n| Agency | \\t 25,844 | 9...",
+            "result_length": 2715
+          }
+        ],
+        "assistant_content": "Now let me look at the previous section to get the complete securities information."
+      },
+      {
+        "turn": 9,
+        "tool_calls": [],
+        "assistant_content": "Perfect! Now I have the complete information I need. From the data in Section 116, I can see:\n\n**December 31, 2012:**\n- Total securities available for sale (amortized cost): $49,447 million\n- Total securities held to maturity (amortized cost): $10,354 million\n- Total investment securities (amortized cost): $49,447 + $10,354 = $59,801 million\n\n**December 31, 2011:**\n- Total securities available for sale (amortized cost): $48,609 million\n- Total securities held to maturity (amortized cost): $12,066 million (from Section 117)\n- Total investment securities (amortized cost): $48,609 + $12,066 = $60,675 million\n\nLet me calculate the percentage for both years:\n\n**2012:** Securities held to maturity / Total investment securities = $10,354 / $59,801 = 17.3%\n\n**2011:** Securities held to maturity / Total investment securities = $12,066 / $60,675 = 19.9%\n\n17.3%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! Now I have the complete information I need. From the data in Section 116, I can see:\n\n**December 31, 2012:**\n- Total securities available for sale (amortized cost): $49,447 million\n- Total securities held to maturity (amortized cost): $10,354 million\n- Total investment securities (amortized cost): $49,447 + $10,354 = $59,801 million\n\n**December 31, 2011:**\n- Total securities available for sale (amortized cost): $48,609 million\n- Total securities held to maturity (amortized cost): $12,066 million (from Section 117)\n- Total investment securities (amortized cost): $48,609 + $12,066 = $60,675 million\n\nLet me calculate the percentage for both years:\n\n**2012:** Securities held to maturity / Total investment securities = $10,354 / $59,801 = 17.3%\n\n**2011:** Securities held to maturity / Total investment securities = $12,066 / $60,675 = 19.9%\n\n17.3%",
+    "total_tool_calls": 8,
+    "model": "dev-anthropic-claude-opus-4-1",
+    "is_anthropic": true,
+    "total_input_tokens": 104806,
+    "total_output_tokens": 812
+  }
+}

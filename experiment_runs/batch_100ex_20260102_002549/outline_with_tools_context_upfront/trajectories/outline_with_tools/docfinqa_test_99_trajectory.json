@@ -1,0 +1,108 @@
+{
+  "example_id": "docfinqa_test_99",
+  "question": "what percentage of 2005 industrial packaging sales are containerboard sales?",
+  "expected_answer": "19%",
+  "model_answer": "34.6%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 5776,
+    "question": "what percentage of 2005 industrial packaging sales are containerboard sales?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "2005 industrial packaging sales containerboard sales"
+            },
+            "result": "No results found for query: '2005 industrial packaging sales containerboard sales'",
+            "result_length": 82
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "industrial packaging sales 2005"
+            },
+            "result": "No results found for query: 'industrial packaging sales 2005'",
+            "result_length": 61
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "containerboard sales 2005"
+            },
+            "result": "No results found for query: 'containerboard sales 2005'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: UNITED\\tSTATES\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\tis\\ta\\tshell\\tcompany\\t(as\\tdefined\\tin\\t\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: In\\tthe\\tUnited\\tStates\\tat\\tDecember\\t31,\\t2006,\\tthe\\tCompany\\toperated\\t18 pulp,\\tpaper\\ta\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: | Container\\\\tof\\\\tthe\\\\tAmericas | 3,628 | 3,578 | ...",
+            "result_length": 9402
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "26"
+            },
+            "result": "Section ID: 26\nTitle: Section 27: (i)Long-Lived\tAssets\tincludes\tForestlands\tand\tPlants,\tProperties\tand\tEquipment,\t\nType: text\nLevel: 1\n\nContent:\n(i)Long-Lived\tAssets\tincludes\tForestlands\tand\tPlants,\tProperties\tand\tEquipment,\tnet.\n\n# REPORT\tOF\tMANAGEMENT\tON:\n\n# \t\tFINANCIAL\tSTATEMENTS\n\nThe\tmanagement\tof\tInternational\tPaper\tCompany\tis\tresponsible\tfor\tthe preparation\tof\tthe\tconsolidated\tfinancial\tstatements\tin\tthis\tannual\treport and\t for\t establishing\t and\t maintaining\t adequate\t internal\t controls\t...",
+            "result_length": 7531
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "3"
+            },
+            "result": "Section ID: 3\nTitle: Section 4: | Container\\tof\\tthe\\tAmericas | 3,628 | 3,578 | 2,821 |\nType: text\nLevel: 1\n\nContent:\n| Container\\tof\\tthe\\tAmericas | 3,628 | 3,578 | 2,821 |\n| European\\tContainer\\t(Boxes) | 1,267 | 1,073 | 1,049 |\n| Other\\tIndustrial\\tand\\tConsumer\\tPackaging | 525 | 421 | 745 |\n| Industrial\\tand\\tConsumer\\tPackaging | 5,420 | 5,072 | 4,615 |\n| Containerboard | 1,816 | 1,937 | 2,090 |\n| Bleached\\tPackaging\\tBoard | 1,503 | 1,264 | 1,000 |\n| Coated\\tBristols | 410 | 411 | 435 |...",
+            "result_length": 6410
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [],
+        "assistant_content": "34.6%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "34.6%",
+    "total_tool_calls": 6,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 35560,
+    "total_output_tokens": 112
+  }
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "strategy": "rag_chunked",
+    "ablation": "baseline",
+    "full_name": "rag_chunked_baseline",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000
+      },
+      "total_examples": 50,
+      "correct_count": 2,
+      "error_count": 0,
+      "accuracy": 0.04,
+      "exact_match_rate": 0.0,
+      "numeric_match_rate": 0.02,
+      "avg_semantic_similarity": 0.03283333333333333,
+      "avg_latency_ms": 1573.2871198654175,
+      "total_latency_ms": 78664.35599327087,
+      "avg_input_tokens": 1526.06,
+      "avg_output_tokens": 12.54,
+      "avg_tool_calls": 0.0,
+      "run_timestamp": "2026-01-05T00:30:21.895017",
+      "run_duration_seconds": 148.32539558410645
+    },
+    "timestamp": "20260105_002747",
+    "run_duration_seconds": 154.3645579814911,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\v2_fixed_eval\\gpt-41-longco\\batch_50ex_20260105_002747\\rag_chunked_baseline"
+  },
+  {
+    "strategy": "rag_chunked",
+    "ablation": "with_tools",
+    "full_name": "rag_chunked_with_tools",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000,
+        "tools_mode": true
+      },
+      "total_examples": 50,
+      "correct_count": 9,
+      "error_count": 0,
+      "accuracy": 0.18,
+      "exact_match_rate": 0.06,
+      "numeric_match_rate": 0.04,
+      "avg_semantic_similarity": 0.11,
+      "avg_latency_ms": 14255.059089660645,
+      "total_latency_ms": 712752.9544830322,
+      "avg_input_tokens": 40550.64,
+      "avg_output_tokens": 185.34,
+      "avg_tool_calls": 8.22,
+      "run_timestamp": "2026-01-05T00:43:28.706188",
+      "run_duration_seconds": 781.7823994159698
+    },
+    "timestamp": "20260105_003022",
+    "run_duration_seconds": 786.6228597164154,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\v2_fixed_eval\\gpt-41-longco\\batch_50ex_20260105_002747\\rag_chunked_with_tools"
+  }
+]

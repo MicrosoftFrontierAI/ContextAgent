@@ -1,0 +1,32 @@
+{
+  "config": {
+    "strategies": [
+      "rag_chunked"
+    ],
+    "max_examples": 50,
+    "max_context_tokens": 32000,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "split": "test",
+    "use_llm_judge": true,
+    "judge_model": "dev-gpt-4o-mini-2024-07-18-chat-completions",
+    "experiment_name": "batch_50ex_20260104_105428",
+    "started_at": "2026-01-04T10:54:28.450329"
+  },
+  "results": {
+    "rag_chunked_baseline": {
+      "accuracy": 0.0,
+      "exact_match": 0.0,
+      "numeric_match": 0.0,
+      "avg_latency_ms": 5744.927449226379,
+      "avg_tool_calls": 0.0
+    },
+    "rag_chunked_with_tools": {
+      "accuracy": 0.28,
+      "exact_match": 0.0,
+      "numeric_match": 0.0,
+      "avg_latency_ms": 51941.93473815918,
+      "avg_tool_calls": 12.42
+    }
+  },
+  "completed_at": "2026-01-04T11:43:50.192670"
+}

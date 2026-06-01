@@ -1,0 +1,116 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "Perfect! Now I have the information I need. From chunk 353-354, I can see:\n- Total securities available for sale (at fair value): $51,052 million (December 31, 2012)\n- Total securities held to maturity (at amortized cost): $10,354 million (December 31, 2012)\n- Total securities: $61,912 million (at fair value for December 31, 2012)\n\nHowever, I need to calculate using the carrying amounts mentioned in chunk 354-355:\n- Securities available for sale carried at fair value: $51.0 billion\n- Securities held to maturity carried at amortized cost: $10.4 billion\n- Total carrying amount of investment securities: $61.4 billion\n\nPercentage of securities held to maturity = ($10.4 billion / $61.4 billion) \u00d7 100 = 16.94%\n\n16.94%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9673,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities held to maturity"
+            },
+            "result": "No matches found for 'securities held to maturity'",
+            "result_length": 50
+          }
+        ],
+        "assistant_content": "I need to find information about investment securities, specifically the breakdown between securities held to maturity and total investment securities. Let me search for more specific information about investment securities."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "SECURITIES HELD TO MATURITY"
+            },
+            "result": "No matches found for 'securities held to maturity'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "investment securities total carrying amount securities held to maturity available for sale"
+            },
+            "result": "Found 5 similar excerpts:\n\n\n--- Chunk 1070 (similarity: 0.283) ---\n,\tand\t(iii)\tqualitative\t(judgmental)\treserves.\tSee Note\t6\tPurchased\tLoans\tfor\tadditional\tALLL\tinformation.\tThe\treserve calculation\tand\tdetermination\tprocess\tis\tdependent\ton\tthe\tuse\tof\tkey assumptions.\tKey\treserve\tassumptions\tand\testimation\tprocesses\treact\tto\tand\tare influenced\tby\tobserved\tchanges\tin\tloan\tportfolio\tperformance\texperience,\tthe financial\tstrength\tof\tthe\tborrower,\tand\teconomic\tconditions.\tKey\treserve assumptions\tare\t...",
+            "result_length": 4295
+          }
+        ],
+        "assistant_content": "Let me search for investment securities information more broadly."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Total securities available for sale"
+            },
+            "result": "No matches found for 'total securities available for sale'",
+            "result_length": 58
+          }
+        ],
+        "assistant_content": "Let me search for more specific information about securities available for sale and held to maturity."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "$48,609"
+            },
+            "result": "[\n  {\n    \"chunk_id\": 353,\n    \"snippet\": \"...zed\\\\nCost | Fair\\\\nValue |\\n| Total\\\\tsecurities\\\\tavailable\\\\tfor\\\\tsale\\\\t(a) | \\\\t\\\\t $49,447 | $51,052 | $48,609 | $48,568 |\\n| Total\\\\tsecurities\\\\theld\\\\tto\\\\tmaturity | \\\\t 10,354 | \\\\t 10,860 | \\\\t 12,066 | \\\\t 12,450...\"\n  },\n  {\n    \"chunk_id\": 1086,\n    \"snippet\": \"...rporate\\\\tstocks\\\\tand\\\\tother | 368 |  |  |  | 368 |\\n| Total\\\\tsecurities\\\\tavailable\\\\tfor\\\\tsale | \\\\t\\\\t $48,609 | \\\\t\\\\t $1,580 |  | $(1,621) | $48,568 |\\n| SECURITIES...",
+            "result_length": 562
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 353,
+              "context_chunks": 2
+            },
+            "result": "Chunks 351 to 355 (target: 353):\n\n\n--- Chunk 351 ---\nrcentage\tpoints;\tfor\tcommercial\tloans,\twe\tassume\tthat\tcollateral\tvalues\tincrease\tby\t10%.\n\nThe\timpact\tof\tdeclining\tcash\tflows\tis\tprimarily\treflected\tas\timmediate impairment\t(allowance\tfor\tloan\tlosses).\tThe\timpact\tof\tincreased\tcash\tflows\tis first\trecognized\tas\ta\treversal\tof\tthe\tallowance\twith\tany\tadditional\tcash\tflow increases\treflected\tas\tan\tincrease\tin\taccretable\tyield\tover\tthe\tlife\tof\tthe\tloan.\n\nNet\tunfunded\tcredit\tcommitments\tare\tcomprised\to...",
+            "result_length": 3164
+          }
+        ],
+        "assistant_content": "Great! Now I found the relevant information. Let me get more context around these chunks."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [],
+        "assistant_content": "Perfect! Now I have the information I need. From chunk 353-354, I can see:\n- Total securities available for sale (at fair value): $51,052 million (December 31, 2012)\n- Total securities held to maturity (at amortized cost): $10,354 million (December 31, 2012)\n- Total securities: $61,912 million (at fair value for December 31, 2012)\n\nHowever, I need to calculate using the carrying amounts mentioned in chunk 354-355:\n- Securities available for sale carried at fair value: $51.0 billion\n- Securities held to maturity carried at amortized cost: $10.4 billion\n- Total carrying amount of investment securities: $61.4 billion\n\nPercentage of securities held to maturity = ($10.4 billion / $61.4 billion) \u00d7 100 = 16.94%\n\n16.94%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! Now I have the information I need. From chunk 353-354, I can see:\n- Total securities available for sale (at fair value): $51,052 million (December 31, 2012)\n- Total securities held to maturity (at amortized cost): $10,354 million (December 31, 2012)\n- Total securities: $61,912 million (at fair value for December 31, 2012)\n\nHowever, I need to calculate using the carrying amounts mentioned in chunk 354-355:\n- Securities available for sale carried at fair value: $51.0 billion\n- Securities held to maturity carried at amortized cost: $10.4 billion\n- Total carrying amount of investment securities: $61.4 billion\n\nPercentage of securities held to maturity = ($10.4 billion / $61.4 billion) \u00d7 100 = 16.94%\n\n16.94%",
+    "total_tool_calls": 6,
+    "model": "dev-anthropic-claude-opus-4-1",
+    "is_anthropic": true,
+    "total_input_tokens": 50014,
+    "total_output_tokens": 670
+  }
+}

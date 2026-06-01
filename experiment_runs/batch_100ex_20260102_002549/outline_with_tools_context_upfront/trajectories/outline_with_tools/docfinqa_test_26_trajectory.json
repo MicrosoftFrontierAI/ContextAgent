@@ -1,0 +1,103 @@
+{
+  "example_id": "docfinqa_test_26",
+  "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+  "expected_answer": "61545",
+  "model_answer": "49,609",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 14929,
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "fair value of total securities available for sale as of December 31, 2012"
+            },
+            "result": "No results found for query: 'fair value of total securities available for sale as of December 31, 2012'",
+            "result_length": 103
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities available for sale December 31, 2012"
+            },
+            "result": "No results found for query: 'securities available for sale December 31, 2012'",
+            "result_length": 77
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "fair value of securities classified as corporate stocks as of December 31, 2012"
+            },
+            "result": "No results found for query: 'fair value of securities classified as corporate stocks as of December 31, 2012'",
+            "result_length": 109
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"4\",\n    \"title\": \"Section 5: | 21 | Retail\\\\tBankin...",
+            "result_length": 24489
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "167"
+            },
+            "result": "Section ID: 167\nTitle: Section 168: | Securities\\tavailable\\tfor\\tsale |  |  |  |  |  |  |  |  |  |\nType: text\nLevel: 1\n\nContent:\n| Securities\\tavailable\\tfor\\tsale |  |  |  |  |  |  |  |  |  |\n| Residential\\tmortgage-backed |  |  |  |  |  |  |  |  |  |\n| Agency | $26,522 | $815 | 3.07% | $25,892 | $894 | 3.45% | $23,437 | $911 | 3.89% |\n| Non-agency | 6,506 | 350 | 5.38 | 7,413 | 394 | 5.31 | 9,240 | 558 | 6.04 |\n| Commercial\\tmortgage-backed | 3,682 | 156 | 4.24 | 3,461 | 158 | 4.57 | 3,679 | ...",
+            "result_length": 4343
+          },
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "168"
+            },
+            "result": "Section ID: 168\nTitle: Section 169: | Commercial\\tpaper | 8,383 | 23 | .27 | 3,234 | 9 | .28 | 2,707 | 9 | .33 |\nType: text\nLevel: 1\n\nContent:\n| Commercial\\tpaper | 8,383 | 23 | .27 | 3,234 | 9 | .28 | 2,707 | 9 | .33 |\n| Other | 1,947 | 47 | 2.41 | 2,574 | 49 | 1.90 | 2,731 | 41 | 1.50 |\n| Total\\tborrowed\\tfunds | 41,844 | 708 | 1.69 | 35,726 | 826 | 2.31 | 40,180 | 959 | 2.39 |\n| Total\\tinterest-bearing\\tliabilities/interest\\texpense | \\t 181,786 | 1,094 | .60 | \\t 167,063 | 1,494 | .89 | \\t 1...",
+            "result_length": 4605
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [],
+        "assistant_content": "49,609",
+        "final_response": true
+      }
+    ],
+    "final_answer": "49,609",
+    "total_tool_calls": 6,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 59764,
+    "total_output_tokens": 152
+  }
+}

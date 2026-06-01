@@ -1,0 +1,148 @@
+{
+  "example_id": "docfinqa_test_8",
+  "question": "what is the growth rate in the balance of standby letters of credit from 2006 to 2007?",
+  "expected_answer": "-4.4%",
+  "model_answer": "Perfect! I found the information I need. According to Note 10 on Commitments and Contingencies, the standby letters of credit balances are:\n\n- 2007: $4,711 million\n- 2006: $4,926 million\n\nNow I'll calculate the growth rate:\n\nGrowth rate = ((2007 value - 2006 value) / 2006 value) \u00d7 100\nGrowth rate = ((4,711 - 4,926) / 4,926) \u00d7 100\nGrowth rate = (-215 / 4,926) \u00d7 100\nGrowth rate = -0.04365 \u00d7 100\nGrowth rate = -4.365%\n\nRounding to one decimal place: -4.4%\n\n-4.4%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "what is the growth rate in the balance of standby letters of credit from 2006 to 2007?",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "standby letters of credit 2006 2007",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "I'll search for information about standby letters of credit and their balances for 2006 and 2007."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "letters of credit balance",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me try a broader search for letters of credit:"
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: QuickLinks\\t--\\tClick\\there\\tto\\trapidly\\tnavigate\\tthrough\\tthis\\tdocument\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\t(1)\\thas\\tfiled\\tall\\treports\\trequired\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: The\\tparent\\tcompany\\toperates\\tas\\ta\\tfinancial\\tholding\\tcompany,\\twhich\\treduces\\tto\\...",
+            "result_length": 10286
+          }
+        ],
+        "assistant_content": "Let me check the document structure to find relevant sections:"
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "contingent liabilities standby",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me search for contingent liabilities or off-balance sheet items which typically include standby letters of credit:"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "credit commitments 2007 2006",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me try searching for credit commitments:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "off-balance sheet",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me search for off-balance sheet:"
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "commitments",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"5\",\n    \"section_title\": \"Section 6: funding\\tis\\tcustomer\\tdeposits.\\tOur\\tdeposits\\tare\\tpredominantly\\tshort-term,\\ttransac\",\n    \"snippet\": \"...to\\tglobal\\tcapital\\tmarkets\\tto\\tprovide\\tus\\twith\\tsufficient\\tcapital\\tresources\\tand\\tliquidity\\tto\\tmeet our\\tcommitments\\tand\\tbusiness\\tneeds,\\tand\\tto\\taccommodate\\tthe\\ttransaction\\tand\\tcash\\tmanagement\\tneeds\\tof\\tour\\tcustomers.\\t...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"7\",\n    \"section_title\":...",
+            "result_length": 6016
+          }
+        ],
+        "assistant_content": "Let me try a different approach and search for \"commitments\":"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "45"
+            },
+            "result": "Section: Section 46: # Parent\tCompany\tand\tNon-Bank\tSubsidiary\tIssuances:\nType: text\n\n\n# Parent\tCompany\tand\tNon-Bank\tSubsidiary\tIssuances:\n\n\t\t\t\t\t\t\t\tAt\tDecember\t31,\t2007\tand\t2006,\t$486\tmillion\tand\t$501\tmillion,\trespectively,\twere\tincluded\tin\tlong-term\tdebt\trelated\tto\tthe\tcapital\tleases\tfor\tOne\tLincoln\tStreet and\tthe\tOne\tLincoln\tStreet\tparking\tgarage.\tSee\tnote\t18\tfor\tadditional\tinformation.\tThe\t7.65%\tsubordinated\tnotes\tdue\t2010\tqualify\tas\ttier\t2\tregulatory\tcapital\tunder federal\tregulatory\tcapital\tg...",
+            "result_length": 9338
+          }
+        ],
+        "assistant_content": "Great! I found a reference to Note 10 on Commitments and Contingencies. Let me read that section:"
+      },
+      {
+        "turn": 9,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the information I need. According to Note 10 on Commitments and Contingencies, the standby letters of credit balances are:\n\n- 2007: $4,711 million\n- 2006: $4,926 million\n\nNow I'll calculate the growth rate:\n\nGrowth rate = ((2007 value - 2006 value) / 2006 value) \u00d7 100\nGrowth rate = ((4,711 - 4,926) / 4,926) \u00d7 100\nGrowth rate = (-215 / 4,926) \u00d7 100\nGrowth rate = -0.04365 \u00d7 100\nGrowth rate = -4.365%\n\nRounding to one decimal place: -4.4%\n\n-4.4%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the information I need. According to Note 10 on Commitments and Contingencies, the standby letters of credit balances are:\n\n- 2007: $4,711 million\n- 2006: $4,926 million\n\nNow I'll calculate the growth rate:\n\nGrowth rate = ((2007 value - 2006 value) / 2006 value) \u00d7 100\nGrowth rate = ((4,711 - 4,926) / 4,926) \u00d7 100\nGrowth rate = (-215 / 4,926) \u00d7 100\nGrowth rate = -0.04365 \u00d7 100\nGrowth rate = -4.365%\n\nRounding to one decimal place: -4.4%\n\n-4.4%",
+    "total_tool_calls": 8,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 194241,
+    "total_output_tokens": 868
+  }
+}

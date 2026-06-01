@@ -1,0 +1,122 @@
+{
+  "example_id": "docfinqa_test_59",
+  "question": "what is the roi of an investment in ups from 2008 to 2009?",
+  "expected_answer": "7.8%",
+  "model_answer": "8.1%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "what is the roi of an investment in ups from 2008 to 2009?",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "ROI of an investment in UPS from 2008 to 2009"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "return on investment 2008 to 2009"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "ROI 2008 to 2009"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: Class\\tA\\tcommon\\tstock,\\tpar\\tvalue\\t$.01\\tper\\tshare\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: |  | Fleet | 17 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: Particularly\\tover\\tthe\\tlast\\tdecade,\\tUPS\\thas\\tsignificantly\\texpanded\\tthe\\tscope\\to...",
+            "result_length": 9577
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "return on investment",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment return 2008 2009",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "14"
+            },
+            "result": "Section: Section 15: | United\\tParcel\\tService,\\tInc. | $100.00 | $80.20 | $86.42 | $112.60 | $116.97\nType: text\n\n| United\\tParcel\\tService,\\tInc. | $100.00 | $80.20 | $86.42 | $112.60 | $116.97 | $121.46 |\n| Standard\\t&amp;\\tPoor's\\t500\\tIndex | $100.00 | $63.00 | $79.67 | $91.68 | $93.61 | $108.59 |\n| Dow\\tJones\\tTransportation\\tAverage | $100.00 | $78.58 | $93.19 | $118.14 | $118.15 | $127.07 |\n\n# Item\t6. Selected\tFinancial\tData\n\nThe\tfollowing\ttable\tsets\tforth\tselected\tfinancial\tdata\tfor\teach...",
+            "result_length": 5155
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "8.1%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "8.1%",
+    "total_tool_calls": 7,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 133199,
+    "total_output_tokens": 157
+  }
+}

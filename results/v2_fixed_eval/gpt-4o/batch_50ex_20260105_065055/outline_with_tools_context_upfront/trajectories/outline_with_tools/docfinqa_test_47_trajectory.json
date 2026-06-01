@@ -1,0 +1,96 @@
+{
+  "example_id": "docfinqa_test_47",
+  "question": "commercial mortgage loans held for sale designated at fair value at december 31 , 2011 were what percent of total loans held for sale at december 31 , 2011?",
+  "expected_answer": "28.7%",
+  "model_answer": "28.7%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 14929,
+    "question": "commercial mortgage loans held for sale designated at fair value at december 31 , 2011 were what percent of total loans held for sale at december 31 , 2011?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "commercial mortgage loans held for sale designated at fair value at December 31, 2011"
+            },
+            "result": "No results found for query: 'commercial mortgage loans held for sale designated at fair value at December 31, 2011'",
+            "result_length": 115
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "loans held for sale at December 31, 2011"
+            },
+            "result": "No results found for query: 'loans held for sale at December 31, 2011'",
+            "result_length": 70
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"4\",\n    \"title\": \"Section 5: | 21 | Retail\\\\tBankin...",
+            "result_length": 24489
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "38"
+            },
+            "result": "Section ID: 38\nTitle: Section 39: | Subordinated\\tdebt | 7,299 | 8,321 |\nType: text\nLevel: 1\n\nContent:\n| Subordinated\\tdebt | 7,299 | 8,321 |\n| Commercial\\tpaper | 8,453 | 4,271 |\n| Other | 1,962 | 2,368 |\n| Total\\tborrowed\\tfunds | 40,907 | 36,704 |\n| Total | $254,049 | $224,670 |\n\nSee\tthe\tCapital\tand\tLiquidity\tActions\tportion\tof\tthe\tExecutive\tSummary\tsection of\tthis\tItem\t7\tfor\tadditional\tinformation\tregarding\tour\t2012\tcapital\tand\tliquidity activities\tand\t2013\tactivities\tto\tdate.\n\nTotal\tfunding...",
+            "result_length": 10675
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "37"
+            },
+            "result": "Section ID: 37\nTitle: Section 38: # Table\t15:\tLoans\tHeld\tFor\tSale\nType: text\nLevel: 1\n\nContent:\n# Table\t15:\tLoans\tHeld\tFor\tSale\n\n| In\tmillions | December\t31<br>2012 | December\t31<br>2011 |\n| :--- | :--- | :--- |\n| Commercial\\tmortgages\\tat\\tfair\\tvalue | $772 | $843 |\n| Commercial\\tmortgages\\tat\\tlower\\tof\\tcost\\tor |  |  |\n| market | 620 | 451 |\n| Total\\tcommercial\\tmortgages | 1,392 | 1,294 |\n| Residential\\tmortgages\\tat\\tfair\\tvalue | 2,096 | 1,415 |\n| Residential\\tmortgages\\tat\\tlower\\tof\\tc...",
+            "result_length": 4042
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [],
+        "assistant_content": "28.7%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "28.7%",
+    "total_tool_calls": 5,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 72548,
+    "total_output_tokens": 109
+  }
+}

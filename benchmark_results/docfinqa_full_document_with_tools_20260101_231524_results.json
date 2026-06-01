@@ -1,0 +1,53 @@
+[
+  {
+    "example_id": "docfinqa_test_0",
+    "question": "what is the net change in net revenue during 2015 for entergy corporation?",
+    "expected_answer": "94",
+    "model_answer": "",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 0,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {},
+    "error": "{'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 133609 tokens (133408 in the messages, 201 in the functions). Please reduce the length of the messages or functions.\", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}"
+  },
+  {
+    "example_id": "docfinqa_test_1",
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "expected_answer": "14%",
+    "model_answer": "",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 0.0,
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "tool_calls": 0,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {},
+    "error": "{'error': {'message': \"This model's maximum context length is 128000 tokens. However, your messages resulted in 136217 tokens (136016 in the messages, 201 in the functions). Please reduce the length of the messages or functions.\", 'type': 'invalid_request_error', 'param': 'messages', 'code': 'context_length_exceeded'}}"
+  },
+  {
+    "example_id": "docfinqa_test_2",
+    "question": "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+    "expected_answer": "9.9%",
+    "model_answer": "The percentage change in cash flow hedges in 2011 compared to 2010 can be calculated using the values provided in the document.\n\nFrom the document:\n- The balance at the beginning of 2011 was $6,133.\n- The balance at the end of 2011 was $1,687.\n\nThe percentage change is calculated as follows:\n\n\\[\n\\text{Percentage Change} = \\left( \\frac{\\text{End Balance} - \\text{Beginning Balance}}{\\text{Beginning Balance}} \\right) \\times 100\n\\]\n\n\\[\n\\text{Percentage Change} = \\left( \\frac{1,687 - 6,133}{6,133} \\right) \\times 100\n\\]\n\n\\[\n\\text{Percentage Change} = \\left( \\frac{-4,446}{6,133} \\right) \\times 100\n\\]\n\n\\[\n\\text{Percentage Change} = -72.5\\%\n\\]\n\nTherefore, the percentage change in cash flow hedges in 2011 compared to 2010 is -72.5%.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 69501.16324424744,
+    "input_tokens": 113196,
+    "output_tokens": 230,
+    "tool_calls": 6,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {},
+    "error": null
+  }
+]

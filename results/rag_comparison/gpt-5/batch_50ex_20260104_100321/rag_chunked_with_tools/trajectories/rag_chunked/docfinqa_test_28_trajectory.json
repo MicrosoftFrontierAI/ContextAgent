@@ -1,0 +1,169 @@
+{
+  "example_id": "docfinqa_test_28",
+  "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+  "expected_answer": "3876875",
+  "model_answer": "0",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 1041,
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "shares of common stock issued to employees"
+            },
+            "result": "No matches found for 'shares of common stock issued to employees'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "issued to employees"
+            },
+            "result": "No matches found for 'issued to employees'",
+            "result_length": 42
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "common stock issued"
+            },
+            "result": "No matches found for 'common stock issued'",
+            "result_length": 42
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "shares issued to employees in 2004 and 2003",
+              "num_results": 5
+            },
+            "result": "Found 0 similar excerpts:\n",
+            "result_length": 26
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "stock options",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 448,\n    \"snippet\": \"...e\\tredeemable\\tconvertible\\tpreferred\\tshares\\tand\\tthe\\tcommon\\tstock\\tdeliverable\\tpursuant\\tto\\tin-the-money\\tstock options\\tand\\twarrants\\toutstanding.\\n\\n# Recent\\tAccounting\\tPronouncements\\n\\n\\t\\t\\t\\t\\t\\tIn\\tDecember\\t2004,\\tthe\\tFASB\\tiss...\"\n  }\n]",
+            "result_length": 302
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 448,
+              "context_chunks": 2
+            },
+            "result": "Chunks 446 to 450 (target: 448):\n\n\n--- Chunk 446 ---\nnces\tbetween\tthe\tfinancial\treporting\tand\ttax\tbases\tof\tassets\tand\tliabilities\tand\tare\tmeasured\tusing\tthe\tenacted tax\trates\tand\tlaws\tthat\twill\tbe\tin\teffect\twhen\tsuch\tdifferences\tare\texpected\tto\treverse.\tThe\teffect\ton\tdeferred\ttax\tassets\tand\tliabilities\tof\ta\tchange\tin\ttax\trates\tis recognized\tin\tincome\tin\tthe\tperiod\tthat\tincludes\tthe\tenactment\tdate.\tA\tvaluation\tallowance\tis\trecognized\tagainst\tdeferred\ttax\tassets\tif\tit\tis\tmore\tlikely\tthan\tnot\tthat\t...",
+            "result_length": 3164
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Accounting for Stock Issued to Employees"
+            },
+            "result": "No matches found for 'accounting for stock issued to employees'",
+            "result_length": 63
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "shares issued to employees disclosure",
+              "num_results": 5
+            },
+            "result": "Found 0 similar excerpts:\n",
+            "result_length": 26
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "restricted stock",
+              "max_results": 10
+            },
+            "result": "No matches found for 'restricted stock'",
+            "result_length": 39
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "equity compensation",
+              "max_results": 10
+            },
+            "result": "No matches found for 'equity compensation'",
+            "result_length": 42
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [],
+        "assistant_content": "0",
+        "final_response": true
+      }
+    ],
+    "final_answer": "0",
+    "total_tool_calls": 10,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 17089,
+    "total_output_tokens": 222
+  }
+}

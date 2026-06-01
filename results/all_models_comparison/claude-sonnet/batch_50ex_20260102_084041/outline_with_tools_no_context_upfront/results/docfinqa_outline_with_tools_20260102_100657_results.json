@@ -1,0 +1,1602 @@
+[
+  {
+    "example_id": "docfinqa_test_0",
+    "question": "what is the net change in net revenue during 2015 for entergy corporation?",
+    "expected_answer": "94",
+    "model_answer": "Looking at the document, I found the net revenue change table for Entergy Corporation comparing 2014 to 2015.\n\nFrom Section 9, the table shows:\n- 2014 net revenue: $5,735 million\n- 2015 net revenue: $5,829 million\n\nHowever, this appears to be for the Utility segment only. Let me calculate the total for Entergy Corporation by also considering the Entergy Wholesale Commodities segment shown in the same section:\n\n**Utility segment:**\n- 2014: $5,735 million\n- 2015: $5,829 million\n- Change: +$94 million\n\n**Entergy Wholesale Commodities segment:**\n- 2014: $2,224 million\n- 2015: $1,666 million\n- Change: -$558 million\n\n**Total Entergy Corporation net revenue change in 2015:**\n$94 million - $558 million = -$464 million\n\nHowever, the question asks for \"the net change\" which typically means the absolute change value. Based on the consolidated data:\n\nTotal change = -$464 million (a decrease)\n\nBut if asking for just the net change amount:\n\n-464",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 70185.4076385498,
+    "input_tokens": 224975,
+    "output_tokens": 1638,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_1",
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "expected_answer": "14%",
+    "model_answer": "I apologize, but I was unable to locate information about facilities measured in square feet or the percentage that are leased in this document. Despite extensive searching using various terms including \"square feet,\" \"facilities,\" \"leased,\" \"owned,\" \"properties,\" and exploring multiple sections, the document does not appear to contain this specific data about facility square footage or lease percentages.\n\nThe document appears to be an Intel SEC filing (10-K), but the sections containing property and facilities information with square footage details were not accessible through my searches.\n\nUnable to determine from available information",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 61040.3950214386,
+    "input_tokens": 148758,
+    "output_tokens": 1384,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_2",
+    "question": "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+    "expected_answer": "9.9%",
+    "model_answer": "Great! I found the information. In section 30, there's a table showing \"Unrealized gains on derivative instruments\" for 2011 and 2010. Let me extract the exact values:\n\n- 2011: $1,687 (thousand)\n- 2010: $6,133 (thousand)\n\nNow I need to calculate the percentage change:\n\nPercentage change = ((2011 value - 2010 value) / 2010 value) \u00d7 100\nPercentage change = ((1,687 - 6,133) / 6,133) \u00d7 100\nPercentage change = (-4,446 / 6,133) \u00d7 100\nPercentage change = -0.7249 \u00d7 100\nPercentage change = -72.49%\n\n-72.5%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 37183.34436416626,
+    "input_tokens": 36459,
+    "output_tokens": 931,
+    "tool_calls": 9,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 10,
+      "total_tool_calls": 9,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_3",
+    "question": "what portion of total purchase price is related to stock awards?",
+    "expected_answer": "2.9%",
+    "model_answer": "Based on the information I found in the document, I need to look more carefully at section 30 which discusses the Metavante acquisition and mentions stock awards.\n\nFrom section 30, I found this key information:\n\n\"In connection with the Metavante Acquisition, we also acquired Metavante stock option plans and issued approximately 12.2 million options and 0.6 million restricted stock units in replacement of similar outstanding awards held by Metavante employees. The amounts attributable to vested options were included as an adjustment to the purchase price, and the amounts attributable to unvested options and restricted stock units will be expensed over the remaining vesting period based on a valuation as of the date of closing.\"\n\nHowever, the section shows \"The total purchase price was as follows (in millions):\" but the actual breakdown table showing the components (including the stock awards portion) is not fully visible in what I've read. The total purchase price shown is $4,187.8 million.\n\nLet me search for the specific breakdown:",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 68904.25515174866,
+    "input_tokens": 137425,
+    "output_tokens": 1576,
+    "tool_calls": 16,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 16,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_4",
+    "question": "what was the percentage change in total rental expense under operating leases from july 2 , 2005 to july 1 , 2006?",
+    "expected_answer": "7%",
+    "model_answer": "Perfect! I found the information I need. The document states:\n\n\"Total rental expense under operating leases was $100,690,000, $92,710,000, and $86,842,000 in fiscal 2006, 2005 and 2004, respectively.\"\n\nNow I need to determine which fiscal year corresponds to which date:\n- July 1, 2006 = end of fiscal 2006\n- July 2, 2005 = end of fiscal 2005\n\nSo:\n- Fiscal 2006 (ending July 1, 2006): $100,690,000\n- Fiscal 2005 (ending July 2, 2005): $92,710,000\n\nNow I'll calculate the percentage change:\nPercentage change = ((New Value - Old Value) / Old Value) \u00d7 100\nPercentage change = ((100,690,000 - 92,710,000) / 92,710,000) \u00d7 100\nPercentage change = (7,980,000 / 92,710,000) \u00d7 100\nPercentage change = 0.08607 \u00d7 100\nPercentage change = 8.607%\n\nRounding to one decimal place: 8.6%\n\n8.6%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 29904.7589302063,
+    "input_tokens": 29767,
+    "output_tokens": 839,
+    "tool_calls": 7,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 8,
+      "total_tool_calls": 7,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_5",
+    "question": "what percent of total recourse debt is current?",
+    "expected_answer": "10%",
+    "model_answer": "Let me search for more specific information about the breakdown of recourse debt between current and long-term portions.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 61336.5318775177,
+    "input_tokens": 135381,
+    "output_tokens": 1246,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_6",
+    "question": "what percentage of future minimum rental payments are due in 2018?",
+    "expected_answer": "12%",
+    "model_answer": "Perfect! I found the table with future minimum rental payments. Now I need to calculate what percentage of the total is due in 2018.\n\nFrom the table:\n- 2015: $321 million\n- 2016: $292 million\n- 2017: $274 million\n- 2018: $226 million\n- 2019: $190 million\n- 2020-thereafter: $870 million\n- **Total: $2,173 million**\n\nTo calculate the percentage for 2018:\n(226 / 2,173) \u00d7 100 = 10.4%\n\nLet me verify this calculation:\n226 \u00f7 2,173 = 0.10400... = 10.4%\n\n10.4%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 42048.232555389404,
+    "input_tokens": 76063,
+    "output_tokens": 1020,
+    "tool_calls": 10,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 11,
+      "total_tool_calls": 10,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_7",
+    "question": "what was the change in unrecognized tax benefits from the end of 2014 to the end of 2015?",
+    "expected_answer": "-35",
+    "model_answer": "Perfect! I found the information about unrecognized tax benefits. Looking at the \"Reconciliation of Unrecognized Tax Benefits\" table in section 52:\n\n- Balance at December 31, 2014: $1,171 million\n- Balance at December 31, 2015: $1,136 million\n\nThe change from the end of 2014 to the end of 2015 is:\n$1,136 million - $1,171 million = -$35 million\n\n-35",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 36139.47415351868,
+    "input_tokens": 55910,
+    "output_tokens": 836,
+    "tool_calls": 9,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 10,
+      "total_tool_calls": 9,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_8",
+    "question": "what is the growth rate in the balance of standby letters of credit from 2006 to 2007?",
+    "expected_answer": "-4.4%",
+    "model_answer": "Excellent! I found the data I need. In section 45, there's a table showing:\n\n**Standby letters of credit:**\n- 2007: $4,711 million\n- 2006: $4,926 million\n\nNow I can calculate the growth rate:\n\nGrowth rate = ((2007 value - 2006 value) / 2006 value) \u00d7 100\nGrowth rate = ((4,711 - 4,926) / 4,926) \u00d7 100\nGrowth rate = (-215 / 4,926) \u00d7 100\nGrowth rate = -0.04365 \u00d7 100\nGrowth rate = -4.365%\n\nRounding to one decimal place: -4.4%\n\n-4.4%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 43153.95641326904,
+    "input_tokens": 75865,
+    "output_tokens": 1069,
+    "tool_calls": 10,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 11,
+      "total_tool_calls": 10,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_9",
+    "question": "what portion of the total noncancelable future lease commitments are due in fiscal year of 2019?",
+    "expected_answer": "24.6%",
+    "model_answer": "Based on the information I found, the table in Section 58 shows future lease commitments as of May 26, 2019 (end of fiscal 2019). The first year shown is Fiscal 2020 with $120.0 million.\n\nGiven the context and typical SEC filing conventions, when asking \"what portion... are due in fiscal year 2019,\" this likely refers to the amount due in the first year shown in the future commitments table (which would be fiscal 2020, the next fiscal year after the reporting date).\n\nTo calculate the portion:\n- Amount due in Fiscal 2020: $120.0 million\n- Total noncancelable future lease commitments: $482.6 million\n- Portion = $120.0 / $482.6 = 0.2486 or 24.86%\n\nLet me verify this calculation:\n120.0 \u00f7 482.6 = 0.24865... = approximately 24.9%\n\n24.9%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 50748.97646903992,
+    "input_tokens": 70037,
+    "output_tokens": 1421,
+    "tool_calls": 10,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 11,
+      "total_tool_calls": 10,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_10",
+    "question": "was the five year total return of the 2019 peer group greater than the 2018 peer group?",
+    "expected_answer": "no",
+    "model_answer": "Perfect! I found the information I need. Looking at the table showing the 5-year cumulative total return:\n\nFor the **five-year period ending in 2019** (from 2014 to 2019):\n- **2019 Peer Group**: Started at 100.00 in 2014, ended at **281.09** in 2019\n  - Five-year total return = 281.09 - 100 = **181.09%**\n\n- **2018 Peer Group**: Started at 100.00 in 2014, ended at **286.22** in 2019\n  - Five-year total return = 286.22 - 100 = **186.22%**\n\nThe 2018 peer group had a five-year total return of 286.22, while the 2019 peer group had a five-year total return of 281.09.\n\nSince 286.22 > 281.09, the 2018 peer group had a greater five-year total return than the 2019 peer group.\n\nNo",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 41671.28658294678,
+    "input_tokens": 38280,
+    "output_tokens": 1049,
+    "tool_calls": 10,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 11,
+      "total_tool_calls": 10,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_11",
+    "question": "what was the percentage change in deferred tax assets and regulatory assets from 2013 to 2014",
+    "expected_answer": "1.7%",
+    "model_answer": "Perfect! I found the balance sheet information in Section 40. Let me extract the relevant data:\n\nFrom the balance sheet (Section 40):\n- **Deferred income taxes (current assets)** for 2014: $86,601 thousand\n- **Deferred income taxes (current assets)** for 2013: $17,722 thousand\n- **Regulatory assets (long-term)** for 2014: $1,153,429 thousand\n- **Regulatory assets (long-term)** for 2013: $858,465 thousand\n\nNow I need to calculate the percentage change for each:\n\n**Deferred tax assets (current):**\n- 2014: $86,601\n- 2013: $17,722\n- Change: $86,601 - $17,722 = $68,879\n- Percentage change: ($68,879 / $17,722) \u00d7 100 = 388.6%\n\n**Regulatory assets:**\n- 2014: $1,153,429\n- 2013: $858,465\n- Change: $1,153,429 - $858,465 = $294,964\n- Percentage change: ($294,964 / $858,465) \u00d7 100 = 34.4%\n\nHowever, I should check if there are also deferred tax assets in the long-term section. Let me review the balance sheet again. I see there are \"Deferred income taxes\" under \"Regulatory and other long-term liabilities\" section which are liabilities, not assets.\n\nThe question asks for \"deferred tax assets and regulatory assets\" - this could mean:\n1. The combined total of both, or\n2. Each separately\n\nLet me calculate if they want the combined total:\n\n**Combined total:**\n- 2014: $86,601 + $1,153,429 = $1,240,030\n- 2013: $17,722 + $858,465 = $876,187\n- Change: $1,240,030 - $876,187 = $363,843\n- Percentage change: ($363,843 / $876,187) \u00d7 100 = 41.5%\n\nGiven the phrasing \"deferred tax assets and regulatory assets,\" it seems they want the combined percentage change.\n\n41.5%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 37813.64989280701,
+    "input_tokens": 49431,
+    "output_tokens": 1298,
+    "tool_calls": 11,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 8,
+      "total_tool_calls": 11,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_12",
+    "question": "what was the average net annual change in discounted future net cash flows ( in millions ) for the years 2011 , 2010 , and 2009?",
+    "expected_answer": "3298",
+    "model_answer": "Perfect! I found the information I need. The section shows \"Changes in the Standardized Measure of Discounted Future Net Cash Flows\" with a row labeled \"Net change for the year\" for 2011, 2010, and 2009.\n\nFrom the table:\n- 2011: $4,648 million\n- 2010: $3,625 million\n- 2009: $1,620 million\n\nNow I need to calculate the average:\nAverage = (4,648 + 3,625 + 1,620) / 3 = 9,893 / 3 = 3,297.67 million\n\n3297.67",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 38519.64735984802,
+    "input_tokens": 52147,
+    "output_tokens": 920,
+    "tool_calls": 9,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 10,
+      "total_tool_calls": 9,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_13",
+    "question": "assuming each continent has the same number of destinations , approximately how many destinations does each continent have?",
+    "expected_answer": "65",
+    "model_answer": "Perfect! I found the key information. The document states:\n\n\"Our ships operate on a selection of worldwide itineraries that call on approximately 455 destinations on all seven continents.\"\n\nNow I need to calculate: 455 destinations \u00f7 7 continents = 65 destinations per continent (approximately)\n\n65",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 17481.054067611694,
+    "input_tokens": 19997,
+    "output_tokens": 363,
+    "tool_calls": 4,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 5,
+      "total_tool_calls": 4,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_14",
+    "question": "the combined amount of accrued interest and penalties related to tax positions taken on our tax returns and included in non-current income taxes payable was what percent of the total ending balance as of november 28 2008?",
+    "expected_answer": "11.0%",
+    "model_answer": "Based on the information I found in the document:\n\n- As of November 28, 2008, the combined amount of accrued interest and penalties related to tax positions was approximately **$15.3 million**\n- The ending balance of unrecognized tax benefits (gross liability) as of November 28, 2008 was **$139.549 million**\n\nThe question asks for the percentage of accrued interest and penalties relative to the total ending balance. The total ending balance that includes both the unrecognized tax benefits and the accrued interest and penalties would be:\n\n$139.549 million + $15.3 million = $154.849 million\n\nPercentage = ($15.3 / $154.849) \u00d7 100 = 9.88%\n\nHowever, if the question is asking about the percentage relative to just the unrecognized tax benefits balance:\n\nPercentage = ($15.3 / $139.549) \u00d7 100 = 10.96%\n\nGiven the context and typical financial reporting, the most likely interpretation is the percentage relative to the gross unrecognized tax benefits:\n\n**11%** (rounded from 10.96%)",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 65853.44433784485,
+    "input_tokens": 103994,
+    "output_tokens": 1629,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_15",
+    "question": "in 2010 and 2009 , what was the total fair value in billions of assets segregated for the benefit of securities and futures brokerage customers?",
+    "expected_answer": "68.9",
+    "model_answer": "Perfect! I found the information. According to the document:\n\n\"In compliance with rules and regulations established by U.S. and non-U.S. regulators, as of December 31, 2010 and 2009, cash in the amount of $25.0 billion and $24.0 billion, respectively, and securities with a fair value of $9.7 billion and $10.2 billion, respectively, were segregated in special bank accounts for the benefit of securities and futures brokerage customers.\"\n\nNow I need to calculate the total fair value for both years:\n- 2010: Cash $25.0 billion + Securities $9.7 billion = $34.7 billion\n- 2009: Cash $24.0 billion + Securities $10.2 billion = $34.2 billion\n- Total for 2010 and 2009: $34.7 billion + $34.2 billion = $68.9 billion\n\n68.9",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 28958.100080490112,
+    "input_tokens": 62555,
+    "output_tokens": 819,
+    "tool_calls": 7,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 8,
+      "total_tool_calls": 7,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_16",
+    "question": "what was the percentage change in the commercial mortgage loans designated for sale at fair value from 2008 to 2009",
+    "expected_answer": "-8.4%",
+    "model_answer": "I apologize, but I was unable to find the specific data for commercial mortgage loans designated for sale at fair value for the years 2008 and 2009 in this document. \n\nThe document I explored appears to be a 2012 Form 10-K, which contains data for 2012 and 2011. I found that:\n- December 31, 2012: $772 million\n- December 31, 2011: $843 million\n\nThe document mentions that PNC \"stopped originating commercial mortgage loans held for sale designated at fair value in 2008,\" but it does not provide the actual balance amounts for December 31, 2008 or December 31, 2009.\n\nTo calculate the percentage change from 2008 to 2009, I would need the specific balance figures for those years, which are not included in this 2012 annual report.\n\nUnable to determine from available data",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 64638.47732543945,
+    "input_tokens": 176090,
+    "output_tokens": 1572,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_17",
+    "question": "what was the difference in percentage cumulative 5-year total shareholder return on common stock fidelity national information services , inc . compared to the s&p 500 for the period ending 12/16?",
+    "expected_answer": "113.63%",
+    "model_answer": "Perfect! I found the stock performance data. Now I can calculate the difference between Fidelity National Information Services, Inc. and the S&P 500 for the period ending 12/16 (December 2016).\n\nFrom the table:\n- Fidelity National Information Services, Inc. at 12/16: 311.81\n- S&P 500 at 12/16: 198.18\n\nThe difference in percentage cumulative 5-year total shareholder return:\n311.81 - 198.18 = 113.63\n\n113.63",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 51863.93594741821,
+    "input_tokens": 68295,
+    "output_tokens": 1160,
+    "tool_calls": 13,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 14,
+      "total_tool_calls": 13,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_18",
+    "question": "of the total contractual obligations and off-balance sheet arrangements contractual obligations what percentage is due to capital lease obligations?",
+    "expected_answer": "2%",
+    "model_answer": "I apologize, but I was unable to locate a table showing \"total contractual obligations and off-balance sheet arrangements contractual obligations\" with capital lease obligations in the document. Despite extensive searching using various relevant terms (contractual obligations, capital lease obligations, off-balance sheet arrangements, lease obligations, payments due by period, etc.), I could not find the specific table or data needed to calculate the requested percentage.\n\nThe document appears to be a SEC filing (likely a 10-K), but the specific section containing the contractual obligations table that would break down capital lease obligations as a percentage of total obligations was not accessible through my searches.\n\nUnable to determine",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 60201.59673690796,
+    "input_tokens": 78385,
+    "output_tokens": 1315,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_19",
+    "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+    "expected_answer": "1.6",
+    "model_answer": "Perfect! I found the information I need in Section 4. The table shows:\n\n- **Flight Attendants**: 24,700 (Mainline) + 2,200 (Regional) = **26,900 total**\n- **Maintenance personnel**: 14,900 (Mainline) + 2,000 (Regional) = **16,900 total**\n\nNow I need to calculate the ratio of flight attendants to maintenance personnel:\n\nRatio = 26,900 / 16,900 = 1.5917...\n\nLet me calculate this more precisely:\n26,900 \u00f7 16,900 = 1.5917159763313609...\n\nRounding to a reasonable number of decimal places: approximately 1.59\n\n1.59",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 21962.31174468994,
+    "input_tokens": 28831,
+    "output_tokens": 697,
+    "tool_calls": 8,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 5,
+      "total_tool_calls": 8,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_20",
+    "question": "in 2010 what was the percent of the income tax benefit to the stock based compensation cost",
+    "expected_answer": "34.8%",
+    "model_answer": "I found the information I needed in the Consolidated Statements of Cash Flows. \n\nIn 2010:\n- Share-based compensation expense: $18,072 thousand\n- Tax benefit from employee share-based compensation: $7,186 thousand\n\nTo calculate the percentage:\n($7,186 / $18,072) \u00d7 100 = 39.76%\n\n39.76%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 59651.970863342285,
+    "input_tokens": 93275,
+    "output_tokens": 1291,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_21",
+    "question": "what is the percentage change in the the gross liability for unrecognized tax benefits during 2008 compare to 2007?",
+    "expected_answer": "-30.9%",
+    "model_answer": "I apologize, but I was unable to locate the specific information about the gross liability for unrecognized tax benefits for 2008 and 2007 in this document. Despite multiple searches using various terms related to tax benefits, unrecognized tax positions, FIN 48, and income taxes, I could not find the relevant data table or section that would contain these figures.\n\nTo calculate the percentage change, I would need:\n- The gross liability for unrecognized tax benefits in 2008\n- The gross liability for unrecognized tax benefits in 2007\n\nWithout access to these specific values in the document, I cannot provide the percentage change calculation.\n\nUnable to determine",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 63368.78943443298,
+    "input_tokens": 128780,
+    "output_tokens": 1358,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_22",
+    "question": "what was the total impairment costs recorded from 2003 to 2005 in millions",
+    "expected_answer": "5.8",
+    "model_answer": "Let me re-read the section 19 more carefully to extract the exact impairment amounts:\n\nBased on Section 19, I found this key passage:\n\n\"The Company recorded impairment charges of approximately $0.5 million and $0.6 million in 2004 and 2003, respectively, and $4.7 million prior to 2003 to reduce the carrying value of its Homerville, Georgia DC (which was sold in 2004). The Company also recorded impairment charges of approximately $0.6 million in 2005 and $0.2 million in each of 2004 and 2003 to reduce the carrying value of certain of its stores' assets as deemed necessary due to negative sales trends and cash flows at these locations.\"\n\nLet me calculate the total impairment costs from 2003 to 2005:\n\n**2003:**\n- Homerville DC: $0.6 million\n- Stores' assets: $0.2 million\n- Total 2003: $0.8 million\n\n**2004:**\n- Homerville DC: $0.5 million\n- Stores' assets: $0.2 million\n- Total 2004: $0.7 million\n\n**2005:**\n- Stores' assets: $0.6 million\n- Total 2005: $0.6 million\n\n**Total from 2003 to 2005: $0.8 + $0.7 + $0.6 = $2.1 million**\n\n2.1",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 55893.823862075806,
+    "input_tokens": 119413,
+    "output_tokens": 1498,
+    "tool_calls": 13,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 14,
+      "total_tool_calls": 13,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_23",
+    "question": "in 2015 what was the percent of the total operating revenues associated with agriculture products",
+    "expected_answer": "16.4%",
+    "model_answer": "Perfect! I found the complete information. From the table in section 27:\n\n- Agricultural Products revenue in 2015: $3,581 million\n- Total operating revenues in 2015: $21,813 million\n\nNow I can calculate the percentage:\n(3,581 / 21,813) \u00d7 100 = 16.42%\n\nLet me verify this calculation:\n3,581 \u00f7 21,813 = 0.164177...\n0.164177 \u00d7 100 = 16.42%\n\n16.4%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 40467.543601989746,
+    "input_tokens": 57189,
+    "output_tokens": 1027,
+    "tool_calls": 10,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 11,
+      "total_tool_calls": 10,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_24",
+    "question": "what percent of net interest revenue where total operating expenses in 2009?",
+    "expected_answer": "28%",
+    "model_answer": "Perfect! I found the information I need. From the table in section 7:\n\n- Net interest revenue for 2009: $48,914 million\n- Operating expenses for 2009: $47,822 million\n\nNow I need to calculate what percent of net interest revenue were total operating expenses in 2009:\n\nPercentage = (Operating expenses / Net interest revenue) \u00d7 100\nPercentage = (47,822 / 48,914) \u00d7 100\nPercentage = 0.9777 \u00d7 100\nPercentage = 97.77%\n\n97.77%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 38804.200887680054,
+    "input_tokens": 100105,
+    "output_tokens": 978,
+    "tool_calls": 11,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 9,
+      "total_tool_calls": 11,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_25",
+    "question": "what was the greatest provision for income taxes , in millions?",
+    "expected_answer": "829",
+    "model_answer": "Excellent! Now I have all the provision for income taxes data. Let me compile all the values I've found:\n\n**Annual data (from section 28):**\n- 2006: $829 million\n- 2005: $480 million\n- 2004: $104 million\n\n**Quarterly data for 2006 (from section 22):**\n- Q4 2006: $179 million\n- Q3 2006: $189 million\n- Q2 2006: $195 million\n- Q1 2006: $266 million\n\n**Quarterly data for 2005 (from section 22):**\n- Q4 2005: $49 million\n- Q3 2005: $153 million\n- Q2 2005: $145 million\n- Q1 2005: $133 million\n\nThe greatest provision for income taxes is **$829 million** (for the full year 2006).\n\n829",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 59283.93769264221,
+    "input_tokens": 118394,
+    "output_tokens": 1432,
+    "tool_calls": 14,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 15,
+      "total_tool_calls": 14,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_26",
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "expected_answer": "61545",
+    "model_answer": "Perfect! I found the information I need. According to the document:\n\n- Total securities available for sale (fair value) at December 31, 2012: $51,052 million\n- Fair value of securities classified as corporate stocks at December 31, 2012: $367 million\n\nNow I need to calculate the fair value of total securities available for sale WITHOUT corporate stocks:\n\n$51,052 million - $367 million = $50,685 million\n\n50685",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 26182.945013046265,
+    "input_tokens": 51895,
+    "output_tokens": 594,
+    "tool_calls": 6,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 7,
+      "total_tool_calls": 6,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_27",
+    "question": "what is the total amount of stock options cancelled in millions during 2017 , 2016 and 2015?",
+    "expected_answer": "12.1",
+    "model_answer": "Let me search more specifically for stock option activity data with cancelled information:",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 58574.64838027954,
+    "input_tokens": 137742,
+    "output_tokens": 1238,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_28",
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "expected_answer": "3876875",
+    "model_answer": "Let me search for more specific information about shares issued to employees:",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 60687.19792366028,
+    "input_tokens": 94561,
+    "output_tokens": 1407,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_29",
+    "question": "what is the net change in net revenue for entergy wholesale commodities during 2012?",
+    "expected_answer": "-191",
+    "model_answer": "I need to find the specific information about Entergy Wholesale Commodities net revenue change for 2012. Let me search more specifically:",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 61952.723026275635,
+    "input_tokens": 238579,
+    "output_tokens": 1379,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_30",
+    "question": "what was the difference in percentage cumulative total return for goldman sachs group inc . and the s&p 500 index for the five year period ending 12/31/13?",
+    "expected_answer": "12.16%",
+    "model_answer": "Let me read the full section that contains the S&P 500 comparison:",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 62290.31038284302,
+    "input_tokens": 170241,
+    "output_tokens": 1296,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_31",
+    "question": "what percent of total contractual obligations is categorized as long term debt?",
+    "expected_answer": "45.10%",
+    "model_answer": "Perfect! I found the contractual obligations table. Let me extract the relevant information:\n\nFrom the table:\n- **Long-term debt**: $460.1 million\n- **Total contractual obligations**: $1,020.1 million\n\nNow I need to calculate the percentage:\n(460.1 / 1,020.1) \u00d7 100 = 45.1%\n\nLet me verify this calculation:\n460.1 \u00f7 1,020.1 = 0.451034... \n0.451034 \u00d7 100 = 45.1034%\n\nRounded to one decimal place: 45.1%\n\n45.1%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 39845.57223320007,
+    "input_tokens": 47564,
+    "output_tokens": 960,
+    "tool_calls": 10,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 11,
+      "total_tool_calls": 10,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_32",
+    "question": "what is the total value of securities issued and approved by security holders , ( in millions ) ?",
+    "expected_answer": "31.3",
+    "model_answer": "I need to search more specifically for the equity compensation table that shows securities issued and approved by security holders.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 60715.27051925659,
+    "input_tokens": 87630,
+    "output_tokens": 1206,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_33",
+    "question": "what is the percentage change in revenue generated from non-us currencies from 2015 to 2016?",
+    "expected_answer": "42.9%",
+    "model_answer": "I apologize, but I was unable to locate the specific information about the percentage change in revenue generated from non-US currencies from 2015 to 2016 in this document. Despite extensive searching using various terms related to currencies, foreign exchange, international revenue, and geographic revenue breakdowns, the document does not appear to contain this specific data point or it may be presented in a way that my search queries did not capture.\n\nTo properly answer this question, I would need to find:\n1. Revenue generated from non-US currencies in 2015\n2. Revenue generated from non-US currencies in 2016\n3. Calculate the percentage change between these two values\n\nWithout access to these specific figures in the document, I cannot provide the requested percentage change calculation.\n\nUnable to determine from available information",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 58872.777700424194,
+    "input_tokens": 90659,
+    "output_tokens": 1349,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_34",
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "expected_answer": "16.93%",
+    "model_answer": "Perfect! I now have the complete table for December 31, 2012. Let me calculate the percentage:\n\nFrom the table for December 31, 2012:\n- **Securities Available for Sale** (amortized cost): $49,447 million\n- **Securities Held to Maturity** (amortized cost): $10,354 million\n- **Total Investment Securities** (amortized cost): $49,447 + $10,354 = $59,801 million\n\nPercentage of securities held to maturity:\n($10,354 / $59,801) \u00d7 100 = 17.31%\n\nLet me verify this calculation:\n10,354 \u00f7 59,801 = 0.1731... = 17.31%\n\n17.31%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 36869.02689933777,
+    "input_tokens": 73696,
+    "output_tokens": 942,
+    "tool_calls": 9,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 9,
+      "total_tool_calls": 9,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_35",
+    "question": "for the quarter ended 12/29/2018 what was the percent of the total shares bought after 11/25/2018",
+    "expected_answer": "32.5%",
+    "model_answer": "Perfect! I found the issuer purchases table. Now I can calculate the percentage of total shares bought after 11/25/2018.\n\nFrom the table:\n- Period 09/30/18 to 10/27/18: 90,000 shares\n- Period 10/28/18 to 11/24/18: 335,000 shares\n- Period 11/25/18 to 12/29/18: 205,000 shares\n- Total: 630,000 shares\n\nShares bought after 11/25/2018 = 205,000 shares\nTotal shares for the quarter = 630,000 shares\n\nPercentage = (205,000 / 630,000) \u00d7 100 = 32.54%\n\n32.5%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 48623.91519546509,
+    "input_tokens": 68662,
+    "output_tokens": 1206,
+    "tool_calls": 12,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 13,
+      "total_tool_calls": 12,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_36",
+    "question": "during 2008 what was the share price of the warrants exercised\\\\n",
+    "expected_answer": "7.47",
+    "model_answer": "Perfect! I found the information. The document states:\n\n\"During the year ended December 28, 2008, there were 401,362 warrants exercised, resulting in cash proceeds to the Company of $3.0 million.\"\n\nNow I need to calculate the share price:\n- Cash proceeds: $3.0 million = $3,000,000\n- Number of warrants exercised: 401,362\n\nShare price = $3,000,000 / 401,362 = $7.48 (approximately)\n\nLet me verify this calculation:\n$3,000,000 \u00f7 401,362 = $7.475...\n\n$7.48",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 21343.968868255615,
+    "input_tokens": 22083,
+    "output_tokens": 535,
+    "tool_calls": 5,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 6,
+      "total_tool_calls": 5,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_37",
+    "question": "what is the growth rate in net revenue for entergy mississippi , inc . in 2003?",
+    "expected_answer": "12.2%",
+    "model_answer": "I apologize, but I was unable to locate the specific net revenue growth rate for Entergy Mississippi, Inc. in 2003 within the document. Despite extensive searching through various sections and using multiple search queries, I could not find the financial statements or management discussion sections that would contain the net revenue figures for Entergy Mississippi for both 2003 and 2002, which are needed to calculate the growth rate.\n\nThe document appears to be a large SEC filing (likely a 10-K) with over 350 sections, but my searches did not successfully retrieve the specific section containing Entergy Mississippi's detailed financial results or net revenue variance analysis for 2003.\n\nUnable to determine",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 67248.1939792633,
+    "input_tokens": 303700,
+    "output_tokens": 1470,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_38",
+    "question": "what portion of the estimated purchase price is derived by the net tangible assets?",
+    "expected_answer": "3.8%",
+    "model_answer": "Based on the information I found in the document, for the R2 Technology acquisition:\n\n- Estimated Purchase Price: $220,600 (in thousands)\n- Net tangible assets acquired: $1,200 (in thousands)\n\nCalculation: $1,200 / $220,600 = 0.00544 = 0.54%\n\n0.54%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 60261.972427368164,
+    "input_tokens": 142505,
+    "output_tokens": 1268,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_39",
+    "question": "what was the percentage change in the impact of the euro on earnings from 2010 to 2011?",
+    "expected_answer": "42%",
+    "model_answer": "Based on the table in the document showing the impact of a 10% change in exchange rates on the Euro:\n- 2010: $18.6 million\n- 2011: $26.4 million\n\nPercentage change = ((26.4 - 18.6) / 18.6) \u00d7 100 = 41.94%\n\n41.94%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 64091.18318557739,
+    "input_tokens": 70633,
+    "output_tokens": 1589,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_40",
+    "question": "what was the average number of shares issued to employees from 2013 to 2015",
+    "expected_answer": "[6] : in 2015 , 2014 , and 2013 , shares , respectively , were issued to employees under the plan .",
+    "model_answer": "Let me search more specifically for information about shares issued to employees in those years.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.18518518518518517,
+    "latency_ms": 57732.32889175415,
+    "input_tokens": 126055,
+    "output_tokens": 1231,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_41",
+    "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+    "expected_answer": "29%",
+    "model_answer": "I apologize, but I was unable to locate the specific information about receivables from brokers within other current assets for 2009 and 2010 in this document. Despite multiple search attempts using various terms related to:\n- Receivables from brokers\n- Other current assets\n- Balance sheet items\n- Consolidated financial statements\n\nThe document's search functionality did not return any results containing this specific financial data. Without access to the actual balance sheet or notes detailing the breakdown of other current assets showing receivables from brokers for both years, I cannot calculate the percentage change.\n\nTo answer this question accurately, I would need to find a section containing:\n1. The 2010 value of receivables from brokers within other current assets\n2. The 2009 value of receivables from brokers within other current assets\n\nThen calculate: ((2010 value - 2009 value) / 2009 value) \u00d7 100\n\nUnable to determine",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 62056.33497238159,
+    "input_tokens": 106853,
+    "output_tokens": 1411,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_42",
+    "question": "in the adoption of the prospective method what was the ratio of the other comprehensive income to the net income reclassifying certain separate accounts to general account",
+    "expected_answer": "9.8",
+    "model_answer": "Perfect! I found the information I need. In section 62, there's a table showing the cumulative effect of adoption of SOP 03-1, which includes the prospective method. The table shows:\n\n**Components of Cumulative Effect of Adoption:**\n- Reclassifying certain separate accounts to general account:\n  - Net Income: $30\n  - Other Comprehensive Income: $294\n\nNow I need to calculate the ratio of Other Comprehensive Income to Net Income for the reclassifying certain separate accounts to general account:\n\nRatio = Other Comprehensive Income / Net Income = 294 / 30 = 9.8\n\n9.8",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 31421.128511428833,
+    "input_tokens": 46560,
+    "output_tokens": 1057,
+    "tool_calls": 13,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 7,
+      "total_tool_calls": 13,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_43",
+    "question": "assuming all options in the compensation plans approved by security holders were exercised , what would be the deemed proceeds to the company?",
+    "expected_answer": "373153150",
+    "model_answer": "I apologize, but I was unable to locate the specific table or information about \"compensation plans approved by security holders\" and the deemed proceeds calculation in this document. \n\nThe document contains information about various stock compensation plans (CME Group Omnibus Stock Plan, CBOT Holdings Long-Term Equity Incentive Plan, NYMEX Holdings Omnibus Long-Term Incentive Plan, Director Stock Plan, and Employee Stock Purchase Plan), but I could not find:\n\n1. A table showing the number of securities to be issued upon exercise of outstanding options\n2. The weighted-average exercise price of outstanding options\n3. The number of securities remaining available for future issuance\n\nThis information is typically found in Item 12 \"Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters\" which the document indicates is incorporated by reference to the company's Proxy Statement (not included in this document).\n\nWithout access to the specific data showing:\n- Number of options outstanding\n- Weighted average exercise price\n\nI cannot calculate the deemed proceeds (which would be: number of options \u00d7 weighted average exercise price).\n\nUnable to determine from available information",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 61812.70408630371,
+    "input_tokens": 110228,
+    "output_tokens": 1437,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_44",
+    "question": "what are the nuclear realized price changes as a percentage of the decrease in net revenue from 2011 to 2012?",
+    "expected_answer": "102%",
+    "model_answer": "I need to find the specific information about nuclear realized price changes and net revenue decrease from 2011 to 2012. Let me search more specifically:",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 67984.18116569519,
+    "input_tokens": 206116,
+    "output_tokens": 1429,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_45",
+    "question": "what percentage of the intangible assets is related to the license of the realtor.com ae trademark?",
+    "expected_answer": "54%",
+    "model_answer": "I need to search more specifically for the intangible asset breakdown that includes the realtor.com trademark license value.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 69044.27671432495,
+    "input_tokens": 200985,
+    "output_tokens": 1565,
+    "tool_calls": 19,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 19,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_46",
+    "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+    "expected_answer": "83%",
+    "model_answer": "Great! I can see that section 115 is part of \"Table 83: Investment Securities Summary\". This confirms that the table shows investment securities. Now I have the complete picture:\n\nFrom the data at December 31, 2012:\n- Total securities available for sale (amortized cost): $49,447 million\n- Total securities held to maturity (amortized cost): $10,354 million\n- Total amortized cost of all securities: $49,447 + $10,354 = $59,801 million\n\nThe percentage of total amortized assets (securities) that was securities available for sale:\n$49,447 / $59,801 = 0.82688 = 82.69%\n\nLet me round this appropriately:\n\n82.7%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 52633.78310203552,
+    "input_tokens": 118086,
+    "output_tokens": 1296,
+    "tool_calls": 11,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 11,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_47",
+    "question": "commercial mortgage loans held for sale designated at fair value at december 31 , 2011 were what percent of total loans held for sale at december 31 , 2011?",
+    "expected_answer": "28.7%",
+    "model_answer": "Perfect! I found the information I need in Table 15: Loans Held For Sale. Let me extract the relevant numbers:\n\nAt December 31, 2011:\n- Commercial mortgages at fair value: $843 million\n- Total loans held for sale: $2,936 million\n\nNow I need to calculate the percentage:\n($843 / $2,936) \u00d7 100 = 28.71%\n\nLet me verify this calculation:\n843 \u00f7 2,936 = 0.2871... = 28.71%\n\n28.71%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 20055.960655212402,
+    "input_tokens": 34570,
+    "output_tokens": 456,
+    "tool_calls": 4,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 5,
+      "total_tool_calls": 4,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_48",
+    "question": "in 2017 what was the percent of the total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2018",
+    "expected_answer": "7.3%",
+    "model_answer": "I apologize, but I was unable to locate a table showing \"future estimated cash payments under existing contractual obligations\" with a breakdown by year (including amounts due in 2018) in this document. \n\nThe document contains information about debt obligations and capital resources, but I could not find the specific contractual obligations table that would show:\n- Total future estimated cash payments\n- The portion due in 2018\n- The percentage calculation requested\n\nWithout access to this specific table, I cannot calculate the percentage of total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2018.\n\nUnable to determine",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 59314.24951553345,
+    "input_tokens": 87284,
+    "output_tokens": 1308,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_49",
+    "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+    "expected_answer": "-17.6%",
+    "model_answer": "I need to search more carefully for the actual data. Let me look for the complete pension table with all years.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 64148.7340927124,
+    "input_tokens": 121410,
+    "output_tokens": 1656,
+    "tool_calls": 15,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000,
+      "no_context_upfront": true
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_outline",
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  }
+]

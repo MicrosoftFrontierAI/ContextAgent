@@ -1,0 +1,225 @@
+{
+  "example_id": "docfinqa_test_28",
+  "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+  "expected_answer": "3876875",
+  "model_answer": "No data available.",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 4765,
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total shares of common stock issued to employees 2004 2003"
+            },
+            "result": "No results found for query: 'total shares of common stock issued to employees 2004 2003'",
+            "result_length": 88
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Portions\\tof\\tthe\\tregistrant's\\tdefinitive\\tproxy\\tstatement\\tfor\\tthe\\t2005\\tAnnual\\tMeet\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: With\\tlimited\\texceptions,\\twe\\tare\\tnot\\ta\\tparty\\tto\\tthe\\tactual\\ttrades\\tthat\\toccur\\ton\\to\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: \\u2022\\tCommon\\tliquidity\\tpool\\t\\u2014\\tThe\\tla...",
+            "result_length": 7779
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares of common stock issued to employees"
+            },
+            "result": "No results found for query: 'shares of common stock issued to employees'",
+            "result_length": 72
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "common stock issued to employees"
+            },
+            "result": "No results found for query: 'common stock issued to employees'",
+            "result_length": 62
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "common stock issued 2004 2003"
+            },
+            "result": "No results found for query: 'common stock issued 2004 2003'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "common stock issued"
+            },
+            "result": "No results found for query: 'common stock issued'",
+            "result_length": 49
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued to employees"
+            },
+            "result": "No results found for query: 'shares issued to employees'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued 2004 2003"
+            },
+            "result": "No results found for query: 'shares issued 2004 2003'",
+            "result_length": 53
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued"
+            },
+            "result": "No results found for query: 'shares issued'",
+            "result_length": 43
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares of common stock"
+            },
+            "result": "No results found for query: 'shares of common stock'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "common stock"
+            },
+            "result": "[\n  {\n    \"section_id\": \"30\",\n    \"section_title\": \"Section 31: Our\\tbroker-dealer\\tclients\\tbuy\\tand\\tsell\\tfixed-income\\tsecurities\\tdirectly\\twith\\tthe\",\n    \"snippet\": \"...ents\\tor\\ttheir\\taffiliates\\tbeneficially\\town,\\tin\\tthe\\taggregate,\\tapproximately\\t45.0%\\tof\\tour\\toutstanding\\tcommon stock.\\tThese\\tbroker-dealer\\tclients\\thave\\tstrategic\\tinterests\\tthat\\tare\\tdifferent\\tfrom\\tours\\tand\\tthose\\tof\\tour...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"32\",\n    \"section_titl...",
+            "result_length": 1318
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "49"
+            },
+            "result": "Section ID: 49\nTitle: Section 50: | 2020 | 22,099 | 28,087 |\nType: text\nLevel: 1\n\nContent:\n| 2020 | 22,099 | 28,087 |\n| 2021 | 27,908 | 35,365 |\n| 2022 | 19,405 | 19,404 |\n| Total\\tnet\\toperating\\tloss\\tcarryforwards\\t\u2014\\tU.S. | 89,719 | 104,671 |\n| Net\\toperating\\tloss\\tcarryforwards\\t\u2014\\tForeign |  |  |\n| No\\texpiration\\tdate | 12,726 | 16,738 |\n| Total\\tnet\\toperating\\tloss\\tcarryforwards | $102,445 | $121,409 |\n\n\t\t\t\t\t\tAs\tof\tDecember\t31,\t2004,\tthe\tCompany\thas\tnet\toperating\tloss\tcarryforwards\tof...",
+            "result_length": 4936
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "employees shares issued"
+            },
+            "result": "No results found for query: 'employees shares issued'",
+            "result_length": 53
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued to employees 2004 2003"
+            },
+            "result": "No results found for query: 'shares issued to employees 2004 2003'",
+            "result_length": 66
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued to employees"
+            },
+            "result": "No results found for query: 'shares issued to employees'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "No data available."
+      }
+    ],
+    "final_answer": "No data available.",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 91610,
+    "total_output_tokens": 290
+  }
+}

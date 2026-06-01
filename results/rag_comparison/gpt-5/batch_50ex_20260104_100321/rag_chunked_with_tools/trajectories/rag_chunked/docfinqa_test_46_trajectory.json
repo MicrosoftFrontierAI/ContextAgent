@@ -1,0 +1,33 @@
+{
+  "example_id": "docfinqa_test_46",
+  "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+  "expected_answer": "83%",
+  "model_answer": "49,447 \u00f7 59,801 \u00d7 100 = 82.7%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9881,
+    "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [],
+        "assistant_content": "49,447 \u00f7 59,801 \u00d7 100 = 82.7%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "49,447 \u00f7 59,801 \u00d7 100 = 82.7%",
+    "total_tool_calls": 0,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 3765,
+    "total_output_tokens": 20
+  }
+}

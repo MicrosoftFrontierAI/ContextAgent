@@ -1,0 +1,235 @@
+{
+  "example_id": "docfinqa_test_16",
+  "question": "what was the percentage change in the commercial mortgage loans designated for sale at fair value from 2008 to 2009",
+  "expected_answer": "-8.4%",
+  "model_answer": "-81.6%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 7924,
+    "question": "what was the percentage change in the commercial mortgage loans designated for sale at fair value from 2008 to 2009",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "commercial mortgage loans designated for sale at fair value",
+              "max_results": 10
+            },
+            "result": "No matches found for 'commercial mortgage loans designated for sale at fair value'",
+            "result_length": 82
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "commercial mortgage loans",
+              "max_results": 10
+            },
+            "result": "No matches found for 'commercial mortgage loans'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "loans designated for sale at fair value",
+              "max_results": 10
+            },
+            "result": "No matches found for 'loans designated for sale at fair value'",
+            "result_length": 62
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "fair value",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 356,\n    \"snippet\": \"...\\tportfolio\\tincluded\\ta\\tnet unrealized\\tgain\\tof\\t$1.6\\tbillion,\\twhich\\trepresented\\tthe\\tdifference\\tbetween\\tfair value\\tand\\tamortized\\tcost.\\tThe\\tcomparable\\tamount\\tat\\tDecember\\t31,\\t2011\\twas\\ta net\\tunrealized\\tloss\\tof\\t$41\\tmil...\"\n  },\n  {\n    \"chunk_id\": 372,\n    \"snippet\": \"...or\\twhich\\twe\\thave\\trecorded an\\tOTTI\\tcredit\\tloss\\ttotaled\\t$150\\tmillion\\tand\\tthe\\trelated\\tsecurities\\thad\\ta\\tfair value\\tof\\t$3.7\\tbillion.\\n\\nThe\\tfai...",
+            "result_length": 2669
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "2008",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 219,\n    \"snippet\": \"...ire\\tfrom\\tPNC\\tin April\\t2013.\\n\\nJoan\\tL.\\tGulley\\thas\\tserved\\tas\\tChief\\tHuman\\tResources\\tOfficer\\tsince\\tApril\\t2008. She\\twas\\tappointed\\tSenior\\tVice\\tPresident\\tin\\tApril\\t2008\\tand\\tthen\\tExecutive\\tVice President\\tin\\tFebruar...\"\n  },\n  {\n    \"chunk_id\": 220,\n    \"snippet\": \"...ief\\tExecutive\\tOfficer\\tfor\\tPNC's wealth\\tmanagement\\tbusiness\\tfrom\\t2002\\tto\\t2006.\\tFrom\\t1998\\tuntil\\tApril\\t2008, she\\tserved\\tas\\tExecutive\\tVice\\tPresident...",
+            "result_length": 2773
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "2009",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 52,\n    \"snippet\": \"...and\\tthe\\tregulators,\\tincluding\\tthe\\tCredit\\tCard\\tAccountability, Responsibility,\\tand\\tDisclosure\\tAct\\tof\\t2009\\n\\n(Credit\\tCARD\\tAct),\\tthe\\tSecure\\tand\\tFair\\tEnforcement\\tfor\\tMortgage\\tLicensing Act\\t(the\\tSAFE\\tAct),\\tand\\t...\"\n  },\n  {\n    \"chunk_id\": 162,\n    \"snippet\": \"...rn\\tthat\\tstarted\\tin 2007\\tresulted\\tin\\tPNC\\texperiencing\\thigh\\tlevels\\tof\\tprovision\\tfor\\tcredit\\tlosses.\\tIn 2009,\\tPNC\\treported\\tprovision\\tfor\\tcredit\\tlosses\\...",
+            "result_length": 2580
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "commercial mortgage loans designated for sale at fair value 2008 2009",
+              "num_results": 8
+            },
+            "result": "Found 7 similar excerpts:\n\n\n--- Chunk 671 (similarity: 0.182) ---\non\tof\tan\tAdvanced\tMeasurement Approach\t(AMA).\tUnder\tthe\tAMA\tapproach,\tthe\tresults\tof\tthe\tprogram elements\tdescribed\tabove\tare\tkey\tinputs\tdirectly\tincorporated\tinto\tthe\tcapital calculation\tmethodology.\n\nRisk\tprofessionals\tfrom\tOperational\tRisk\tManagement,\tTechnology\tRisk Management,\tBusiness\tResiliency,\tCompliance,\tand\tLegal\twork\tclosely\twith business\tareas\tto\tevaluate\trisks\tand\thelp\tensure\tthat\tappropriate\tcontrols\tare established...",
+            "result_length": 6018
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n      \"leve...",
+            "result_length": 26356
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "38"
+            },
+            "result": "Section: Section 39: | Subordinated\\tdebt | 7,299 | 8,321 |\nType: text\n\n| Subordinated\\tdebt | 7,299 | 8,321 |\n| Commercial\\tpaper | 8,453 | 4,271 |\n| Other | 1,962 | 2,368 |\n| Total\\tborrowed\\tfunds | 40,907 | 36,704 |\n| Total | $254,049 | $224,670 |\n\nSee\tthe\tCapital\tand\tLiquidity\tActions\tportion\tof\tthe\tExecutive\tSummary\tsection of\tthis\tItem\t7\tfor\tadditional\tinformation\tregarding\tour\t2012\tcapital\tand\tliquidity activities\tand\t2013\tactivities\tto\tdate.\n\nTotal\tfunding\tsources\tincreased\t$29.4\tbillio...",
+            "result_length": 10644
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "38"
+            },
+            "result": "Section: Section 39: | Subordinated\\tdebt | 7,299 | 8,321 |\nType: text\n\n| Subordinated\\tdebt | 7,299 | 8,321 |\n| Commercial\\tpaper | 8,453 | 4,271 |\n| Other | 1,962 | 2,368 |\n| Total\\tborrowed\\tfunds | 40,907 | 36,704 |\n| Total | $254,049 | $224,670 |\n\nSee\tthe\tCapital\tand\tLiquidity\tActions\tportion\tof\tthe\tExecutive\tSummary\tsection of\tthis\tItem\t7\tfor\tadditional\tinformation\tregarding\tour\t2012\tcapital\tand\tliquidity activities\tand\t2013\tactivities\tto\tdate.\n\nTotal\tfunding\tsources\tincreased\t$29.4\tbillio...",
+            "result_length": 10644
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "38"
+            },
+            "result": "Section: Section 39: | Subordinated\\tdebt | 7,299 | 8,321 |\nType: text\n\n| Subordinated\\tdebt | 7,299 | 8,321 |\n| Commercial\\tpaper | 8,453 | 4,271 |\n| Other | 1,962 | 2,368 |\n| Total\\tborrowed\\tfunds | 40,907 | 36,704 |\n| Total | $254,049 | $224,670 |\n\nSee\tthe\tCapital\tand\tLiquidity\tActions\tportion\tof\tthe\tExecutive\tSummary\tsection of\tthis\tItem\t7\tfor\tadditional\tinformation\tregarding\tour\t2012\tcapital\tand\tliquidity activities\tand\t2013\tactivities\tto\tdate.\n\nTotal\tfunding\tsources\tincreased\t$29.4\tbillio...",
+            "result_length": 10644
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "37"
+            },
+            "result": "Section: Section 38: # Table\t15:\tLoans\tHeld\tFor\tSale\nType: text\n\n# Table\t15:\tLoans\tHeld\tFor\tSale\n\n| In\tmillions | December\t31<br>2012 | December\t31<br>2011 |\n| :--- | :--- | :--- |\n| Commercial\\tmortgages\\tat\\tfair\\tvalue | $772 | $843 |\n| Commercial\\tmortgages\\tat\\tlower\\tof\\tcost\\tor |  |  |\n| market | 620 | 451 |\n| Total\\tcommercial\\tmortgages | 1,392 | 1,294 |\n| Residential\\tmortgages\\tat\\tfair\\tvalue | 2,096 | 1,415 |\n| Residential\\tmortgages\\tat\\tlower\\tof\\tcost\\tor |  |  |\n| market | 124 ...",
+            "result_length": 4011
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "commercial mortgages at fair value",
+              "max_results": 10
+            },
+            "result": "No matches found for 'commercial mortgages at fair value'",
+            "result_length": 57
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "commercial mortgage loans held for sale at fair value",
+              "max_results": 10
+            },
+            "result": "No matches found for 'commercial mortgage loans held for sale at fair value'",
+            "result_length": 76
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "loans held for sale at fair value",
+              "max_results": 10
+            },
+            "result": "No matches found for 'loans held for sale at fair value'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "-81.6%"
+      }
+    ],
+    "final_answer": "-81.6%",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 234875,
+    "total_output_tokens": 336
+  }
+}

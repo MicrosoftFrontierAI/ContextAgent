@@ -1,0 +1,228 @@
+{
+  "example_id": "docfinqa_test_28",
+  "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+  "expected_answer": "3876875",
+  "model_answer": "98,161",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 1041,
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "common stock issued to employees"
+            },
+            "result": "No matches found for 'common stock issued to employees'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "shares issued to employees"
+            },
+            "result": "No matches found for 'shares issued to employees'",
+            "result_length": 49
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "stock issued to employees"
+            },
+            "result": "No matches found for 'stock issued to employees'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "issued to employees"
+            },
+            "result": "No matches found for 'issued to employees'",
+            "result_length": 42
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "common stock issued"
+            },
+            "result": "No matches found for 'common stock issued'",
+            "result_length": 42
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "stock issued"
+            },
+            "result": "No matches found for 'stock issued'",
+            "result_length": 35
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "employee stock"
+            },
+            "result": "No matches found for 'employee stock'",
+            "result_length": 37
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "stock compensation"
+            },
+            "result": "No matches found for 'stock compensation'",
+            "result_length": 41
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "shares issued"
+            },
+            "result": "No matches found for 'shares issued'",
+            "result_length": 36
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "stock options exercised"
+            },
+            "result": "No matches found for 'stock options exercised'",
+            "result_length": 46
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "stock option"
+            },
+            "result": "[\n  {\n    \"chunk_id\": 448,\n    \"snippet\": \"...e\\tredeemable\\tconvertible\\tpreferred\\tshares\\tand\\tthe\\tcommon\\tstock\\tdeliverable\\tpursuant\\tto\\tin-the-money\\tstock options\\tand\\twarrants\\toutstanding.\\n\\n# Recent\\tAccounting\\tPronouncements\\n\\n\\t\\t\\t\\t\\t\\tIn\\tDecember\\t2004,\\tthe\\tFASB\\tis...\"\n  }\n]",
+            "result_length": 301
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 448,
+              "context_chunks": 3
+            },
+            "result": "Chunks 445 to 451 (target: 448):\n\n\n--- Chunk 445 ---\nr client\tcontingent\ton\tits\taggregate\tcommissions\tfor\tthe\tsix-month\tperiod\tcommencing\tJuly\t1,\t2003\tplacing\tit\tamong\tthe\tCompany's\ttop\tfive\tbroker-dealer\tclients\tin terms\tof\tcommissions\tfor\tthat\tperiod.\tDuring\tthe\tdefined\tsix-month\tperiod,\tthe\tbroker-dealer\tclient\tdid\tnot\tmeet\tthe\trefund\tcriteria\tand,\taccordingly,\tthe\tCompany recorded\tthe\tupfront\tfee\tas\tlicense\tfee\trevenue\tat\tthe\tend\tof\tthe\tsix-month\tperiod.\tThis\tis\tthe\tonly\tsuch\trefundable\tagre...",
+            "result_length": 4412
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Statement of Stockholders' Equity"
+            },
+            "result": "No matches found for 'statement of stockholders' equity'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "stockholders' equity"
+            },
+            "result": "No matches found for 'stockholders' equity'",
+            "result_length": 43
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "shares"
+            },
+            "result": "[\n  {\n    \"chunk_id\": 2,\n    \"snippet\": \"...efined\\tby\\tExchange\\tAct\\tRule\\t12b-2)\\t\\t\\t\\t\\tYes\\to\\t\\t\\t\\t\\t\\t\\t\\t\\t\\tNo\\t\\u00fe\\n\\n\\t\\t\\t\\t\\t\\tThe\\taggregate\\tmarket\\tvalue\\tof\\tthe\\tshares\\tof\\tcommon\\tstock\\tand\\tnon-voting\\theld\\tby\\tnon-affiliates\\tof\\tthe\\tregistrant\\twas\\tapproximately\\t$436,820,...\"\n  },\n  {\n    \"chunk_id\": 3,\n    \"snippet\": \"...re\\tof\\tthe\\toutstanding\\tcommon\\tstock\\tof\\tthe\\tregistrant\\ton\\tthat date.\\tAt\\tMarch\\t28,\\t2005,\\tthe\\tnumber\\tof\\tshares\\tof\\tthe\\tregistra...",
+            "result_length": 2810
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "98,161"
+      }
+    ],
+    "final_answer": "98,161",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 24709,
+    "total_output_tokens": 265
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "example_id": "docfinqa_test_42",
+  "question": "in the adoption of the prospective method what was the ratio of the other comprehensive income to the net income reclassifying certain separate accounts to general account",
+  "expected_answer": "9.8",
+  "model_answer": "13.9%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "in the adoption of the prospective method what was the ratio of the other comprehensive income to the net income reclassifying certain separate accounts to general account",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 118184\nSections/Pages: 255\n\nStructure:\n  [0] Section 1: # 10-K\t1\ty06108ke10vk.htm\tHARTFORD\tFINANCIAL\tSERVICES\tGROUP,\tINC.\n  [1] Section 2: # CONTENTS\n  [2] Section 3: As\ta\tholding\tcompany\tthat\tis\tseparate\tand\tdistinct\tfrom\tits\tsubsidiaries,\tThe\tHa\n  [3] Section 4: Life's\ttotal\taccount\tvalue\trelated\tto\tindividual\tannuity\tproducts\twas\t$111.0\tbil\n  [4] Section 5: Institutional\tAnnuities\t\u2014\tInstitutional\tannuities\tarrangements\tar...",
+            "result_length": 9041
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "prospective method adoption"
+            },
+            "result": "No results found for query: 'prospective method adoption'",
+            "result_length": 57
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "reclassifying certain separate accounts to general account"
+            },
+            "result": "No results found for query: 'reclassifying certain separate accounts to general account'",
+            "result_length": 88
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "other comprehensive income"
+            },
+            "result": "No results found for query: 'other comprehensive income'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "net income"
+            },
+            "result": "[\n  {\n    \"section_id\": \"6\",\n    \"section_title\": \"Section 7: Specialty\\tCommercial\\tprovides\\ta\\twide\\tvariety\\tof\\tproperty\\tand\\tcasualty\\tinsurance\\t\",\n    \"snippet\": \"...nts\\tof\\t$116\\tand\\t$127,\\trespectively).\\tAccretion\\tof\\tthese\\tdiscounts\\tdid\\tnot\\thave\\ta\\tmaterial\\teffect\\ton\\tnet income\\tduring\\teither\\t2004\\tor\\t2003.\\n\\nAs\\tof\\tDecember\\t31,\\t2004,\\tnet\\tproperty\\tand\\tcasualty\\treserves\\tfor\\tclaims...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"23\",\n    \"section_t...",
+            "result_length": 1724
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "reclassify separate accounts"
+            },
+            "result": "No results found for query: 'reclassify separate accounts'",
+            "result_length": 58
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "adoption of prospective method"
+            },
+            "result": "No results found for query: 'adoption of prospective method'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "reclassification of separate accounts"
+            },
+            "result": "No results found for query: 'reclassification of separate accounts'",
+            "result_length": 67
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "separate accounts reclassified to general account"
+            },
+            "result": "No results found for query: 'separate accounts reclassified to general account'",
+            "result_length": 79
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "comprehensive income"
+            },
+            "result": "No results found for query: 'comprehensive income'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "prospective method"
+            },
+            "result": "No results found for query: 'prospective method'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "reclassification"
+            },
+            "result": "[\n  {\n    \"section_id\": \"11\",\n    \"section_title\": \"Section 12: Management's\\tDiscussion\\tand\\tAnalysis\\tof\\tFinancial\\tCondition\\tand\\tResults\\tof\\tOpera\",\n    \"snippet\": \"...unction\\twith\\tthe\\tConsolidated\\tFinancial\\tStatements\\tand\\trelated Notes\\tbeginning\\ton\\tpage\\tF-1.\\tCertain\\treclassifications\\thave\\tbeen\\tmade\\tto\\tprior\\tyear\\tfinancial\\tinformation\\tto\\tconform\\tto\\tthe\\tcurrent\\tyear\\tpresentation.\\n\\nC...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"35\",\n    \"section...",
+            "result_length": 3531
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "51"
+            },
+            "result": "Section ID: 51\nTitle: Section 52: In\tdetermining\tthe\tdiscount\trate\tassumption,\tthe\tCompany\tutilizes\tcurrent\tmarket\nType: text\nLevel: 1\n\nContent:\nIn\tdetermining\tthe\tdiscount\trate\tassumption,\tthe\tCompany\tutilizes\tcurrent\tmarket\tinformation\tprovided\tby\tits\tplan\tactuaries,\tincluding\ta\tdiscounted\tcash\tflow\tanalysis\tof the\tCompany's\tpension\tobligation\tand\tgeneral\tmovements\tin\tthe\tcurrent\tmarket\tenvironment.\tIn\tparticular,\tthe\tCompany\tuses\tan\tinterest\trate\tyield\tcurve\tdeveloped\tby\tits plan\tactuaries\tto...",
+            "result_length": 9362
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "net income 2004"
+            },
+            "result": "No results found for query: 'net income 2004'",
+            "result_length": 45
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "other comprehensive income 2004"
+            },
+            "result": "No results found for query: 'other comprehensive income 2004'",
+            "result_length": 61
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "net income"
+            },
+            "result": "[\n  {\n    \"section_id\": \"6\",\n    \"section_title\": \"Section 7: Specialty\\tCommercial\\tprovides\\ta\\twide\\tvariety\\tof\\tproperty\\tand\\tcasualty\\tinsurance\\t\",\n    \"snippet\": \"...nts\\tof\\t$116\\tand\\t$127,\\trespectively).\\tAccretion\\tof\\tthese\\tdiscounts\\tdid\\tnot\\thave\\ta\\tmaterial\\teffect\\ton\\tnet income\\tduring\\teither\\t2004\\tor\\t2003.\\n\\nAs\\tof\\tDecember\\t31,\\t2004,\\tnet\\tproperty\\tand\\tcasualty\\treserves\\tfor\\tclaims...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"23\",\n    \"section_t...",
+            "result_length": 1724
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "13.9%"
+      }
+    ],
+    "final_answer": "13.9%",
+    "total_tool_calls": 16,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 84377,
+    "total_output_tokens": 306
+  }
+}

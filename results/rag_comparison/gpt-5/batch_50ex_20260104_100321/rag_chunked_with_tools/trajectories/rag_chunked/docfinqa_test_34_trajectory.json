@@ -1,0 +1,75 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "12,450 / (48,568 + 12,450) = 20.4%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9673,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Total securities available for sale",
+              "max_results": 5
+            },
+            "result": "No matches found for 'total securities available for sale'",
+            "result_length": 58
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities held to maturity",
+              "max_results": 5
+            },
+            "result": "No matches found for 'securities held to maturity'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "total carrying amount of investment securities",
+              "num_results": 5
+            },
+            "result": "Found 5 similar excerpts:\n\n\n--- Chunk 1086 (similarity: 0.258) ---\n8 |  |  | $3,717 |\n| Residential\\tmortgage-backed |  |  |  |  |  |\n| Agency | \\t 26,081 | 772 |  | $(61) | \\t 26,792 |\n| Non-agency | 6,673 | 152 |  | (1,268) | 5,557 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,101 | 39 |  |  | 1,140 |\n| Non-agency | 2,693 | 80 |  | (17) | 2,756 |\n| Asset-backed |  |  |  |  |  |\n|  | 3,854 | 31 |  | (216) | 3,669 |\n| State\\tand\\tmunicipal | 1,779 | 75 |  | (47) | 1,807 |\n| Other...",
+            "result_length": 4333
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [],
+        "assistant_content": "12,450 / (48,568 + 12,450) = 20.4%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "12,450 / (48,568 + 12,450) = 20.4%",
+    "total_tool_calls": 3,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 18502,
+    "total_output_tokens": 96
+  }
+}

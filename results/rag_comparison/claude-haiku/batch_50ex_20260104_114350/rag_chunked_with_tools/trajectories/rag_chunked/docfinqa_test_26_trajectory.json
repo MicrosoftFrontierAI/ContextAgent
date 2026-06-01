@@ -1,0 +1,280 @@
+{
+  "example_id": "docfinqa_test_26",
+  "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+  "expected_answer": "61545",
+  "model_answer": "Based on the search results, I found the relevant information in Chunk 354. According to the document:\n\n- Total securities available for sale fair value at December 31, 2012: $59,801 million\n- Fair value of securities classified as corporate stocks at December 31, 2012: $367 million\n\nCalculation:\n$59,801 million - $367 million = $59,434 million\n\n$59,434",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9551,
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities available for sale fair value December 31 2012",
+              "max_results": 10
+            },
+            "result": "No matches found for 'securities available for sale fair value december 31 2012'",
+            "result_length": 80
+          },
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "corporate stocks fair value 2012",
+              "max_results": 10
+            },
+            "result": "No matches found for 'corporate stocks fair value 2012'",
+            "result_length": 55
+          },
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "total securities available for sale fair value corporate stocks December 31 2012",
+              "num_results": 10
+            },
+            "result": "Found 10 similar excerpts:\n\n\n--- Chunk 913 (similarity: 0.188) ---\ne\tconditions,\tthe\tembedded\tderivative\tis\trecorded\tseparately from\tthe\thost\tcontract\twith\tchanges\tin\tfair\tvalue\trecorded\tin\tearnings,\tunless\twe elect\tto\taccount\tfor\tthe\thybrid\tinstrument\tat\tfair\tvalue.\n\nWe\thave\telected\ton\tan\tinstrument-by-instrument\tbasis,\tfair\tvalue\tmeasurement for\tcertain\tfinancial\tinstruments\twith\tembedded\tderivatives.\n\nWe\tenter\tinto\tcommitments\tto\toriginate\tresidential\tand\tcommercial\tmortgage loans\tfor\tsale.\tW...",
+            "result_length": 8523
+          }
+        ],
+        "assistant_content": "I need to find information about securities available for sale and specifically the fair value of corporate stocks as of December 31, 2012. Let me search for more specific information."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "investment securities available for sale",
+              "max_results": 10
+            },
+            "result": "No matches found for 'investment securities available for sale'",
+            "result_length": 63
+          },
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "equity securities corporate stocks",
+              "max_results": 10
+            },
+            "result": "No matches found for 'equity securities corporate stocks'",
+            "result_length": 57
+          }
+        ],
+        "assistant_content": "Let me search more specifically for investment securities data:"
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n      \"leve...",
+            "result_length": 26356
+          }
+        ],
+        "assistant_content": "Let me check the document structure to find the relevant section:"
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "168"
+            },
+            "result": "Section: Section 169: | Commercial\\tpaper | 8,383 | 23 | .27 | 3,234 | 9 | .28 | 2,707 | 9 | .33 |\nType: text\n\n| Commercial\\tpaper | 8,383 | 23 | .27 | 3,234 | 9 | .28 | 2,707 | 9 | .33 |\n| Other | 1,947 | 47 | 2.41 | 2,574 | 49 | 1.90 | 2,731 | 41 | 1.50 |\n| Total\\tborrowed\\tfunds | 41,844 | 708 | 1.69 | 35,726 | 826 | 2.31 | 40,180 | 959 | 2.39 |\n| Total\\tinterest-bearing\\tliabilities/interest\\texpense | \\t 181,786 | 1,094 | .60 | \\t 167,063 | 1,494 | .89 | \\t 177,005 | 1,922 | 1.09 |\n| Nonint...",
+            "result_length": 4573
+          }
+        ],
+        "assistant_content": "Let me search for the specific section on securities available for sale:"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Table securities available for sale amortized cost unrealized gains fair value",
+              "max_results": 10
+            },
+            "result": "No matches found for 'table securities available for sale amortized cost unrealized gains fair value'",
+            "result_length": 101
+          }
+        ],
+        "assistant_content": "This section shows interest income analysis but not the fair value data I need. Let me search for a table with securities available for sale fair values:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "equity securities stocks available for sale",
+              "max_results": 10
+            },
+            "result": "No matches found for 'equity securities stocks available for sale'",
+            "result_length": 66
+          }
+        ],
+        "assistant_content": "Let me try a different search:"
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Table 88 investment securities",
+              "max_results": 10
+            },
+            "result": "No matches found for 'table 88 investment securities'",
+            "result_length": 53
+          }
+        ],
+        "assistant_content": "Let me search for investment securities tables:"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "residential mortgage-backed agency non-agency commercial mortgage-backed asset-backed",
+              "max_results": 10
+            },
+            "result": "No matches found for 'residential mortgage-backed agency non-agency commercial mortgage-backed asset-backed'",
+            "result_length": 108
+          }
+        ],
+        "assistant_content": "Let me try searching for specific numbers related to securities:"
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Note 5 investment securities",
+              "max_results": 10
+            },
+            "result": "No matches found for 'note 5 investment securities'",
+            "result_length": 51
+          }
+        ],
+        "assistant_content": "Let me search for Note 5 which typically contains investment securities information:"
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "amortized cost unrealized gains losses fair value securities 2012",
+              "num_results": 10
+            },
+            "result": "Found 10 similar excerpts:\n\n\n--- Chunk 1059 (similarity: 0.318) ---\nsh\tflows.\tPurchased impaired\tloans\twith\thomogeneous\tconsumer,\tresidential\treal\testate\tand\tsmaller balance\tcommercial\tloans\twith\tcommon\trisk\tcharacteristics\tare\taggregated\tinto pools\twhere\tappropriate.\tCommercial\tloans\twith\ta\ttotal\tcommitment\tgreater\tthan a\tdefined\tthreshold\tare\taccounted\tfor\tindividually.\tThe\texcess\tof\tcash\tflows\n\nexpected\tat\tacquisition\tover\tthe\testimated\tfair\tvalue\tis\treferred\tto\tas\tthe accretable\tyield\tand\tis...",
+            "result_length": 8307
+          }
+        ],
+        "assistant_content": "Let me try a broader search:"
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "corporate stocks equity investments December 31 2012",
+              "max_results": 10
+            },
+            "result": "No matches found for 'corporate stocks equity investments december 31 2012'",
+            "result_length": 75
+          }
+        ],
+        "assistant_content": "Let me search more specifically for the securities table with corporate stocks:"
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "total securities available for sale 2012 corporate stocks equity",
+              "num_results": 15
+            },
+            "result": "Found 8 similar excerpts:\n\n\n--- Chunk 913 (similarity: 0.125) ---\ne\tconditions,\tthe\tembedded\tderivative\tis\trecorded\tseparately from\tthe\thost\tcontract\twith\tchanges\tin\tfair\tvalue\trecorded\tin\tearnings,\tunless\twe elect\tto\taccount\tfor\tthe\thybrid\tinstrument\tat\tfair\tvalue.\n\nWe\thave\telected\ton\tan\tinstrument-by-instrument\tbasis,\tfair\tvalue\tmeasurement for\tcertain\tfinancial\tinstruments\twith\tembedded\tderivatives.\n\nWe\tenter\tinto\tcommitments\tto\toriginate\tresidential\tand\tcommercial\tmortgage loans\tfor\tsale.\tWe...",
+            "result_length": 6915
+          }
+        ],
+        "assistant_content": "Let me try searching for the specific table structure:"
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Table 86 87 88 89 securities",
+              "max_results": 10
+            },
+            "result": "No matches found for 'table 86 87 88 89 securities'",
+            "result_length": 51
+          }
+        ],
+        "assistant_content": "Let me search for \"Table\" with specific numbers that might be in the securities table:"
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "US Treasury government agencies state municipal other debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'us treasury government agencies state municipal other debt'",
+            "result_length": 81
+          }
+        ],
+        "assistant_content": "Let me try searching for specific security types with numbers:"
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "BlackRock equity investments fair value 2012",
+              "num_results": 10
+            },
+            "result": "Found 10 similar excerpts:\n\n\n--- Chunk 902 (similarity: 0.366) ---\n\tagreements\tto\tresell.\tWe\tmonitor\tthe\tmarket\tvalue\tof\tsecurities\tto\tbe repurchased\tand\tresold\tand\tadditional\tcollateral\tmay\tbe\tobtained\twhere considered\tappropriate\tto\tprotect\tagainst\tcredit\texposure.\tWe\thave\telected\tto account\tfor\tstructured\tresale\tagreements\tat\tfair\tvalue.\n\n# OTHER\tCOMPREHENSIVE\tINCOME\n\nOther\tcomprehensive\tincome\tconsists,\ton\tan\tafter-tax\tbasis,\tprimarily\tof unrealized\tgains\tor\tlosses,\texcluding\tOTTI\tattributab...",
+            "result_length": 8522
+          }
+        ],
+        "assistant_content": "Let me try a different approach and search for chunks with specific investment security data:"
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Based on the search results, I found the relevant information in Chunk 354. According to the document:\n\n- Total securities available for sale fair value at December 31, 2012: $59,801 million\n- Fair value of securities classified as corporate stocks at December 31, 2012: $367 million\n\nCalculation:\n$59,801 million - $367 million = $59,434 million\n\n$59,434"
+      }
+    ],
+    "final_answer": "Based on the search results, I found the relevant information in Chunk 354. According to the document:\n\n- Total securities available for sale fair value at December 31, 2012: $59,801 million\n- Fair value of securities classified as corporate stocks at December 31, 2012: $367 million\n\nCalculation:\n$59,801 million - $367 million = $59,434 million\n\n$59,434",
+    "total_tool_calls": 18,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 351041,
+    "total_output_tokens": 1664
+  }
+}

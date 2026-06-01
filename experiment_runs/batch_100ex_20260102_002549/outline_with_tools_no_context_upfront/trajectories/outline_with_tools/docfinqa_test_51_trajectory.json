@@ -1,0 +1,113 @@
+{
+  "example_id": "docfinqa_test_51",
+  "question": "what was the percentage change in the weighted-average estimated fair value of employee stock options granted during from 2013 to 2014",
+  "expected_answer": "15.8%",
+  "model_answer": "15.8%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what was the percentage change in the weighted-average estimated fair value of employee stock options granted during from 2013 to 2014",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 60011\nSections/Pages: 131\n\nStructure:\n  [0] Section 1: # UNITED\tSTATES\n  [1] Section 2: Indicate\tby\tcheck\tmark\tif\tdisclosure\tof\tdelinquent\tfilers\tpursuant\tto\tItem\t405\to\n  [2] Section 3: Systems:\tSystems\tincludes:\t(i)\tthe\tradio\tnetwork\tcore\tand\tcentral\tprocessing\tsof\n  [3] Section 4: This\tfocus\tprovides\tus\twith\tthe\tleadership\tposition\twe\thave\tin\tour\tcore\tproducts\n  [4] Section 5: | Services | 4,582 | 4,314 |\n  [5] Section 6: ...",
+            "result_length": 4292
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "weighted-average estimated fair value of employee stock options granted",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'weighted-average estimated fair value of employee stock options granted'",
+            "result_length": 101
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "employee stock options granted",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'employee stock options granted'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock options granted",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'stock options granted'",
+            "result_length": 51
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock options",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"40\",\n    \"section_title\": \"Section 41: Beginning\\tJanuary\\t1,\\t2012,\\tthe\\tCompany\\tmay\\tmake\\tan\\tadditional\\tdiscretionary\\t401(\",\n    \"snippet\": \"...ion\\tis\\tbased\\ton\\tthe\\tCompany's\\tfuture\\texpectation\\tof\\tdividend\\tpayouts.\\tThe\\texpected\\tlife\\tof\\temployee\\tstock options\\trepresents\\tthe\\taverage\\tof\\tthe\\tcontractual\\tterm\\tof\\tthe\\toptions\\tand\\tthe\\tweighted-average\\tvesting\\tperi...\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 459
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "40"
+            },
+            "result": "Section ID: 40\nTitle: Section 41: Beginning\tJanuary\t1,\t2012,\tthe\tCompany\tmay\tmake\tan\tadditional\tdiscretionary\t401(\nType: text\nLevel: 1\n\nContent:\n\nBeginning\tJanuary\t1,\t2012,\tthe\tCompany\tmay\tmake\tan\tadditional\tdiscretionary\t401(k)\tplan\tmatching\tcontribution\tto\teligible\temployees.\tFor\tthe\tyears\tended December\t31,\t2014,\t2013,\tand\t2012\tthe\tCompany\tmade\tno\tdiscretionary\tmatching\tcontributions.\n\n# 8.\t\t\t\tShare-Based\tCompensation\tPlans\tand\tOther\tIncentive\tPlans\n\n# Stock\tOptions,\tStock\tAppreciation\tRights...",
+            "result_length": 6333
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [],
+        "assistant_content": "15.8%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "15.8%",
+    "total_tool_calls": 6,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 16657,
+    "total_output_tokens": 129
+  }
+}

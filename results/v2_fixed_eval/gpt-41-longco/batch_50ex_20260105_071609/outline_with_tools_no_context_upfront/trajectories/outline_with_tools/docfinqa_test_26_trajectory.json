@@ -1,0 +1,239 @@
+{
+  "example_id": "docfinqa_test_26",
+  "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+  "expected_answer": "61545",
+  "model_answer": "74,799",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 169833\nSections/Pages: 364\n\nStructure:\n  [0] Section 1: Table\tof\tContents\n  [1] Section 2: New\tYork\tStock\tExchange\n  [2] Section 3: | Item\\t6 | \\t\\t Selected\\tFinancial\\tData. | 29 |\n  [3] Section 4: |  | Note\\t16\\tStock\\tBased\\tCompensation\\tPlans | \\t202 |\n  [4] Section 5: | 21 | Retail\\tBanking\\tTable | 59 |\n  [5] Section 6: | 65 | Nonperforming\\tAssets | \\t147 |\n  [6] Section 7: | 109 | Fees\\tfrom\\tMortgage\\tand\\tOther\\t...",
+            "result_length": 14818
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities available for sale",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'securities available for sale'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "available for sale",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'available for sale'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "corporate stocks",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"33\",\n    \"section_title\": \"Section 34: Net\\tunfunded\\tcredit\\tcommitments\\tare\\tcomprised\\tof\\tthe\\tfollowing:\",\n    \"snippet\": \"...\\tregulatory\\tcapital ratios.\\n\\nThe\\texpected\\tweighted-average\\tlife\\tof\\tinvestment\\tsecurities\\t(excluding\\tcorporate stocks\\tand\\tother)\\twas\\t4.0\\tyears\\tat\\tDecember\\t31,\\t2012\\tand\\t3.7\\tyears\\tat December\\t31,\\t2011....\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 420
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "fair value of securities",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'fair value of securities'",
+            "result_length": 54
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "fair value",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"33\",\n    \"section_title\": \"Section 34: Net\\tunfunded\\tcredit\\tcommitments\\tare\\tcomprised\\tof\\tthe\\tfollowing:\",\n    \"snippet\": \"...\\tportfolio\\tincluded\\ta\\tnet unrealized\\tgain\\tof\\t$1.6\\tbillion,\\twhich\\trepresented\\tthe\\tdifference\\tbetween\\tfair value\\tand\\tamortized\\tcost.\\tThe\\tcomparable\\tamount\\tat\\tDecember\\t31,\\t2011\\twas\\ta net\\tunrealized\\tloss\\tof\\t$41\\tmil...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"36\",\n    \"section_title\": \"Section 37: | ...",
+            "result_length": 6674
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities classified as corporate stocks",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'securities classified as corporate stocks'",
+            "result_length": 71
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"34\",\n    \"section_title\": \"Section 35: We\\testimate\\tthat,\\tat\\tDecember\\t31,\\t2012,\\tthe\\teffective\\tduration\\tof\\tinvestment sec\",\n    \"snippet\": \"...\\nWe\\testimate\\tthat,\\tat\\tDecember\\t31,\\t2012,\\tthe\\teffective\\tduration\\tof\\tinvestment securities\\twas\\t2.3\\tyears\\tfor\\tan\\timmediate\\t50\\tbasis\\tpoints\\tparallel\\tincrease\\tin interest\\trates\\tand\\t2.2\\tyears\\tfo...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"116\",\n    \"section_title\": \"Section 117: | Re...",
+            "result_length": 1310
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "table securities available for sale",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'table securities available for sale'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "table investment securities",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'table investment securities'",
+            "result_length": 57
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "table fair value",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'table fair value'",
+            "result_length": 46
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities portfolio",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"36\",\n    \"section_title\": \"Section 37: | No\\\\tOTTI\\\\trecognized\\\\tto\\\\tdate | No\\\\tOTTI\\\\trecognized\\\\tto\\\\tdate | 44 | 6 | 113\",\n    \"snippet\": \"... COMMERCIAL\\tMORTGAGE-BACKED\\tSECURITIES\\n\\nThe\\tfair\\tvalue\\tof\\tthe\\tnon-agency\\tcommercial\\tmortgage-backed\\tsecurities portfolio\\twas\\t$5.9\\tbillion\\tat\\tDecember\\t31,\\t2012\\tand\\tconsisted\\tof\\tfixed-rate, private-issuer\\tsecurities\\tcollat...\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 457
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "available-for-sale",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"120\",\n    \"section_title\": \"Section 121: # Table\\t92:\\tFair\\tValue\\tof\\tSecurities\\tPledged\\tand\\tAccepted\\tas\\tCollateral\",\n    \"snippet\": \"...ertain\\tinfrequently\\ttraded\\tdebt\\tsecurities\\twithin\\tthe\\tState\\tand\\tmunicipal\\tand Other\\tdebt\\tsecurities\\tavailable-for-sale\\tand\\tTrading\\tsecurities\\tcategories\\tare\\talso classified\\tin\\tLevel\\t3.\\tThe\\tsignificant\\tunobservable\\tinpu...\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 451
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "121"
+            },
+            "result": "Section ID: 121\nTitle: Section 122: Fair\tvalue\tinformation\tfor\tLevel\t3\tfinancial\tderivatives\tis\tpresented\tseparately\nType: text\nLevel: 1\n\nContent:\nFair\tvalue\tinformation\tfor\tLevel\t3\tfinancial\tderivatives\tis\tpresented\tseparately for\tinterest\trate\tcontracts\tand\tother\tcontracts.\tInterest\trate\tcontracts\tinclude residential\tand\tcommercial\tmortgage\tinterest\trate\tlock\tcommitments\tand\tcertain interest\trate\toptions.\tOther\tcontracts\tinclude\trisk\tparticipation\tagreements, certain\tequity\toptions\tand\tother\tt...",
+            "result_length": 13077
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "table of investment securities",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'table of investment securities'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "74,799"
+      }
+    ],
+    "final_answer": "74,799",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 130196,
+    "total_output_tokens": 325
+  }
+}

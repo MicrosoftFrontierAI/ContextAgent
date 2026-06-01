@@ -1,0 +1,170 @@
+{
+  "example_id": "docfinqa_test_28",
+  "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+  "expected_answer": "3876875",
+  "model_answer": "98,161",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 1041,
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "total shares of common stock issued to employees",
+              "max_results": 10
+            },
+            "result": "No matches found for 'total shares of common stock issued to employees'",
+            "result_length": 71
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "total shares of common stock issued to employees in 2004 and 2003",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 175 (similarity: 0.203) ---\nsed,\tour\tvolumes\thave\tbeen\tand\twill\tin the\tfuture\tbe\tincreasingly\tdriven\tnot\tonly\tby\tnew\tclients\tbut\talso\tby\texisting\tclients\texecuting\ta\tlarger\tportion\tof\ttheir\ttrading\tactivity\tthrough\tour\tplatform.\tWe\tbelieve that\tour\tability\tto\tcontinue\tto\tdeliver\tenhanced\tfunctionality\tand\tto\tprovide\treliable,\treal-time\taccess\tto\tour\tplatform\twill\tbe\timportant\tfactors\tin\tincreasing\tusage\tof\tthe platform\tby\texisting\tclients.\n\n\t\t\t\t\t\tOur\tbroker-...",
+            "result_length": 886
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: Portions\\tof\\tthe\\tregistrant's\\tdefinitive\\tproxy\\tstatement\\tfor\\tthe\\t2005\\tAnnual\\tMeet\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: With\\tlimited\\texceptions,\\twe\\tare\\tnot\\ta\\tparty\\tto\\tthe\\tactual\\ttrades\\tthat\\toccur\\ton\\to\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n...",
+            "result_length": 8455
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "common stock issued to employees",
+              "max_results": 10
+            },
+            "result": "No matches found for 'common stock issued to employees'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "shares issued to employees",
+              "max_results": 10
+            },
+            "result": "No matches found for 'shares issued to employees'",
+            "result_length": 49
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "shares issued",
+              "max_results": 10
+            },
+            "result": "No matches found for 'shares issued'",
+            "result_length": 36
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "common stock issued",
+              "max_results": 10
+            },
+            "result": "No matches found for 'common stock issued'",
+            "result_length": 42
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "shares of common stock issued to employees",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 175 (similarity: 0.326) ---\nsed,\tour\tvolumes\thave\tbeen\tand\twill\tin the\tfuture\tbe\tincreasingly\tdriven\tnot\tonly\tby\tnew\tclients\tbut\talso\tby\texisting\tclients\texecuting\ta\tlarger\tportion\tof\ttheir\ttrading\tactivity\tthrough\tour\tplatform.\tWe\tbelieve that\tour\tability\tto\tcontinue\tto\tdeliver\tenhanced\tfunctionality\tand\tto\tprovide\treliable,\treal-time\taccess\tto\tour\tplatform\twill\tbe\timportant\tfactors\tin\tincreasing\tusage\tof\tthe platform\tby\texisting\tclients.\n\n\t\t\t\t\t\tOur\tbroker-...",
+            "result_length": 886
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "employees",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 91,\n    \"snippet\": \"...nvestors.\\\"\\n\\n# Board\\tof\\tDirectors\\n\\n\\t\\t\\t\\t\\t\\tWe\\tcurrently\\thave\\tnine\\tdirectors,\\teight\\tof\\twhom\\tare\\tnot\\tour\\temployees.\\tOf\\tthe\\teight\\tnon-employee\\tdirectors,\\ttwo\\tare\\temployees\\tof\\tentities\\tthat\\tare\\taffiliates\\tof broker-d...\"\n  },\n  {\n    \"chunk_id\": 114,\n    \"snippet\": \"...s\\tan\\tFSA-approved\\tdealer,\\tMarketAxess\\tEurope\\tLimited\\treceives\\tthe\\tbenefit\\tof\\tthis\\tauthorization.\\n\\n# Employees\\n\\n\\t\\t\\t\\t\\t\\tAs\\tof\\tDecembe...",
+            "result_length": 2659
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 123,
+              "context_chunks": 2
+            },
+            "result": "Chunks 121 to 125 (target: 123):\n\n\n--- Chunk 121 ---\nuirements,\tcontractual,\tlegal,\tand\tregulatory\trestrictions\ton\tthe payment\tof\tdividends\tby\tus\tto\tour\tstockholders\tor\tby\tour\tsubsidiaries\tto\tus\tand\tany\tsuch\tother\tfactors\tas\tour\tBoard\tmay\tdeem\trelevant.\n\n# Use\tof\tProceeds\n\n\t\t\t\t\t\tOn\tNovember\t4,\t2004,\tthe\tregistration\tstatement\trelating\tto\tour\tinitial\tpublic\toffering\t(No.\t333-112718)\twas\tdeclared\teffective.\tWe\treceived\tnet\tproceeds\tfrom\tthe sale\tof\tthe\tshares\tof\tour\tcommon\tstock\tin\tthe\toffering\tof...",
+            "result_length": 3164
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [],
+        "assistant_content": "98,161",
+        "final_response": true
+      }
+    ],
+    "final_answer": "98,161",
+    "total_tool_calls": 10,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 42498,
+    "total_output_tokens": 239
+  }
+}

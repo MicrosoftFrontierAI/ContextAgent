@@ -1,0 +1,117 @@
+{
+  "example_id": "docfinqa_test_1",
+  "question": "what percentage of total facilities as measured in square feet are leased?",
+  "expected_answer": "14%",
+  "model_answer": "0%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 2043,
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "square feet leased",
+              "max_results": 10
+            },
+            "result": "No matches found for 'square feet leased'",
+            "result_length": 41
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "leased facilities",
+              "max_results": 10
+            },
+            "result": "No matches found for 'leased facilities'",
+            "result_length": 40
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "facilities",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 14,\n    \"snippet\": \"...chnology,\\tand\\tunlike\\tmany\\tsemiconductor\\tcompanies,\\twe\\tprimarily\\tmanufacture\\tour\\tproducts\\tin\\tour\\town\\tfacilities....\"\n  },\n  {\n    \"chunk_id\": 15,\n    \"snippet\": \"...chnology,\\tand\\tunlike\\tmany\\tsemiconductor\\tcompanies,\\twe\\tprimarily\\tmanufacture\\tour\\tproducts\\tin\\tour\\town\\tfacilities.\\tThis\\tin-house\\tmanufacturing capability\\tenables\\tus\\tto\\toptimize\\tperformance,\\tshorten\\tour\\ttime-to-mar...\"\n  },\n  {\n    \"chunk_id\": 53,\n    \"sni...",
+            "result_length": 2803
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 14,
+              "context_chunks": 2
+            },
+            "result": "Chunks 12 to 16 (target: 14):\n\n\n--- Chunk 12 ---\ng\tprocess\twith\tAltera's\tleading\tfield-programmable\tgate\tarray (FPGA)\ttechnology\twill\tenable\tnew\tclasses\tof\tplatforms\tthat\tmeet\tcustomer\tneeds in\tthe\tdata\tcenter\tand\tInternet\tof\tThings\tmarket\tsegments.\n\nTo\tsucceed\tin\tthis\tchanging\tcomputing\tenvironment,\twe\thave\tthe\tfollowing\tkey\tobjectives:\n\n\u2022relentlessly\tpursue\tMoore's\tLaw\tto\tmaximize\tand\textend\tour\tmanufacturing\ttechnology\tleadership;\n\n\u2022strive\tto\tensure\tthat\tIntel \u00ae\ttechnology\tis\tthe\tbest\tchoice\t...",
+            "result_length": 3156
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "square feet",
+              "max_results": 10
+            },
+            "result": "No matches found for 'square feet'",
+            "result_length": 34
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "percentage of total facilities leased square feet",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 327 (similarity: 0.349) ---\nves\tthat\twe\tdesignate\tas\tcash\tflow\thedges\tare classified\tin\tthe\tconsolidated\tstatements\tof\tcash\tflows\tin\tthe\tsame\tsection\tas\tthe\tunderlying\titem,\tprimarily\twithin\tcash\tflows\tfrom\toperating\tactivities.\n\nA\tdesignated\thedge\twith\texposure\tto\tchanges\tin\tthe\tfair\tvalue\tof\ta\trecognized\tasset\tor\tliability\tthat\tare\tattributable\tto\tthe\tchanges\tin\tthe\tbenchmark interest\trate\tis\tone\texample\tof\ta\tfair\tvalue\thedge.\tFor\tderivatives\twith\tfair\tval...",
+            "result_length": 886
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [],
+        "assistant_content": "0%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "0%",
+    "total_tool_calls": 6,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 15563,
+    "total_output_tokens": 138
+  }
+}

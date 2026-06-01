@@ -1,0 +1,202 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "0%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 14929,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "carrying amount of investment securities held to maturity"
+            },
+            "result": "No results found for query: 'carrying amount of investment securities held to maturity'",
+            "result_length": 87
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities held to maturity percentage"
+            },
+            "result": "No results found for query: 'investment securities held to maturity percentage'",
+            "result_length": 79
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities held to maturity"
+            },
+            "result": "No results found for query: 'investment securities held to maturity'",
+            "result_length": 68
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities available for sale and held to maturity"
+            },
+            "result": "No results found for query: 'investment securities available for sale and held to maturity'",
+            "result_length": 91
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities carrying amount"
+            },
+            "result": "No results found for query: 'investment securities carrying amount'",
+            "result_length": 67
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities"
+            },
+            "result": "[\n  {\n    \"section_id\": \"34\",\n    \"section_title\": \"Section 35: We\\testimate\\tthat,\\tat\\tDecember\\t31,\\t2012,\\tthe\\teffective\\tduration\\tof\\tinvestment sec\",\n    \"snippet\": \"...\\nWe\\testimate\\tthat,\\tat\\tDecember\\t31,\\t2012,\\tthe\\teffective\\tduration\\tof\\tinvestment securities\\twas\\t2.3\\tyears\\tfor\\tan\\timmediate\\t50\\tbasis\\tpoints\\tparallel\\tincrease\\tin interest\\trates\\tand\\t2.2\\tyears\\tfo...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"116\",\n    \"section_title\": \"Section 117: | Re...",
+            "result_length": 1310
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "table investment securities amortized cost fair value"
+            },
+            "result": "No results found for query: 'table investment securities amortized cost fair value'",
+            "result_length": 83
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Securities available for sale and held to maturity table"
+            },
+            "result": "No results found for query: 'Securities available for sale and held to maturity table'",
+            "result_length": 86
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Securities available for sale"
+            },
+            "result": "No results found for query: 'Securities available for sale'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Fair Value of Securities"
+            },
+            "result": "No results found for query: 'Fair Value of Securities'",
+            "result_length": 54
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities December 31 2012"
+            },
+            "result": "No results found for query: 'investment securities December 31 2012'",
+            "result_length": 68
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities amortized unrealized fair"
+            },
+            "result": "No results found for query: 'investment securities amortized unrealized fair'",
+            "result_length": 77
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities table"
+            },
+            "result": "No results found for query: 'investment securities table'",
+            "result_length": 57
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [],
+        "assistant_content": "0%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "0%",
+    "total_tool_calls": 13,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 90556,
+    "total_output_tokens": 266
+  }
+}

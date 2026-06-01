@@ -1,0 +1,232 @@
+{
+  "example_id": "docfinqa_test_1",
+  "question": "what percentage of total facilities as measured in square feet are leased?",
+  "expected_answer": "14%",
+  "model_answer": "I apologize, but I was unable to locate the specific information about the total square footage of facilities and the percentage that are leased in the document. While I found the Item 2 Properties section, the table showing the breakdown of owned versus leased facilities with square footage measurements was not fully accessible in the compressed document content.\n\nTo properly answer this question, I would need access to the complete facilities table that should appear in Item 2 (Properties) section of the 10-K, which typically shows:\n- Total square feet of facilities\n- Square feet owned\n- Square feet leased\n- Percentage breakdown\n\nUnable to determine",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities square feet leased owned"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "I need to find information about Intel's facilities, specifically the total square footage and how much is leased versus owned."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "properties square feet"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: # UNITED\\tSTATES\\tSECURITIES\\tAND\\tEXCHANGE\\tCOMMISSION\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: Accelerated\\tfiler\\t\\t\\u00a8\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: # ITEM\\t1. BUSINESS\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: \\u2022Security.\\tThrough\\tour\\texpertise\\tin\\thardware\\tand\\tsoftware,\\twe\\t...",
+            "result_length": 10220
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Item 2 Properties"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me look for the Properties section (Item 2):"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "ITEM 2 PROPERTIES"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "million square feet"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "approximately square feet lease"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities owned leased"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me search for facilities information more broadly:"
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "wafer fabrication assembly test facilities"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Arizona Oregon Ireland Israel China Malaysia Vietnam"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me try to read sections that might contain property information. Based on the index shown in the document, Item 2 is about Properties. Let me search for specific facility locations:"
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total of approximately"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "we own lease facilities"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Properties",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"section_id\": \"1\",\n    \"section_title\": \"Section 2: Accelerated\\tfiler\\t\\t\\u00a8\",\n    \"snippet\": \"... |\\n| Item\\\\t1A. | Risk\\\\tFactors | 20 |\\n| Item\\\\t1B. | Unresolved\\\\tStaff\\\\tComments | 28 |\\n| Item\\\\t2. | Properties | 28 |\\n| Item\\\\t3. | Legal\\\\tProceedings | 28 |\\n| Item\\\\t4. | Mine\\\\tSafety\\\\tDisclosures | 28 |\\n|  | PA...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"12\",\n    \"section_title\": \"Section 13: \\u2022increases\\tin\\texpenses\\tnot\\tdeductible\\tfor\\ttax\\tpur...",
+            "result_length": 839
+          }
+        ],
+        "assistant_content": "Let me try a different approach and search for \"Properties\" as a standalone term:"
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "12"
+            },
+            "result": "Section: Section 13: \u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\nType: text\n\n\u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\tgoodwill;\n\n\u2022changes\tin\tavailable\ttax\tcredits;\n\n\u2022changes\tin\ttax\tlaws\tor\ttheir\tinterpretation,\tincluding\tchanges\tin\tthe\tU.S.\tto\tthe\ttaxation\tof\tmanufacturing\tenterprises\tand\tof\tnon-U.S.\tincome\tand expenses;\n\n\u2022changes\tin\tU.S.\tgenerally\taccepted\taccounting\tprinciples;\tand\n\n\u2022our\tdecision\tto\trepatriate\tnon-U.S...",
+            "result_length": 5969
+          }
+        ],
+        "assistant_content": "Great! Now let me read section 12 which contains the Properties information:"
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "major facilities consisted"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "I can see the section mentions facilities but doesn't show the complete table. Let me search for more specific information about square footage:"
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "I apologize, but I was unable to locate the specific information about the total square footage of facilities and the percentage that are leased in the document. While I found the Item 2 Properties section, the table showing the breakdown of owned versus leased facilities with square footage measurements was not fully accessible in the compressed document content.\n\nTo properly answer this question, I would need access to the complete facilities table that should appear in Item 2 (Properties) section of the 10-K, which typically shows:\n- Total square feet of facilities\n- Square feet owned\n- Square feet leased\n- Percentage breakdown\n\nUnable to determine"
+      }
+    ],
+    "final_answer": "I apologize, but I was unable to locate the specific information about the total square footage of facilities and the percentage that are leased in the document. While I found the Item 2 Properties section, the table showing the breakdown of owned versus leased facilities with square footage measurements was not fully accessible in the compressed document content.\n\nTo properly answer this question, I would need access to the complete facilities table that should appear in Item 2 (Properties) section of the 10-K, which typically shows:\n- Total square feet of facilities\n- Square feet owned\n- Square feet leased\n- Percentage breakdown\n\nUnable to determine",
+    "total_tool_calls": 15,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 351113,
+    "total_output_tokens": 1129
+  }
+}

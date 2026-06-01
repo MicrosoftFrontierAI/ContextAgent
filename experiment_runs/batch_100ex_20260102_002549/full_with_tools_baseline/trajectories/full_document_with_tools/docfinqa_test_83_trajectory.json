@@ -1,0 +1,83 @@
+{
+  "example_id": "docfinqa_test_83",
+  "question": "what portion of the total bankruptcy settlement obligations are related to single-dip equity obligations?",
+  "expected_answer": "23.0%",
+  "model_answer": "$2.45 billion",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "what portion of the total bankruptcy settlement obligations are related to single-dip equity obligations?",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "single-dip equity obligations"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "single-dip obligations"
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "single-dip"
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: |  | Security\\\\tOwnership\\\\tof\\\\tCertain\\\\tBeneficial\\\\tOwners\\\\tand\\\\tManagement\\\\tand\\\\\",\n    \"snippet\": \"...-Dip\\tGeneral\\tUnsecured\\tClaims\\t(as\\tdefined\\tin\\tthe\\tPlan)\\twas\\tapproximately\\t$2.45\\tbillion,\\tthe\\tAllowed\\tSingle-Dip\\tGeneral\\tUnsecured\\tClaims\\t(as\\tdefined\\tin the\\tPlan)\\twere\\tapproximately\\t$2.45\\tbillion\\tand\\tthe\\tDisputed...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"11\",\n    \"section_title\": \"...",
+            "result_length": 3583
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "2"
+            },
+            "result": "Section: Section 3: |  | Security\\tOwnership\\tof\\tCertain\\tBeneficial\\tOwners\\tand\\tManagement\\tand\\\nType: text\n\n|  | Security\\tOwnership\\tof\\tCertain\\tBeneficial\\tOwners\\tand\\tManagement\\tand\\tRelated\\tStockholder\\tMatters |  |\n| Item\\t12. |  | 212 |\n| Item\\t13. | Certain\\tRelationships\\tand\\tRelated\\tTransactions,\\tand\\tDirector\\tIndependence | 212 |\n| Item\\t14. | Principal\\tAccountant\\tFees\\tand\\tServices | 212 |\n|  | PART\\tIV |  |\n| Item\\t15. | Exhibits\\tand\\tFinancial\\tStatement\\tSchedules ...",
+            "result_length": 17539
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [],
+        "assistant_content": "$2.45 billion",
+        "final_response": true
+      }
+    ],
+    "final_answer": "$2.45 billion",
+    "total_tool_calls": 4,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 83600,
+    "total_output_tokens": 77
+  }
+}

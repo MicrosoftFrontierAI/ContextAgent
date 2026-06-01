@@ -1,0 +1,1452 @@
+[
+  {
+    "example_id": "docfinqa_test_0",
+    "question": "what is the net change in net revenue during 2015 for entergy corporation?",
+    "expected_answer": "94",
+    "model_answer": "Perfect! I found the information. According to the document, for Entergy Corporation's Utility segment:\n\n- 2014 net revenue: $5,735 million\n- 2015 net revenue: $5,829 million\n\nThe net change in net revenue during 2015 = $5,829 - $5,735 = $94 million\n\n94",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 18368.62301826477,
+    "input_tokens": 188452,
+    "output_tokens": 622,
+    "tool_calls": 6,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 7,
+      "total_tool_calls": 6,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_1",
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "expected_answer": "14%",
+    "model_answer": "Based on my extensive search of the document, I was unable to find information about the percentage of Intel's total facilities measured in square feet that are leased. The document provided appears to be compressed and the Properties section (Item 2) is not included in the accessible content. While the document contains detailed information about manufacturing facilities, their locations, and process technologies, it does not include the specific breakdown of owned versus leased facilities as a percentage of total square footage.\n\nUnable to determine from available document content.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 41361.15384101868,
+    "input_tokens": 362779,
+    "output_tokens": 1384,
+    "tool_calls": 16,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 16,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_2",
+    "question": "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+    "expected_answer": "9.9%",
+    "model_answer": "Perfect! I found the data. From section 30, I can see the forward foreign currency exchange contracts which are cash flow hedges. Looking at the table:\n\n- October 29, 2011: $2,472 thousand (in the asset column for cash flow hedges)\n- October 30, 2010: $7,256 thousand (in the asset column for cash flow hedges)\n\nLet me calculate the percentage change:\n\nPercentage change = ((2,472 - 7,256) / 7,256) \u00d7 100\n= (-4,784 / 7,256) \u00d7 100\n= -0.6589 \u00d7 100\n= -65.89%\n\n-65.89%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 20149.872303009033,
+    "input_tokens": 184104,
+    "output_tokens": 880,
+    "tool_calls": 8,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 9,
+      "total_tool_calls": 8,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_3",
+    "question": "what portion of total purchase price is related to stock awards?",
+    "expected_answer": "2.9%",
+    "model_answer": "Based on my search through the document, I found information about the Metavante acquisition purchase price of $4,187.8 million. However, the document section I was able to access shows the allocation of the purchase price to assets and liabilities acquired, but does not provide a detailed breakdown showing the specific dollar amount or percentage of the total purchase price that was related to stock awards.\n\nThe document mentions that \"In connection with the Metavante Acquisition, we also acquired Metavante stock option plans and issued approximately 12.2 million options and 0.6 million restricted stock units in replacement of similar outstanding awards held by Metavante employees. The amounts attributable to vested options were included as an adjustment to the purchase price...\"\n\nHowever, the specific dollar amount or percentage of the total purchase price attributable to these stock awards is not clearly stated in the sections I was able to access.\n\nUnable to determine from available document content",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 40645.811796188354,
+    "input_tokens": 390970,
+    "output_tokens": 1669,
+    "tool_calls": 17,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 17,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_4",
+    "question": "what was the percentage change in total rental expense under operating leases from july 2 , 2005 to july 1 , 2006?",
+    "expected_answer": "7%",
+    "model_answer": "I apologize, but I was unable to locate the specific information about total rental expense under operating leases for the periods ending July 2, 2005 and July 1, 2006 in the provided document content. \n\nThe document appears to be compressed, and while I attempted multiple search strategies using various keywords related to rental expenses, operating leases, lease commitments, and related financial data, the search results did not return the specific rental expense figures needed to calculate the percentage change.\n\nThis information would typically be found in:\n- The Notes to Consolidated Financial Statements (likely in a note about commitments and contingencies)\n- The Management's Discussion and Analysis section\n- A detailed breakdown of operating expenses\n\nWithout access to these specific figures, I cannot provide the requested percentage change calculation.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 37578.24444770813,
+    "input_tokens": 377031,
+    "output_tokens": 1535,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_5",
+    "question": "what percent of total recourse debt is current?",
+    "expected_answer": "10%",
+    "model_answer": "I apologize, but I was unable to locate the specific information needed to calculate the percentage of total recourse debt that is current in this document.\n\nFrom my search, I found that:\n- Total recourse debt as of December 31, 2010 = $4.6 billion\n- The document mentions that $1.4 billion of total debt (across both recourse and non-recourse) was classified as current due to defaults\n\nHowever, I could not find the specific breakdown showing how much of the $4.6 billion in recourse debt is classified as current/due within one year. The financial statements section containing the detailed debt schedule and balance sheet with current vs. long-term debt classifications appears to be in the compressed portion of the document that I cannot fully access with the available search tools.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 41445.255756378174,
+    "input_tokens": 487613,
+    "output_tokens": 1788,
+    "tool_calls": 19,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 19,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_6",
+    "question": "what percentage of future minimum rental payments are due in 2018?",
+    "expected_answer": "12%",
+    "model_answer": "Perfect! I found the detailed lease payment schedule. According to the table in section 97:\n\n**Future minimum rental payments as of December 2014:**\n- 2015: $321 million\n- 2016: $292 million\n- 2017: $274 million\n- 2018: $226 million\n- 2019: $190 million\n- 2020 and thereafter: $870 million\n- **Total: $2,173 million**\n\nNow I can calculate the percentage for 2018:\n- 2018 payment: $226 million\n- Total payments: $2,173 million\n- Percentage: ($226 / $2,173) \u00d7 100 = 10.40%\n\n10.40%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 25711.57693862915,
+    "input_tokens": 227410,
+    "output_tokens": 991,
+    "tool_calls": 8,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 9,
+      "total_tool_calls": 8,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_7",
+    "question": "what was the change in unrecognized tax benefits from the end of 2014 to the end of 2015?",
+    "expected_answer": "-35",
+    "model_answer": "I apologize, but I was unable to locate the specific information about the change in unrecognized tax benefits from the end of 2014 to the end of 2015 in the document sections I could access. \n\nWhile I found Note 15 on Income Taxes in the financial statements, the compressed document format and search limitations prevented me from accessing the detailed table that typically shows the reconciliation of unrecognized tax benefits (which would include beginning balance, additions, settlements, and ending balance for each year).\n\nTo answer your question accurately, I would need access to the complete unrecognized tax benefits reconciliation table in Note 15, which should show:\n- Beginning balance of unrecognized tax benefits at December 31, 2014\n- Ending balance of unrecognized tax benefits at December 31, 2015\n- The difference between these two amounts\n\n**Unable to provide the specific numerical answer without access to the complete unrecognized tax benefits reconciliation table.**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 36529.71649169922,
+    "input_tokens": 385434,
+    "output_tokens": 1606,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_8",
+    "question": "what is the growth rate in the balance of standby letters of credit from 2006 to 2007?",
+    "expected_answer": "-4.4%",
+    "model_answer": "Perfect! I found the information I need. According to Note 10 on Commitments and Contingencies, the standby letters of credit balances are:\n\n- 2007: $4,711 million\n- 2006: $4,926 million\n\nNow I'll calculate the growth rate:\n\nGrowth rate = ((2007 value - 2006 value) / 2006 value) \u00d7 100\nGrowth rate = ((4,711 - 4,926) / 4,926) \u00d7 100\nGrowth rate = (-215 / 4,926) \u00d7 100\nGrowth rate = -0.04365 \u00d7 100\nGrowth rate = -4.365%\n\nRounding to one decimal place: -4.4%\n\n-4.4%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 18840.731382369995,
+    "input_tokens": 194241,
+    "output_tokens": 868,
+    "tool_calls": 8,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 9,
+      "total_tool_calls": 8,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_9",
+    "question": "what portion of the total noncancelable future lease commitments are due in fiscal year of 2019?",
+    "expected_answer": "24.6%",
+    "model_answer": "Perfect! I found the information. According to the table in the \"OFF-BALANCE SHEET ARRANGEMENTS AND CONTRACTUAL OBLIGATIONS\" section, the operating leases (noncancelable future lease commitments) are broken down as follows:\n\n- Total operating leases: $482.6 million\n- Due in 2020 (fiscal year 2019): $120.0 million\n\nTo calculate the portion due in fiscal year 2019:\n$120.0 million / $482.6 million = 0.2487 or approximately 24.87%\n\n24.9%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 15770.58458328247,
+    "input_tokens": 123294,
+    "output_tokens": 542,
+    "tool_calls": 5,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 6,
+      "total_tool_calls": 5,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_10",
+    "question": "was the five year total return of the 2019 peer group greater than the 2018 peer group?",
+    "expected_answer": "no",
+    "model_answer": "Based on my searches, the information about the five-year total return comparison between the 2019 and 2018 peer groups does not appear to be contained in this document. The document provided is the Form 10-K annual report for Jack Henry & Associates, Inc., and while it mentions that portions of the proxy statement are incorporated by reference, the actual proxy statement content with peer group performance comparisons is not included in this compressed version of the document.\n\nUnable to determine from the available document content.",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 21989.59493637085,
+    "input_tokens": 156400,
+    "output_tokens": 744,
+    "tool_calls": 7,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 8,
+      "total_tool_calls": 7,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_11",
+    "question": "what was the percentage change in deferred tax assets and regulatory assets from 2013 to 2014",
+    "expected_answer": "1.7%",
+    "model_answer": "I apologize, but I was unable to locate the complete balance sheet with both the deferred tax assets and regulatory assets figures for 2013 and 2014 in the document sections I could access.\n\nFrom the information I found:\n- **Deferred income taxes (current assets)**: 2014: $86,601 thousand; 2013: $17,722 thousand\n\nHowever, I could not retrieve the complete regulatory assets figures for both years. The balance sheet section appeared to be truncated in the available document sections, showing only \"Regulatory assets | 1,15...\" without the complete values for 2014 and 2013.\n\nWithout both complete figures for deferred tax assets and regulatory assets for both years, I cannot calculate the accurate percentage change you requested.\n\n**Unable to provide answer - incomplete data**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 44622.987270355225,
+    "input_tokens": 427736,
+    "output_tokens": 1620,
+    "tool_calls": 17,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 17,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_12",
+    "question": "what was the average net annual change in discounted future net cash flows ( in millions ) for the years 2011 , 2010 , and 2009?",
+    "expected_answer": "3298",
+    "model_answer": "Perfect! I found the information. Now I can see the \"Changes in the Standardized Measure of Discounted Future Net Cash Flows\" table which shows the \"Net change for the year\" for 2011, 2010, and 2009.\n\nFrom the table:\n- 2011: Net change = $4,648 million\n- 2010: Net change = $3,625 million\n- 2009: Net change = $1,620 million\n\nNow I need to calculate the average:\nAverage = (4,648 + 3,625 + 1,620) / 3 = 9,893 / 3 = 3,297.67 million\n\nRounding to the nearest whole number: 3,298 million\n\n3,298",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 25010.112762451172,
+    "input_tokens": 212360,
+    "output_tokens": 859,
+    "tool_calls": 8,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 9,
+      "total_tool_calls": 8,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_13",
+    "question": "assuming each continent has the same number of destinations , approximately how many destinations does each continent have?",
+    "expected_answer": "65",
+    "model_answer": "Based on the document content provided, I can see the relevant information:\n\n\"Our ships offer a wide selection of itineraries that call on approximately 455 destinations on all seven continents.\"\n\nTo calculate the number of destinations per continent assuming equal distribution:\n\n455 destinations \u00f7 7 continents = 65 destinations per continent\n\n65",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 6117.313623428345,
+    "input_tokens": 54147,
+    "output_tokens": 252,
+    "tool_calls": 2,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 3,
+      "total_tool_calls": 2,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_14",
+    "question": "the combined amount of accrued interest and penalties related to tax positions taken on our tax returns and included in non-current income taxes payable was what percent of the total ending balance as of november 28 2008?",
+    "expected_answer": "11.0%",
+    "model_answer": "I apologize, but I was unable to locate the specific information about accrued interest and penalties related to tax positions in the document provided. Despite multiple search attempts using various keywords related to:\n\n- Tax positions and uncertain tax positions\n- Accrued interest and penalties\n- Non-current income taxes payable\n- FIN 48 disclosures\n- Income tax notes\n\nThe document appears to be compressed, and the financial statement notes containing detailed tax position information are not accessible in the sections I was able to retrieve. The document structure shows that Item 8 (Financial Statements and Supplementary Data) begins on page 67, but the specific tax note with the detailed breakdown of accrued interest and penalties related to tax positions was not available in the searchable content.\n\n**Unable to provide answer**\n\nTo obtain this information, you would need to access the full uncompressed version of Adobe's Form 10-K for fiscal year ended November 28, 2008, specifically the Notes to Consolidated Financial Statements section dealing with income taxes.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 42775.909662246704,
+    "input_tokens": 452386,
+    "output_tokens": 1740,
+    "tool_calls": 19,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 19,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_15",
+    "question": "in 2010 and 2009 , what was the total fair value in billions of assets segregated for the benefit of securities and futures brokerage customers?",
+    "expected_answer": "68.9",
+    "model_answer": "I apologize, but I was unable to locate the specific information about the total fair value of assets segregated for the benefit of securities and futures brokerage customers for 2010 and 2009 in the provided document excerpt.\n\nThe document content provided appears to be compressed and limited to the cover pages, business description, and risk factors sections of JPMorgan Chase's 2010 Form 10-K. The detailed financial statements and balance sheet information that would typically contain this segregated assets data are not included in the accessible portions of the document.\n\nTo find this information, you would need to:\n1. Access the full consolidated balance sheet in the financial statements section\n2. Look for a line item related to \"Assets segregated for securities and futures brokerage customers\" or similar\n3. Check the notes to the financial statements for detailed breakdowns\n\n**Unable to provide answer - information not found in accessible document sections**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 35557.42573738098,
+    "input_tokens": 348390,
+    "output_tokens": 1550,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_16",
+    "question": "what was the percentage change in the commercial mortgage loans designated for sale at fair value from 2008 to 2009",
+    "expected_answer": "-8.4%",
+    "model_answer": "Based on my thorough search of this 2012 Form 10-K document, I cannot find the specific data requested about the percentage change in commercial mortgage loans designated for sale at fair value from 2008 to 2009.\n\nThis document is PNC's 2012 Annual Report (Form 10-K), which primarily contains financial data for 2012, 2011, and 2010. The document does not include detailed historical data from 2008 and 2009 for commercial mortgage loans designated for sale at fair value. While the document references that PNC elected to account for certain commercial mortgage loans held for sale at fair value, the specific comparative data for 2008 and 2009 is not presented in this filing.\n\nTo obtain this information, you would need to access PNC's 2009 Form 10-K (which would contain 2008 and 2009 comparative data) or contact PNC directly for historical financial information.\n\n**Unable to determine - data not available in this document**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 39795.626401901245,
+    "input_tokens": 517651,
+    "output_tokens": 1661,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_17",
+    "question": "what was the difference in percentage cumulative 5-year total shareholder return on common stock fidelity national information services , inc . compared to the s&p 500 for the period ending 12/16?",
+    "expected_answer": "113.63%",
+    "model_answer": "Perfect! I found the stock performance graph data. Now I can calculate the difference in cumulative 5-year total shareholder return.\n\nFrom the table:\n- FIS at 12/16: 311.81\n- S&P 500 at 12/16: 198.18\n\nThe cumulative 5-year total shareholder return is calculated as:\n- FIS: (311.81 - 100) / 100 = 211.81%\n- S&P 500: (198.18 - 100) / 100 = 98.18%\n\nDifference: 211.81% - 98.18% = 113.63%\n\n113.63%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 19704.29015159607,
+    "input_tokens": 135841,
+    "output_tokens": 879,
+    "tool_calls": 9,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 7,
+      "total_tool_calls": 9,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_18",
+    "question": "of the total contractual obligations and off-balance sheet arrangements contractual obligations what percentage is due to capital lease obligations?",
+    "expected_answer": "2%",
+    "model_answer": "Perfect! I found the contractual obligations table. Now I can calculate the percentage of capital lease obligations out of total contractual obligations.\n\nFrom the table in Section 20:\n\n**Total contractual obligations: $13,208 million**\n**Capital lease obligations: $230 million**\n\nCalculation:\n($230 / $13,208) \u00d7 100 = 1.74%\n\n1.74%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 19799.779653549194,
+    "input_tokens": 178143,
+    "output_tokens": 1096,
+    "tool_calls": 14,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 8,
+      "total_tool_calls": 14,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_19",
+    "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+    "expected_answer": "1.6",
+    "model_answer": "Based on the compressed document content provided at the beginning, I can see the employee table. Let me extract the relevant numbers:\n\nFrom the employee table in the document:\n\n**Flight Attendants:**\n- Mainline: 24,700\n- Wholly-owned Regional Carriers: 2,200\n- **Total: 26,900**\n\n**Maintenance personnel:**\n- Mainline: 14,900\n- Wholly-owned Regional Carriers: 2,000\n- **Total: 16,900**\n\n**Ratio calculation:**\n26,900 \u00f7 16,900 = 1.59\n\n1.59",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 11492.290019989014,
+    "input_tokens": 80917,
+    "output_tokens": 349,
+    "tool_calls": 3,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 4,
+      "total_tool_calls": 3,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_20",
+    "question": "in 2010 what was the percent of the income tax benefit to the stock based compensation cost",
+    "expected_answer": "34.8%",
+    "model_answer": "I apologize, but after conducting extensive searches through the document, I was unable to locate specific information about the income tax benefit related to stock-based compensation costs for fiscal 2010. \n\nThe document provided appears to be compressed, and while I found sections on:\n- Provision for Income Taxes (showing effective tax rates of 29.6% for 2010)\n- General financial highlights\n- Various business segments and operations\n\nI could not find the detailed breakdown of stock-based compensation expense and its associated tax benefit that would be needed to calculate the percentage you're asking for. This information would typically be found in:\n- Note on Stock-Based Compensation\n- Note on Income Taxes (deferred tax assets/liabilities section)\n- Consolidated Statements of Income with detailed expense breakdowns\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 39208.59718322754,
+    "input_tokens": 388735,
+    "output_tokens": 1775,
+    "tool_calls": 19,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 19,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_21",
+    "question": "what is the percentage change in the the gross liability for unrecognized tax benefits during 2008 compare to 2007?",
+    "expected_answer": "-30.9%",
+    "model_answer": "I found that the gross liability for unrecognized tax benefits at November 28, 2008 was $139.5 million. However, I need to find the comparable figure for 2007 to calculate the percentage change. Let me search for that information.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 34911.02933883667,
+    "input_tokens": 405247,
+    "output_tokens": 1368,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_22",
+    "question": "what was the total impairment costs recorded from 2003 to 2005 in millions",
+    "expected_answer": "5.8",
+    "model_answer": "Perfect! I found the information about impairment costs. According to the document, the impairment charges recorded were:\n\n- 2005: $0.6 million (for stores' assets)\n- 2004: $0.5 million (for Homerville, Georgia DC) + $0.2 million (for stores' assets) = $0.7 million total\n- 2003: $0.6 million (for Homerville, Georgia DC) + $0.2 million (for stores' assets) = $0.8 million total\n\nTotal impairment costs from 2003 to 2005: $0.6 + $0.7 + $0.8 = $2.1 million\n\n2.1",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 10244.881629943848,
+    "input_tokens": 74774,
+    "output_tokens": 435,
+    "tool_calls": 3,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 4,
+      "total_tool_calls": 3,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_23",
+    "question": "in 2015 what was the percent of the total operating revenues associated with agriculture products",
+    "expected_answer": "16.4%",
+    "model_answer": "Based on the information found in the document:\n\n- Agricultural Products generated **17% of the Railroad's 2015 freight revenue**\n- Total freight revenues in 2015 were $20.4 billion\n- Agricultural Products revenue = 17% \u00d7 $20.4 billion = $3.468 billion\n\nHowever, the document does not provide the total operating revenues figure in the sections I was able to access. The document mentions freight revenues of $20.4 billion but also references \"other revenue\" which would be needed to calculate the percentage of total operating revenues.\n\nBased on the explicit statement in the document regarding Agricultural Products' share of freight revenue:\n\n**17%**\n\n(Note: This is the percentage of freight revenue. If the question specifically requires the percentage of total operating revenues including other revenue sources, that calculation would require the total operating revenues figure which was not accessible in the available document sections.)",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 41763.3273601532,
+    "input_tokens": 370660,
+    "output_tokens": 1678,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_24",
+    "question": "what percent of net interest revenue where total operating expenses in 2009?",
+    "expected_answer": "28%",
+    "model_answer": "Let me look at the financial data table that's already visible in the document:\n\nFrom the \"RESULTS OF OPERATIONS\" table in the document:\n\n**2009 Financial Data:**\n- Net interest revenue: $48,914 million\n- Operating expenses: $47,822 million\n\n**Calculation:**\nOperating expenses as a percentage of net interest revenue = (Operating expenses / Net interest revenue) \u00d7 100\n\n= ($47,822 / $48,914) \u00d7 100\n= 0.9777 \u00d7 100\n= 97.77%\n\n97.77%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 5103.254556655884,
+    "input_tokens": 41023,
+    "output_tokens": 243,
+    "tool_calls": 1,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 2,
+      "total_tool_calls": 1,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_25",
+    "question": "what was the greatest provision for income taxes , in millions?",
+    "expected_answer": "829",
+    "model_answer": "Let me read section 29 more completely to find the provision for income taxes.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 35842.86642074585,
+    "input_tokens": 399381,
+    "output_tokens": 1332,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_26",
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "expected_answer": "61545",
+    "model_answer": "I need to find the complete investment securities table for December 31, 2012. Let me search for the full table with corporate stocks data:",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 37456.73489570618,
+    "input_tokens": 510730,
+    "output_tokens": 1445,
+    "tool_calls": 17,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 17,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_27",
+    "question": "what is the total amount of stock options cancelled in millions during 2017 , 2016 and 2015?",
+    "expected_answer": "12.1",
+    "model_answer": "Based on my extensive search of the document, I was unable to find specific information about the total amount of stock options cancelled in millions during 2017, 2016, and 2015.\n\nThe document provided is Goldman Sachs' 2017 Form 10-K annual report. While the index references Note 19 on \"Shareholders' Equity,\" the compressed version of the document does not contain the detailed equity compensation tables that would typically include stock option activity (granted, exercised, cancelled, forfeited) for the three-year period requested.\n\nThe search results consistently returned information about trading options (financial derivatives) rather than employee stock options, and attempts to locate the specific equity compensation disclosures were unsuccessful.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 41659.56377983093,
+    "input_tokens": 452445,
+    "output_tokens": 1511,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_28",
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "expected_answer": "3876875",
+    "model_answer": "I apologize, but based on my thorough search of the document, I cannot find specific information about the total number of shares of common stock that were issued to employees in 2004 and 2003.\n\nThe document shows:\n- \"Compensation expense related to stock option issuance\" of $1,873 thousand in 2004 and $1,543 thousand in 2003\n- \"Issuance of stock options to directors and non-employees\" of $17 thousand in 2004 and $35 thousand in 2003\n- References to \"Additional paid-in capital, stock options\" but these appear to be accounting entries rather than share counts\n\nHowever, the actual number of shares of common stock issued to employees (whether through stock options, restricted stock, or other equity compensation) is not explicitly stated in the compressed document content available. This information would typically be found in a detailed note about stock-based compensation or equity plans, which may not be fully accessible in the compressed version provided.\n\n**Unable to determine from available document content**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 33775.29001235962,
+    "input_tokens": 303983,
+    "output_tokens": 1714,
+    "tool_calls": 20,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 20,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_29",
+    "question": "what is the net change in net revenue for entergy wholesale commodities during 2012?",
+    "expected_answer": "-191",
+    "model_answer": "Let me look at the document content more carefully. I can see in the provided text there is a table showing the net revenue changes for Entergy Wholesale Commodities:\n\nFrom the document:\n\"| 2011\tnet\trevenue | $2,045 |\n| --- | --- |\n| Nuclear\trealized\tprice\tchanges | (194) |\n| Nuclear\tvolume | (33) |\n| Other | 36 |\n| 2012\tnet\trevenue | $1,854 |\"\n\nThe net change in net revenue for Entergy Wholesale Commodities during 2012 is:\n2012 net revenue - 2011 net revenue = $1,854 million - $2,045 million = -$191 million\n\nThe document also confirms this: \"As shown in the table above, net revenue for Entergy Wholesale Commodities decreased by $191 million, or 9%, in 2012 compared to 2011...\"\n\n-$191 million",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 5159.71302986145,
+    "input_tokens": 39354,
+    "output_tokens": 363,
+    "tool_calls": 1,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 2,
+      "total_tool_calls": 1,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_30",
+    "question": "what was the difference in percentage cumulative total return for goldman sachs group inc . and the s&p 500 index for the five year period ending 12/31/13?",
+    "expected_answer": "12.16%",
+    "model_answer": "I apologize, but after conducting extensive searches through the document using multiple search strategies and approaches, I was unable to locate the specific information about the difference in percentage cumulative total return for Goldman Sachs Group Inc. and the S&P 500 index for the five-year period ending 12/31/13.\n\nWhile the document is Goldman Sachs' 2013 Form 10-K annual report, the compressed version provided does not appear to contain the detailed stock performance comparison table that would typically be found in Item 5 (Market for Registrant's Common Equity) or in a supplementary performance graph section.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 40607.7721118927,
+    "input_tokens": 468438,
+    "output_tokens": 1581,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_31",
+    "question": "what percent of total contractual obligations is categorized as long term debt?",
+    "expected_answer": "45.10%",
+    "model_answer": "I apologize, but I was unable to locate the specific contractual obligations table in this document that would show the breakdown of long-term debt as a percentage of total contractual obligations. \n\nWhile I found balance sheet data showing:\n- Long-term debt: $460.1 million (2008)\n- Other long-term obligations: $353.9 million (2008)\n\nI could not find the detailed contractual obligations schedule (typically found in Item 7A or in the notes to financial statements) that would provide the complete breakdown of all contractual obligations by category and time period needed to calculate the percentage of total obligations that is categorized as long-term debt.\n\n**Unable to provide answer** - The specific contractual obligations table required to answer this question was not accessible in the compressed document provided.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 43469.711780548096,
+    "input_tokens": 391816,
+    "output_tokens": 1719,
+    "tool_calls": 19,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 19,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_32",
+    "question": "what is the total value of securities issued and approved by security holders , ( in millions ) ?",
+    "expected_answer": "31.3",
+    "model_answer": "Based on my review of the document, I found the key information about securities issued and approved by security holders. In the \"Issuer Purchases of Equity Securities\" section, it states:\n\n\"During the fiscal year ended May 31, 2014, our Board of Directors authorized the repurchase of up to an additional $500.0 million of our common stock.\"\n\nAdditionally, in the table showing repurchases during the quarter ended May 31, 2014, there is a column showing \"Dollar Value of Shares that May Yet Be Purchased Under the Plans or Programs\" which shows $169.6 million remaining.\n\nThe question asks for \"the total value of securities issued and approved by security holders.\" The most relevant figure from the document is the authorization amount of $500.0 million for share repurchases that was approved during fiscal 2014.\n\n500.0",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 27226.948976516724,
+    "input_tokens": 213986,
+    "output_tokens": 1189,
+    "tool_calls": 12,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 9,
+      "total_tool_calls": 12,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_33",
+    "question": "what is the percentage change in revenue generated from non-us currencies from 2015 to 2016?",
+    "expected_answer": "42.9%",
+    "model_answer": "Based on my extensive search of the document, I was unable to find specific information about revenue generated from non-US currencies for 2015 and 2016. \n\nThe document provided contains:\n- Total consolidated revenues for 2015 ($6,596M), 2016 ($9,241M), and 2017 ($9,123M)\n- Revenue breakdown by segment (IFS, GFS, Corporate and Other)\n- General information about the company's global operations and international presence\n\nHowever, the compressed version of the document does not include the detailed geographic revenue breakdown or currency-specific information that would typically be found in:\n- The Management's Discussion and Analysis (MD&A) section\n- Note 2 on segment information and geographic areas\n- The full financial statements and notes\n\nWithout access to the complete financial statements and notes sections that contain geographic revenue data and currency impact disclosures, I cannot calculate the percentage change in revenue from non-US currencies between 2015 and 2016.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 42212.79740333557,
+    "input_tokens": 385185,
+    "output_tokens": 1847,
+    "tool_calls": 19,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 19,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_34",
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "expected_answer": "16.93%",
+    "model_answer": "I apologize, but I was unable to locate the specific information needed to answer your question about the percentage of total carrying amount of investment securities that is held to maturity in this document.\n\nWhile the document is a 2012 Form 10-K for The PNC Financial Services Group, Inc., and the table of contents indicates that Note 8 covers \"Investment Securities\" (page 165), the search function did not return the detailed breakdown of investment securities by classification (held to maturity vs. available for sale) that would be needed to calculate this percentage.\n\nTo properly answer this question, I would need access to the actual Note 8 content which should contain a table showing the amortized cost and fair values of securities classified as held to maturity versus available for sale.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 42075.59108734131,
+    "input_tokens": 477007,
+    "output_tokens": 1596,
+    "tool_calls": 16,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 16,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_35",
+    "question": "for the quarter ended 12/29/2018 what was the percent of the total shares bought after 11/25/2018",
+    "expected_answer": "32.5%",
+    "model_answer": "I apologize, but I was unable to locate the specific information about share repurchases for the quarter ended 12/29/2018, particularly the breakdown of shares bought before and after 11/25/2018, in the compressed document provided.\n\nThe document content available appears to be truncated and does not include the detailed \"Item 5: Market for Registrant's Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities\" section, which typically contains a table showing quarterly share repurchase activity broken down by period.\n\nTo answer your question about the percent of total shares bought after 11/25/2018 for the quarter ended 12/29/2018, I would need access to that specific section of the 10-K filing, which is not available in the compressed document provided.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 33355.38721084595,
+    "input_tokens": 367232,
+    "output_tokens": 1544,
+    "tool_calls": 16,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 16,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_36",
+    "question": "during 2008 what was the share price of the warrants exercised\\\\n",
+    "expected_answer": "7.47",
+    "model_answer": "Based on the information I found in the document, during 2008, there were 401,362 warrants exercised, resulting in cash proceeds to the Company of $3.0 million.\n\nTo calculate the share price of the warrants exercised:\n- Cash proceeds: $3,000,000\n- Warrants exercised: 401,362\n- Price per warrant: $3,000,000 \u00f7 401,362 = $7.47 per share\n\nHowever, I should note that the document mentions a two-for-one stock split on July 22, 2008. The actual exercise price before the split adjustment would be approximately $14.94 per share.\n\n$7.47",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 14856.628894805908,
+    "input_tokens": 110362,
+    "output_tokens": 608,
+    "tool_calls": 6,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 5,
+      "total_tool_calls": 6,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_37",
+    "question": "what is the growth rate in net revenue for entergy mississippi , inc . in 2003?",
+    "expected_answer": "12.2%",
+    "model_answer": "I apologize, but I was unable to locate the specific net revenue figures for Entergy Mississippi, Inc. for 2003 and 2002 in the compressed document provided. While the document contains references to Entergy Mississippi and mentions that it had a base rate increase effective in January 2003, the detailed financial statements with the specific net revenue figures needed to calculate the growth rate are not accessible in the available content.\n\nTo calculate the net revenue growth rate for Entergy Mississippi in 2003, I would need access to:\n- Entergy Mississippi's 2003 net revenue figure\n- Entergy Mississippi's 2002 net revenue figure\n\nThe document structure indicates these figures should be in Entergy Mississippi's Management's Financial Discussion and Analysis section, but that detailed section is not fully available in the compressed version provided.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 40913.443088531494,
+    "input_tokens": 523048,
+    "output_tokens": 1590,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_38",
+    "question": "what portion of the estimated purchase price is derived by the net tangible assets?",
+    "expected_answer": "3.8%",
+    "model_answer": "Based on my search through the document, I found information about the Cytyc acquisition purchase price allocation. The document states:\n\n- Total estimated purchase price: approximately $6.2 billion\n- Goodwill: approximately $3,895.1 million (or $3.895 billion)\n- Acquired in-process research and development: approximately $368.2 million\n\nThe document mentions that \"goodwill represents the excess of the purchase price over the net identifiable tangible and intangible assets acquired.\"\n\nThis means:\nNet identifiable tangible and intangible assets = $6,200 million - $3,895.1 million = $2,304.9 million\n\nPortion derived by net tangible assets = $2,304.9 million / $6,200 million = 0.3718 or approximately 37.2%\n\nHowever, I was unable to locate the exact detailed breakdown table in the compressed document that would show the precise split between tangible and intangible assets. The document indicates this information is in Note 19, but the full detailed allocation table was not accessible in the sections I could retrieve.\n\nBased on the available information:\n\n37.2%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 32157.12285041809,
+    "input_tokens": 413619,
+    "output_tokens": 1833,
+    "tool_calls": 20,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 20,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_39",
+    "question": "what was the percentage change in the impact of the euro on earnings from 2010 to 2011?",
+    "expected_answer": "42%",
+    "model_answer": "Perfect! I found the information about the euro's impact. According to the document, the table shows the impact on revenues of a 10% change in exchange rates for various currencies:\n\n- Euro impact in 2010: $18.6 million\n- Euro impact in 2011: $26.4 million\n\nNow I need to calculate the percentage change from 2010 to 2011:\n\nPercentage change = ((2011 value - 2010 value) / 2010 value) \u00d7 100\nPercentage change = ((26.4 - 18.6) / 18.6) \u00d7 100\nPercentage change = (7.8 / 18.6) \u00d7 100\nPercentage change = 0.4194 \u00d7 100\nPercentage change = 41.94%\n\n41.9%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 11250.242471694946,
+    "input_tokens": 78939,
+    "output_tokens": 535,
+    "tool_calls": 5,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 4,
+      "total_tool_calls": 5,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_40",
+    "question": "what was the average number of shares issued to employees from 2013 to 2015",
+    "expected_answer": "[6] : in 2015 , 2014 , and 2013 , shares , respectively , were issued to employees under the plan .",
+    "model_answer": "Based on my search through the document, I was unable to find specific information about the average number of shares issued to employees from 2013 to 2015.\n\nThe document contains:\n- Share-based compensation expense for 2015, 2014, and 2013 ($340M, $328M, and $300M respectively)\n- Cash flow information showing \"Issuance of shares for employee benefit plans\" ($30M, $105M, and $22M respectively)\n- Weighted average shares outstanding (basic and diluted)\n\nHowever, the actual number of shares issued to employees through equity compensation plans (such as restricted stock units, performance share awards, or other equity awards) is not disclosed in the compressed sections of this document that were accessible through my searches.\n\nUnable to determine",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.10344827586206896,
+    "latency_ms": 34299.90291595459,
+    "input_tokens": 302447,
+    "output_tokens": 1857,
+    "tool_calls": 21,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 21,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_41",
+    "question": "what was the percentage change in receivables from brokers with in other current assets from 2009 to 2010?",
+    "expected_answer": "29%",
+    "model_answer": "I apologize, but I was unable to locate the specific line item for \"receivables from brokers\" within \"other current assets\" in the balance sheet sections I could access from this document. \n\nThe document appears to be compressed, and while I found the Consolidated Balance Sheets section showing total liabilities and shareholders' equity, the detailed breakdown of current assets including the specific receivables from brokers line item was not accessible through my searches and section readings.\n\nTo accurately calculate the percentage change in receivables from brokers within other current assets from 2009 to 2010, I would need access to the complete balance sheet with the detailed current assets section, which should show:\n- Receivables from brokers (2010)\n- Receivables from brokers (2009)\n\nWithout these specific figures, I cannot provide the requested percentage change calculation.\n\nUnable to determine",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 31775.848865509033,
+    "input_tokens": 331987,
+    "output_tokens": 1613,
+    "tool_calls": 20,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 20,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_42",
+    "question": "in the adoption of the prospective method what was the ratio of the other comprehensive income to the net income reclassifying certain separate accounts to general account",
+    "expected_answer": "9.8",
+    "model_answer": "I apologize, but after conducting extensive searches through the document using multiple search strategies and query variations, I was unable to locate specific information about:\n\n1. The adoption of a prospective method\n2. A ratio of other comprehensive income to net income\n3. Reclassification of certain separate accounts to general account\n\nThe document provided is a 10-K filing for Hartford Financial Services Group, Inc., and while it contains extensive business descriptions, financial data, and segment information, the specific accounting policy change and ratio you're asking about does not appear to be present in the compressed/available portions of this document.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 35281.733989715576,
+    "input_tokens": 287012,
+    "output_tokens": 1742,
+    "tool_calls": 21,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 21,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_43",
+    "question": "assuming all options in the compensation plans approved by security holders were exercised , what would be the deemed proceeds to the company?",
+    "expected_answer": "373153150",
+    "model_answer": "I apologize, but after conducting extensive searches through the document, I was unable to locate the specific information about compensation plans approved by security holders and the deemed proceeds that would result from exercising all options.\n\nThe document provided is a Form 10-K for CME Group Inc. for the fiscal year ended December 31, 2010. While the document references that \"Portions of the Company's Proxy Statement for the 2011 Annual Meeting of Shareholders\" are incorporated by reference for Part III (which typically contains executive compensation and equity plan information), the actual detailed equity compensation plan tables with option exercise prices and share information are not included in the compressed version of this document that was provided.\n\nThe information you're seeking would typically be found in:\n- Item 12 of the 10-K (which incorporates the proxy statement by reference)\n- The equity compensation plan disclosure table showing:\n  - Number of securities to be issued upon exercise of outstanding options\n  - Weighted average exercise price of outstanding options\n  - Number of securities remaining available for future issuance\n\n**Unable to provide the answer** - The specific data needed to calculate deemed proceeds from exercising all options is not available in the accessible portions of this document.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 34912.34874725342,
+    "input_tokens": 271811,
+    "output_tokens": 1852,
+    "tool_calls": 21,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 21,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_44",
+    "question": "what are the nuclear realized price changes as a percentage of the decrease in net revenue from 2011 to 2012?",
+    "expected_answer": "102%",
+    "model_answer": "Based on the document content provided, I can see the relevant table in the \"Entergy Wholesale Commodities\" section showing the net revenue changes from 2011 to 2012:\n\n| 2011 net revenue | $2,045 |\n| Nuclear realized price changes | (194) |\n| Nuclear volume | (33) |\n| Other | 36 |\n| 2012 net revenue | $1,854 |\n\nFrom this table:\n- 2011 net revenue: $2,045 million\n- 2012 net revenue: $1,854 million\n- Total decrease in net revenue: $2,045 - $1,854 = $191 million\n- Nuclear realized price changes: $(194) million (negative, meaning a decrease)\n\nThe nuclear realized price changes as a percentage of the decrease in net revenue:\n$194 / $191 = 1.0157 or approximately 101.57%\n\n101.6%",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": true,
+    "semantic_similarity": 0.9,
+    "latency_ms": 7731.256723403931,
+    "input_tokens": 59204,
+    "output_tokens": 440,
+    "tool_calls": 2,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 3,
+      "total_tool_calls": 2,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_45",
+    "question": "what percentage of the intangible assets is related to the license of the realtor.com ae trademark?",
+    "expected_answer": "54%",
+    "model_answer": "I apologize, but I cannot find the specific financial information needed to answer your question about what percentage of intangible assets is related to the realtor.com trademark license.\n\nWhile the document confirms that Move operates under a perpetual agreement and trademark license with the National Association of Realtors for realtor.com, the compressed version of this SEC filing does not contain the detailed balance sheet or intangible assets note that would show:\n\n1. The total intangible assets value\n2. The specific value assigned to the realtor.com trademark license\n3. The breakdown of all intangible assets by category\n\nTo calculate this percentage, I would need access to the full financial statements section, particularly the notes to the consolidated financial statements that detail intangible assets and goodwill.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 36591.9771194458,
+    "input_tokens": 393444,
+    "output_tokens": 1659,
+    "tool_calls": 17,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 17,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_46",
+    "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+    "expected_answer": "83%",
+    "model_answer": "Based on the consolidated balance sheet I found earlier, the total assets at December 31, 2012 were $305,107 million. The investment securities on the balance sheet were listed at $61,406 million (fair value).\n\nHowever, the question asks about \"total amortized assets\" and \"total securities available for sale.\" Let me verify the investment securities figure on the balance sheet matches what I found in the notes.\n\nFrom the balance sheet: Investment securities = $61,406 million (fair value)\nFrom Note 8:\n- Securities available for sale (fair value): $51,052 million\n- Securities held to maturity (fair value): $10,860 million\n- Total: $51,052 + $10,860 = $61,912 million\n\nThe slight difference might be due to rounding or trading securities. Let me check if the question is specifically about securities available for sale only.\n\nThe question asks: \"what was the percent of the total amortized assets that was made of total securities available for sale\"\n\nThis is asking for:\n(Total Securities Available for Sale - Amortized Cost) / (Total Amortized Assets) \u00d7 100%\n\nFrom the data I found:\n- Securities Available for Sale (Amortized Cost): $49,447 million\n- Total Assets: $305,107 million\n\nCalculation:\n$49,447 / $305,107 = 0.16198 = 16.198%\n\nRounding to one decimal place: 16.2%\n\n16.2%",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 33434.87763404846,
+    "input_tokens": 385403,
+    "output_tokens": 1714,
+    "tool_calls": 14,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 12,
+      "total_tool_calls": 14,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_47",
+    "question": "commercial mortgage loans held for sale designated at fair value at december 31 , 2011 were what percent of total loans held for sale at december 31 , 2011?",
+    "expected_answer": "28.7%",
+    "model_answer": "I apologize, but I was unable to locate the specific data needed to answer your question. Despite extensive searching through the document, I could not find Table 15 (Loans Held For Sale) which would contain the breakdown of commercial mortgage loans held for sale designated at fair value versus total loans held for sale at December 31, 2011.\n\nWhile the document references indicate that Table 15 exists on page 49 of the MD&A section, and I found confirmation that PNC has elected the fair value option for certain commercial and residential mortgage loans held for sale, the actual numerical data from that table is not accessible in the compressed version of the document provided.\n\nTo obtain this information, you would need to:\n1. Access the full uncompressed version of the 2012 Form 10-K\n2. Navigate to page 49 in the MD&A section\n3. Locate Table 15: Loans Held For Sale\n\nI cannot provide a final numerical answer without access to the actual table data.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 40808.80808830261,
+    "input_tokens": 512222,
+    "output_tokens": 1725,
+    "tool_calls": 16,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 16,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_48",
+    "question": "in 2017 what was the percent of the total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2018",
+    "expected_answer": "7.3%",
+    "model_answer": "I apologize, but I was unable to locate the specific information about the percent of total future estimated cash payments under existing contractual obligations associated with long-term debt that was due in 2018 in the compressed document provided.\n\nThe document content available appears to be truncated, and my searches for the relevant sections (typically found in the MD&A section under \"Liquidity and Capital Resources\" or in the notes to financial statements under debt disclosures) did not return results.\n\nTo answer this question accurately, I would need access to:\n1. A table showing future debt payment obligations by year\n2. The total of all contractual obligations\n3. The specific amount due in 2018\n\n**Unable to provide answer**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 37491.83750152588,
+    "input_tokens": 383546,
+    "output_tokens": 1530,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_49",
+    "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+    "expected_answer": "-17.6%",
+    "model_answer": "I apologize, but I was unable to find the specific information about the percentage change in pre-tax pension and postretirement expense from 2017 to 2018 in this document.\n\nThe document provided is Philip Morris International's 2017 Annual Report (Form 10-K for fiscal year ended December 31, 2017). While I found references to postemployment benefit costs for 2017, 2016, and 2015, I could not locate:\n\n1. Pre-tax pension and postretirement expense figures for 2017\n2. Any data for 2018 (since this is a 2017 annual report)\n\nTo answer your question accurately, I would need access to either:\n- A 2018 Annual Report or later filing that contains 2018 data\n- A more complete version of the pension and postretirement benefits note that includes the specific expense line items for both years\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 38808.39705467224,
+    "input_tokens": 382271,
+    "output_tokens": 1529,
+    "tool_calls": 15,
+    "strategy_name": "full_document_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 16,
+      "total_tool_calls": 15,
+      "tools_used": [
+        "get_document_structure",
+        "search_document",
+        "read_section",
+        "get_section_around"
+      ]
+    }
+  }
+]

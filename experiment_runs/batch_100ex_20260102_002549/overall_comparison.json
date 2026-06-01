@@ -1,0 +1,63 @@
+{
+  "config": {
+    "strategies": [
+      "full_compressed",
+      "rag_chunked",
+      "full_with_tools",
+      "outline_with_tools"
+    ],
+    "max_examples": 100,
+    "max_context_tokens": 32000,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "split": "test",
+    "use_llm_judge": true,
+    "judge_model": "dev-gpt-4o-mini-2024-07-18-chat-completions",
+    "experiment_name": "batch_100ex_20260102_002549",
+    "started_at": "2026-01-02T00:25:49.245700"
+  },
+  "results": {
+    "full_compressed_baseline": {
+      "accuracy": 0.12,
+      "exact_match": 0.06,
+      "numeric_match": 0.05,
+      "avg_latency_ms": 2359.646155834198,
+      "avg_tool_calls": 0.0
+    },
+    "rag_chunked_baseline": {
+      "accuracy": 0.0,
+      "exact_match": 0.0,
+      "numeric_match": 0.0,
+      "avg_latency_ms": 0.0,
+      "avg_tool_calls": 0.0
+    },
+    "rag_chunked_with_tools": {
+      "accuracy": 0.0,
+      "exact_match": 0.0,
+      "numeric_match": 0.0,
+      "avg_latency_ms": 0.0,
+      "avg_tool_calls": 0.0
+    },
+    "full_with_tools_baseline": {
+      "accuracy": 0.16,
+      "exact_match": 0.06,
+      "numeric_match": 0.05,
+      "avg_latency_ms": 18333.60157251358,
+      "avg_tool_calls": 10.41
+    },
+    "outline_with_tools_context_upfront": {
+      "accuracy": 0.2,
+      "exact_match": 0.1,
+      "numeric_match": 0.05,
+      "avg_latency_ms": 12963.635783195496,
+      "avg_tool_calls": 9.94
+    },
+    "outline_with_tools_no_context_upfront": {
+      "accuracy": 0.21,
+      "exact_match": 0.1,
+      "numeric_match": 0.06,
+      "avg_latency_ms": 15254.379389286041,
+      "avg_tool_calls": 11.87
+    }
+  },
+  "completed_at": "2026-01-02T01:51:49.434908"
+}

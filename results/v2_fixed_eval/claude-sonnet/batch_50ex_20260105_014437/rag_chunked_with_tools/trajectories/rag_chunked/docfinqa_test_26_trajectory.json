@@ -1,0 +1,258 @@
+{
+  "example_id": "docfinqa_test_26",
+  "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+  "expected_answer": "61545",
+  "model_answer": "Based on the document information I found:\n\n**December 31, 2012:**\n- Total securities available for sale (fair value): $51,052 million\n- Corporate stocks and other (fair value): $367 million\n\n**Calculation:**\n$51,052 million - $367 million = $50,685 million\n\n50685",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9551,
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities available for sale December 31, 2012",
+              "max_results": 10
+            },
+            "result": "No matches found for 'securities available for sale december 31, 2012'",
+            "result_length": 70
+          },
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "corporate stocks fair value 2012",
+              "max_results": 10
+            },
+            "result": "No matches found for 'corporate stocks fair value 2012'",
+            "result_length": 55
+          }
+        ],
+        "assistant_content": "I need to find information about securities available for sale and corporate stocks as of December 31, 2012. The retrieved excerpts don't contain this specific information. Let me search for more relevant data."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "available for sale securities fair value corporate stocks December 2012",
+              "num_results": 10
+            },
+            "result": "Found 10 similar excerpts:\n\n\n--- Chunk 913 (similarity: 0.210) ---\ne\tconditions,\tthe\tembedded\tderivative\tis\trecorded\tseparately from\tthe\thost\tcontract\twith\tchanges\tin\tfair\tvalue\trecorded\tin\tearnings,\tunless\twe elect\tto\taccount\tfor\tthe\thybrid\tinstrument\tat\tfair\tvalue.\n\nWe\thave\telected\ton\tan\tinstrument-by-instrument\tbasis,\tfair\tvalue\tmeasurement for\tcertain\tfinancial\tinstruments\twith\tembedded\tderivatives.\n\nWe\tenter\tinto\tcommitments\tto\toriginate\tresidential\tand\tcommercial\tmortgage loans\tfor\tsale.\tW...",
+            "result_length": 8523
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n      \"leve...",
+            "result_length": 26356
+          }
+        ],
+        "assistant_content": "Let me search for a table or section that shows the breakdown of securities available for sale."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "available for sale",
+              "max_results": 15
+            },
+            "result": "No matches found for 'available for sale'",
+            "result_length": 41
+          }
+        ],
+        "assistant_content": "Let me search for information about securities available for sale with a table format."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Securities available",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"chunk_id\": 751,\n    \"snippet\": \"...\\taverage\\tsecurities\\theld\\tto maturity\\twas\\tprimarily\\ta\\tresult\\tof\\ttransfers\\ttotaling\\t$6.3\\tbillion\\tfrom\\tsecurities available\\tfor\\tsale\\tto\\tsecurities\\theld\\tto\\tmaturity\\tduring\\tthe\\tsecond\\tand\\tthird quarters\\tof\\t2011.\\tThe\\ttransfers...\"\n  },\n  {\n    \"chunk_id\": 1092,\n    \"snippet\": \"...ember\\t31,\\t2011,\\trespectively.\\n\\nThe\\tfollowing\\ttable\\tpresents\\tgross\\tunrealized\\tloss\\tand\\tfair\\tvalue\\tof\\tsecurities available\\tfor\\tsale\\...",
+            "result_length": 613
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 1092,
+              "context_chunks": 3
+            },
+            "result": "Chunks 1089 to 1095 (target: 1092):\n\n\n--- Chunk 1089 ---\n |  |\n| Commercial\\tmortgage-backed\\t(non-agency) | \\t\\t $4,316 | \\t\\t $178 |  | $(4) | $4,490 |\n| Asset-backed | 2,626 | 51 |  | (1) | 2,676 |\n| Other\\tdebt | 10 | 1 |  |  | 11 |\n| Total\\tsecurities\\theld\\tto\\tmaturity | \\t\\t $6,952 | \\t\\t $230 |  | $(5) | $7,177 |\n\nThe\tfair\tvalue\tof\tinvestment\tsecurities\tis\timpacted\tby\tinterest\trates,\tcredit spreads,\tmarket\tvolatility\tand\tliquidity\tconditions.\tNet\tunrealized\tgains\tand losses\tin\tthe\tsecur...",
+            "result_length": 4422
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "corporate stocks",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"chunk_id\": 359,\n    \"snippet\": \"...\\tregulatory\\tcapital ratios.\\n\\nThe\\texpected\\tweighted-average\\tlife\\tof\\tinvestment\\tsecurities\\t(excluding\\tcorporate stocks\\tand\\tother)\\twas\\t4.0\\tyears\\tat\\tDecember\\t31,\\t2012\\tand\\t3.7\\tyears\\tat December\\t31,\\t2011.\\n\\nWe\\testimate\\tthat...\"\n  }\n]",
+            "result_length": 303
+          }
+        ],
+        "assistant_content": "Now let me search for the main table showing securities available for sale with fair values."
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 359,
+              "context_chunks": 5
+            },
+            "result": "Chunks 354 to 364 (target: 359):\n\n\n--- Chunk 354 ---\n50 |\n| Total\\tsecurities | \\t\\t $59,801 | $61,912 | $60,675 | $61,018 |\n\n(a) Includes\t$367\tmillion\tof\tboth\tamortized\tcost\tand\tfair\tvalue\tof\tsecurities\tclassified\tas\tcorporate\tstocks\tand\tother\tat\tDecember\t31,\t2012.\tComparably,\tat\tDecember\t31,\t2011,\tthe\tamortized\tcost\tand\tfair\tvalue\tof corporate\tstocks\tand\tother\twas\t$368\tmillion.\tThe\tremainder\tof\tsecurities\tavailable\tfor\tsale\twere\tdebt\tsecurities.\n\nThe\tcarrying\tamount\tof\tinvestment\tsecurities\tto...",
+            "result_length": 6899
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "Table securities available for sale fair value December 31 2012 amortized cost",
+              "num_results": 10
+            },
+            "result": "Found 10 similar excerpts:\n\n\n--- Chunk 1076 (similarity: 0.169) ---\ndit scores,\tgeographic\tinformation,\thistorical\tloss\texperience,\tand\tupdated\tLTVs,\tas well\tas\testimates\tfor\tunemployment\trates,\thome\tprices\tand\tother\teconomic factors\tto\tdetermine\testimated\tcash\tflows.\n\n# Table\t81:\tRollforward\tof\tAllowance\tfor\tLoan\tand\tLease\tLosses\tand\tAssociated\tLoan\tData\n\n| In\tmillions | Commercial<br>Lending | Consumer<br>Lending | Total |\n| :--- | :--- | :--- | :--- |\n| December\\t31,\\t2012 |  |  |  |\n| Allowa...",
+            "result_length": 8524
+          }
+        ],
+        "assistant_content": "Perfect! I found the key information. Let me now search for the complete table showing securities available for sale with all categories including corporate stocks."
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 353,
+              "context_chunks": 3
+            },
+            "result": "Chunks 350 to 356 (target: 353):\n\n\n--- Chunk 350 ---\n(.1) | .3 |\n| Allowance\\tfor\\tLoan\\tand\\tLease\\tLosses | (1.1) | (.4) | .2 |\n| (a) |  |  |  |\n\n(a) Declining\tScenario\t\u2013\tReflects\thypothetical\tchanges\tthat\twould\tdecrease\tfuture\tcash\tflow\texpectations.\tFor\tconsumer\tloans,\twe\tassume\thome\tprice\tforecast\tdecreases\tby\t10%\tand\tunemployment\trate\tforecast increases\tby\t2\tpercentage\tpoints;\tfor\tcommercial\tloans,\twe\tassume\tthat\tcollateral\tvalues\tdecrease\tby\t10%.\n\n(b) Improving\tScenario\t\u2013\tReflects\thypothe...",
+            "result_length": 4412
+          }
+        ],
+        "assistant_content": "Good! I found chunk 353 which has Table 11 showing the total securities available for sale. Now let me get more context to see the detailed breakdown."
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "$51,052",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"chunk_id\": 353,\n    \"snippet\": \"...e | Amortized\\\\nCost | Fair\\\\nValue |\\n| Total\\\\tsecurities\\\\tavailable\\\\tfor\\\\tsale\\\\t(a) | \\\\t\\\\t $49,447 | $51,052 | $48,609 | $48,568 |\\n| Total\\\\tsecurities\\\\theld\\\\tto\\\\tmaturity | \\\\t 10,354 | \\\\t 10,860 | \\\\t 12,066 |...\"\n  },\n  {\n    \"chunk_id\": 1084,\n    \"snippet\": \"... |  |  | 367 |\\n| Total\\\\tsecurities\\\\tavailable\\\\tfor\\\\tsale | \\\\t\\\\t $49,447 | \\\\t\\\\t $2,031 |  | $(426) | $51,052 |\\n| SECURITIES\\\\tHELD\\\\tTO\\\\tMATURITY |  |  |  |  |  |\\n...",
+            "result_length": 751
+          }
+        ],
+        "assistant_content": "Perfect! I found the key information. From chunk 354:\n- Total securities available for sale fair value at December 31, 2012: $51,052 million\n- Corporate stocks and other fair value at December 31, 2012: $367 million\n\nNow I need to calculate: $51,052 million - $367 million = $50,685 million\n\nLet me verify this by looking at the complete table to make sure I have the right numbers."
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 1084,
+              "context_chunks": 2
+            },
+            "result": "Chunks 1082 to 1086 (target: 1084):\n\n\n--- Chunk 1082 ---\n1,091 | $150,595 |\n| Portfolio\\tsegment\\tALLL\\tas\\ta\\tpercentage\\tof\\ttotal\\tALLL | 53% | 47% | 100% |\n| Ratio\\tof\\tthe\\tallowance\\tfor\\tloan\\tand\\tlease\\tlosses\\tto\\ttotal\\tloans | 3.23% | 3.26% | 3.25% |\n\nNet\tinterest\tincome\tless\tthe\tprovision\tfor\tcredit\tlosses\twas\t$8.7\tbillion\tfor\t2012\tcompared\twith\t$7.5\tbillion\tfor\t2011\tand\t$6.7\tbillion\tfor\t2010.\n\nWe\tmaintain\tthe\tallowance\tfor\tunfunded\tloan\tcommitments\tand\tletters\tof\tcredit\tat\ta\tlevel\t...",
+            "result_length": 3172
+          }
+        ],
+        "assistant_content": "Let me get the full detailed table to see all the components."
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Total debt securities",
+              "max_results": 10
+            },
+            "result": "No matches found for 'total debt securities'",
+            "result_length": 44
+          }
+        ],
+        "assistant_content": "Perfect! Now I have all the information I need. Let me look at the complete breakdown to confirm:\n\nFrom chunk 1084 (December 31, 2012):\n- Total debt securities available for sale: $49,080 million (amortized cost)\n- Corporate stocks and other: $367 million\n- Total securities available for sale: $49,447 million (amortized cost) and $51,052 million (fair value)\n\nThe table shows:\n- Total securities available for sale fair value: $51,052 million\n- Corporate stocks and other fair value: $367 million\n\nTherefore, the fair value of total securities available for sale WITHOUT corporate stocks would be:\n$51,052 million - $367 million = $50,685 million\n\nLet me verify by looking at the debt securities total in the table."
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "Corporate stocks and other",
+              "max_results": 10
+            },
+            "result": "No matches found for 'corporate stocks and other'",
+            "result_length": 49
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 1084,
+              "context_chunks": 1
+            },
+            "result": "Chunks 1083 to 1085 (target: 1084):\n\n\n--- Chunk 1083 ---\n\tlevel\twe\tbelieve\tis\tappropriate\tto\tabsorb\testimated\tprobable\tcredit\tlosses\ton\tthese unfunded\tcredit\tfacilities\tas\tof\tthe\tbalance\tsheet\tdate.\tSee\tNote\t1\tAccounting\tPolicies\tfor\tadditional\tinformation.\n\n# Table\t82:\tRollforward\tof\tAllowance\tfor\tUnfunded\tLoan\tCommitments\tand\tLetters\tof\tCredit\n\n| In\tmillions | 2012 | 2011 | 2010 |\n| :--- | :--- | :--- | :--- |\n| January\\t1 | \\t\\t $240 | $188 | $296 |\n| Net\\tchange\\tin\\tallowance\\tfor\\tunfunded...",
+            "result_length": 1922
+          }
+        ],
+        "assistant_content": "Let me look at the complete table structure more carefully."
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Based on the document information I found:\n\n**December 31, 2012:**\n- Total securities available for sale (fair value): $51,052 million\n- Corporate stocks and other (fair value): $367 million\n\n**Calculation:**\n$51,052 million - $367 million = $50,685 million\n\n50685"
+      }
+    ],
+    "final_answer": "Based on the document information I found:\n\n**December 31, 2012:**\n- Total securities available for sale (fair value): $51,052 million\n- Corporate stocks and other (fair value): $367 million\n\n**Calculation:**\n$51,052 million - $367 million = $50,685 million\n\n50685",
+    "total_tool_calls": 16,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 370544,
+    "total_output_tokens": 1736
+  }
+}

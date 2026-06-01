@@ -1,0 +1,115 @@
+{
+  "example_id": "docfinqa_test_26",
+  "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+  "expected_answer": "61545",
+  "model_answer": "Perfect! I found the information I need. From the table for December 31, 2012:\n\n- Total securities available for sale (fair value): $51,052 million\n- Corporate stocks and other (fair value): $367 million\n\nTo calculate the fair value of total securities available for sale WITHOUT corporate stocks:\n$51,052 million - $367 million = $50,685 million\n\n$50,685",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 14929,
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities available for sale December 31 2012 fair value"
+            },
+            "result": "No results found for query: 'securities available for sale December 31 2012 fair value'",
+            "result_length": 87
+          }
+        ],
+        "assistant_content": "I'll help you find the fair value of total securities available for sale and then subtract the corporate stocks portion as of December 31, 2012."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "available for sale corporate stocks"
+            },
+            "result": "No results found for query: 'available for sale corporate stocks'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "116"
+            },
+            "result": "Section ID: 116\nTitle: Section 117: | Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\nType: text\nLevel: 1\n\nContent:\n| Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,332 | 50 |  |  | 1,382 |\n| Non-agency | 3,467 | 108 |  | (2) | 3,573 |\n| Asset-backed | 1,251 | 14 |  | (3) | 1,262 |\n| State\\tand\\tmunicipal | 671 | 31 |  |  | 702 |\n| Other\\tdebt | 363 | 16 |  |  | 379 |\n| Total\\tsecuritie...",
+            "result_length": 4970
+          }
+        ],
+        "assistant_content": "Let me search for sections that might contain securities information."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "117"
+            },
+            "result": "Section ID: 117\nTitle: Section 118: | December\\t31,\\t2012 |  |  |  |  |  |  |\nType: text\nLevel: 1\n\nContent:\n| December\\t31,\\t2012 |  |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |  |\n| Residential\\tmortgage-backed |  |  |  |  |  |  |\n| Agency | \\t\\t $(9) | \\t\\t $1,128 | $(3) | \\t\\t $121 | $(12) | \\t\\t $1,249 |\n| Non-agency | (3) | 219 | (306) | 3,185 | (309) | 3,404 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |  |\n| Agency |  |  |  |  |  |  |\n| Non-agency | (1) | 60 |  |  | (1) | 60 |\n|...",
+            "result_length": 5694
+          }
+        ],
+        "assistant_content": "Let me continue reading this section to find the December 31, 2012 data:"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total securities available for sale 48,494"
+            },
+            "result": "No results found for query: 'total securities available for sale 48,494'",
+            "result_length": 72
+          }
+        ],
+        "assistant_content": "Let me search for the complete securities available for sale table for December 31, 2012:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "115"
+            },
+            "result": "Section ID: 115\nTitle: Section 116: |  | Amortized |  | Unrealized |  | Fair |\nType: text\nLevel: 1\n\nContent:\n|  | Amortized |  | Unrealized |  | Fair |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| In\\tmillions | Cost | Gains |  | Losses | Value |\n| December\\t31,\\t2012 |  |  |  |  |  |\n| SECURITIES\\tAVAILABLE\\tFOR\\tSALE |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |\n| US\\tTreasury\\tand\\tgovernment\\tagencies | \\t\\t $2,868 | \\t\\t $245 |  |  | $3,113 |\n| Residential\\tmortgage-backed |  |  |  ...",
+            "result_length": 2747
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the information I need. From the table for December 31, 2012:\n\n- Total securities available for sale (fair value): $51,052 million\n- Corporate stocks and other (fair value): $367 million\n\nTo calculate the fair value of total securities available for sale WITHOUT corporate stocks:\n$51,052 million - $367 million = $50,685 million\n\n$50,685",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the information I need. From the table for December 31, 2012:\n\n- Total securities available for sale (fair value): $51,052 million\n- Corporate stocks and other (fair value): $367 million\n\nTo calculate the fair value of total securities available for sale WITHOUT corporate stocks:\n$51,052 million - $367 million = $50,685 million\n\n$50,685",
+    "total_tool_calls": 6,
+    "model": "dev-anthropic-claude-opus-4-1",
+    "is_anthropic": true,
+    "total_input_tokens": 70234,
+    "total_output_tokens": 528
+  }
+}

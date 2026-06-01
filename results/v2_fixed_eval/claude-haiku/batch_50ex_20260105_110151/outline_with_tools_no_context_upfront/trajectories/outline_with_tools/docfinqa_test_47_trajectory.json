@@ -1,0 +1,251 @@
+{
+  "example_id": "docfinqa_test_47",
+  "question": "commercial mortgage loans held for sale designated at fair value at december 31 , 2011 were what percent of total loans held for sale at december 31 , 2011?",
+  "expected_answer": "28.7%",
+  "model_answer": "Based on the information I found in the document, specifically in the fair value measurement table (Section 122):\n\n**At December 31, 2011:**\n- Commercial mortgage loans held for sale designated at fair value: **$843 million**\n- Residential mortgage loans held for sale designated at fair value: **$1,415 million**\n- **Total loans held for sale designated at fair value: $2,258 million**\n\nThe percentage of commercial mortgage loans held for sale designated at fair value to total loans held for sale at December 31, 2011:\n\n$843 \u00f7 $2,258 = 0.3732 = **37.3%**\n\n37.3%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "commercial mortgage loans held for sale designated at fair value at december 31 , 2011 were what percent of total loans held for sale at december 31 , 2011?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 169833\nSections/Pages: 364\n\nStructure:\n  [0] Section 1: Table\tof\tContents\n  [1] Section 2: New\tYork\tStock\tExchange\n  [2] Section 3: | Item\\t6 | \\t\\t Selected\\tFinancial\\tData. | 29 |\n  [3] Section 4: |  | Note\\t16\\tStock\\tBased\\tCompensation\\tPlans | \\t202 |\n  [4] Section 5: | 21 | Retail\\tBanking\\tTable | 59 |\n  [5] Section 6: | 65 | Nonperforming\\tAssets | \\t147 |\n  [6] Section 7: | 109 | Fees\\tfrom\\tMortgage\\tand\\tOther\\t...",
+            "result_length": 14818
+          }
+        ],
+        "assistant_content": "I'll help you find this information. Let me start by exploring the document structure."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "commercial mortgage loans held for sale designated fair value December 31 2011",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'commercial mortgage loans held for sale designated fair value December 31 2011'",
+            "result_length": 108
+          }
+        ],
+        "assistant_content": "Now let me search for information about commercial mortgage loans held for sale at fair value in December 2011."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "loans held for sale fair value 2011",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'loans held for sale fair value 2011'",
+            "result_length": 65
+          }
+        ],
+        "assistant_content": "Let me try a different search approach."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "38"
+            },
+            "result": "Section ID: 38\nTitle: Section 39: | Subordinated\\tdebt | 7,299 | 8,321 |\nType: text\nLevel: 1\n\nContent:\n| Subordinated\\tdebt | 7,299 | 8,321 |\n| Commercial\\tpaper | 8,453 | 4,271 |\n| Other | 1,962 | 2,368 |\n| Total\\tborrowed\\tfunds | 40,907 | 36,704 |\n| Total | $254,049 | $224,670 |\n\nSee\tthe\tCapital\tand\tLiquidity\tActions\tportion\tof\tthe\tExecutive\tSummary\tsection of\tthis\tItem\t7\tfor\tadditional\tinformation\tregarding\tour\t2012\tcapital\tand\tliquidity activities\tand\t2013\tactivities\tto\tdate.\n\nTotal\tfunding...",
+            "result_length": 10675
+          }
+        ],
+        "assistant_content": "Let me search for \"Table 15: Loans Held For Sale\" which I saw in the outline."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Table 15 Loans Held For Sale",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'Table 15 Loans Held For Sale'",
+            "result_length": 58
+          }
+        ],
+        "assistant_content": "This section doesn't have the information I need. Let me search more specifically for \"Table 15\" or \"loans held for sale\"."
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "commercial mortgage held for sale",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'commercial mortgage held for sale'",
+            "result_length": 63
+          }
+        ],
+        "assistant_content": "Let me try searching for \"commercial mortgage\" and \"held for sale\"."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "held for sale December 2011",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'held for sale December 2011'",
+            "result_length": 57
+          }
+        ],
+        "assistant_content": "Let me try a simpler search."
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "fair value option loans",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'fair value option loans'",
+            "result_length": 53
+          }
+        ],
+        "assistant_content": "Let me try searching for \"fair value option\" which might be related to loans designated at fair value."
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "123"
+            },
+            "result": "Section ID: 123\nTitle: Section 124: | Other\\tassets |  |  |  |  |  |  |  |  |\nType: text\nLevel: 1\n\nContent:\n| Other\\tassets |  |  |  |  |  |  |  |  |\n| BlackRock\\tSeries\\tC\\tPreferred\\tStock\\t(k) |  |  | 243 | 243 |  |  | 210 | 210 |\n| Other | 283 | 194 | 9 | 486 | 280 | 140 | 9 | 429 |\n| Total\\tother\\tassets | 283 | 194 | 252 | 729 | 280 | 140 | 219 | 639 |\n| Total\\tassets | $4,012 | $53,352 | $10,988 | $68,352 | $3,407 | $52,968 | $10,053 | $66,428 |\n| Liabilities |  |  |  |  |  |  |  |  |\n| F...",
+            "result_length": 3821
+          }
+        ],
+        "assistant_content": "Let me look at the section that mentions \"Loans accounted for at fair value\" which I saw in the outline."
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "loans held for sale commercial residential mortgage fair value 2011 2012",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'loans held for sale commercial residential mortgage fair value 2011 2012'",
+            "result_length": 102
+          }
+        ],
+        "assistant_content": "Good! I found a reference to loans held for sale at fair value. The note (c) mentions \"Included in Loans held for sale on our Consolidated Balance Sheet. PNC has elected the fair value option for certain commercial and residential mortgage loans held for sale.\" Let me search for more specific data about the amounts."
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "122"
+            },
+            "result": "Section ID: 122\nTitle: Section 123: Loans\taccounted\tfor\tat\tfair\tvalue\tconsist\tprimarily\tof\tresidential\tmortgage\tloan\nType: text\nLevel: 1\n\nContent:\nLoans\taccounted\tfor\tat\tfair\tvalue\tconsist\tprimarily\tof\tresidential\tmortgage\tloans. These\tloans\tare\tgenerally\tvalued\tsimilarly\tto\tresidential\tmortgage\tloans\theld\tfor sale\tand\tare\tclassified\tas\tLevel\t2.\tHowever,\tsimilar\tto\tresidential\tmortgage\tloans held\tfor\tsale,\tif\tthese\tloans\tare\trepurchased\tand\tunsalable,\tthey\tare\tclassified\tas Level\t3.\tThis\tcategor...",
+            "result_length": 7336
+          }
+        ],
+        "assistant_content": "Let me look at the section that discusses loans accounted for at fair value more directly."
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "121"
+            },
+            "result": "Section ID: 121\nTitle: Section 122: Fair\tvalue\tinformation\tfor\tLevel\t3\tfinancial\tderivatives\tis\tpresented\tseparately\nType: text\nLevel: 1\n\nContent:\nFair\tvalue\tinformation\tfor\tLevel\t3\tfinancial\tderivatives\tis\tpresented\tseparately for\tinterest\trate\tcontracts\tand\tother\tcontracts.\tInterest\trate\tcontracts\tinclude residential\tand\tcommercial\tmortgage\tinterest\trate\tlock\tcommitments\tand\tcertain interest\trate\toptions.\tOther\tcontracts\tinclude\trisk\tparticipation\tagreements, certain\tequity\toptions\tand\tother\tt...",
+            "result_length": 13077
+          }
+        ],
+        "assistant_content": "Perfect! I found the data I need. I can see in the table:\n\n**Commercial mortgage loans held for sale (c)** at December 31, 2011: **$843 million**\n\nNow I need to find the total loans held for sale at December 31, 2011. Let me continue reading this section to see if there's more information."
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total loans held for sale December 31 2011",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'total loans held for sale December 31 2011'",
+            "result_length": 72
+          }
+        ],
+        "assistant_content": "Good! I found information about commercial mortgage loans held for sale. Now I need to find the total loans held for sale. Let me search for a table that shows total loans held for sale."
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "loans held for sale residential commercial",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'loans held for sale residential commercial'",
+            "result_length": 72
+          }
+        ],
+        "assistant_content": "Let me look at the table I found earlier more carefully. In section 122, I saw:\n- Residential mortgage loans held for sale (c): $1,415 million (December 31, 2011)\n- Commercial mortgage loans held for sale (c): $843 million (December 31, 2011)\n\nLet me search for more information about loans held for sale to see if there are other categories."
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "balance sheet loans held for sale",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'balance sheet loans held for sale'",
+            "result_length": 63
+          }
+        ],
+        "assistant_content": "Let me look at the balance sheet to find total loans held for sale."
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Based on the information I found in the document, specifically in the fair value measurement table (Section 122):\n\n**At December 31, 2011:**\n- Commercial mortgage loans held for sale designated at fair value: **$843 million**\n- Residential mortgage loans held for sale designated at fair value: **$1,415 million**\n- **Total loans held for sale designated at fair value: $2,258 million**\n\nThe percentage of commercial mortgage loans held for sale designated at fair value to total loans held for sale at December 31, 2011:\n\n$843 \u00f7 $2,258 = 0.3732 = **37.3%**\n\n37.3%"
+      }
+    ],
+    "final_answer": "Based on the information I found in the document, specifically in the fair value measurement table (Section 122):\n\n**At December 31, 2011:**\n- Commercial mortgage loans held for sale designated at fair value: **$843 million**\n- Residential mortgage loans held for sale designated at fair value: **$1,415 million**\n- **Total loans held for sale designated at fair value: $2,258 million**\n\nThe percentage of commercial mortgage loans held for sale designated at fair value to total loans held for sale at December 31, 2011:\n\n$843 \u00f7 $2,258 = 0.3732 = **37.3%**\n\n37.3%",
+    "total_tool_calls": 15,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 218504,
+    "total_output_tokens": 1704
+  }
+}

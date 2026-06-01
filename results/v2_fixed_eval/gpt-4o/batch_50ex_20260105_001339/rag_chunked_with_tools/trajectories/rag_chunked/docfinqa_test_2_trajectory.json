@@ -1,0 +1,89 @@
+{
+  "example_id": "docfinqa_test_2",
+  "question": "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+  "expected_answer": "9.9%",
+  "model_answer": "-947.3%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 1036,
+    "question": "what is the percentage change in cash flow hedges in 2011 compare to the 2010?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "cash flow hedges",
+              "max_results": 10
+            },
+            "result": "No matches found for 'cash flow hedges'",
+            "result_length": 39
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "percentage change in cash flow hedges",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 358 (similarity: 0.214) ---\n593,297 | 20% | 11% | 533,558 | 19% | 445,035 | 22% |\n| Total\\tRevenue | $2,993,320 | 100% | 8% | $2,761,503 | 100% | $2,014,908 | 100% |\n\nThe\tfollowing\ttable\tsummarizes\trevenue\tby\tproduct\tcategories.\tThe\tcategorization\tof\tthe\tCompany's\tproducts\tinto\tbroad\tcategories\tis\tbased\ton\tthe\tcharacteristics\tof\tthe\tindividual\tproducts,\tthe specification\tof\tthe\tproducts\tand\tin\tsome\tcases\tthe\tspecific\tuses\tthat\tcertain\tproducts\thave\twithin\tap...",
+            "result_length": 886
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "hedges",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 250,\n    \"snippet\": \"...ns\\\\ton\\\\tsecurities | (577) | 275 | (2,090) |\\n| Derivative\\\\tinstruments\\\\tdesignated\\\\tas\\\\tcash\\\\tflow\\\\thedges: |  |  |  |\\n| Changes\\\\tin\\\\tfair\\\\tvalue\\\\tof\\\\tderivatives\\\\t(net\\\\tof\\\\ttaxes\\\\tof\\\\t$539\\\\tin\\\\t2011,\\\\t$449...\"\n  },\n  {\n    \"chunk_id\": 251,\n    \"snippet\": \"...| (7,793) | 1,863 | 9,657 |\\n| Net\\\\tchange\\\\tin\\\\tderivative\\\\tinstruments\\\\tdesignated\\\\tas\\\\tcash\\\\tflow\\\\thedges | (4,446) | 524 | 25,872 |\\n| Accumulated\\\\tother\\\\tco...",
+            "result_length": 2689
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 251,
+              "context_chunks": 2
+            },
+            "result": "Chunks 249 to 253 (target: 251):\n\n\n--- Chunk 249 ---\ntstock\\tunder\\tstock\\tplans\\tand\\tother,\\tnet\\tof\\trepurchases | 8,316 | 1,385 | 215,779 |  |  |\n| Tax\\tbenefit\\t\u2014\\tstock\\toptions |  |  | 63,236 |  |  |\n| Stock-based\\tcompensation\\texpense |  |  | 52,358 |  |  |\n| Other\\tcomprehensive\\tincome |  |  |  |  | 7,426 |\n| Common\\tstock\\trepurchased | (9,008) | (1,501) | (328,755) |  |  |\n| BALANCE,\\tOCTOBER\\t29,\\t2011 | 297,961 | $49,661 | $289,587 | $3,482,334 | $(26,169) |\n\n# CONSOLIDATED\tSTATEM...",
+            "result_length": 3164
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [],
+        "assistant_content": "-947.3%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "-947.3%",
+    "total_tool_calls": 4,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 8785,
+    "total_output_tokens": 100
+  }
+}

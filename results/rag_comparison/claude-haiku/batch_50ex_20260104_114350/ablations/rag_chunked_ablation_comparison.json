@@ -1,0 +1,61 @@
+[
+  {
+    "strategy": "rag_chunked",
+    "ablation": "baseline",
+    "full_name": "rag_chunked_baseline",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000
+      },
+      "total_examples": 50,
+      "correct_count": 0,
+      "error_count": 0,
+      "accuracy": 0.0,
+      "exact_match_rate": 0.0,
+      "numeric_match_rate": 0.0,
+      "avg_semantic_similarity": 0.002077922077922078,
+      "avg_latency_ms": 2422.631983757019,
+      "total_latency_ms": 121131.59918785095,
+      "avg_input_tokens": 1797.84,
+      "avg_output_tokens": 132.62,
+      "avg_tool_calls": 0.0,
+      "run_timestamp": "2026-01-04T11:46:23.786697",
+      "run_duration_seconds": 146.81684923171997
+    },
+    "timestamp": "20260104_114350",
+    "run_duration_seconds": 153.54694890975952,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\rag_comparison\\claude-haiku\\batch_50ex_20260104_114350\\rag_chunked_baseline"
+  },
+  {
+    "strategy": "rag_chunked",
+    "ablation": "with_tools",
+    "full_name": "rag_chunked_with_tools",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000,
+        "tools_mode": true
+      },
+      "total_examples": 50,
+      "correct_count": 6,
+      "error_count": 0,
+      "accuracy": 0.12,
+      "exact_match_rate": 0.0,
+      "numeric_match_rate": 0.0,
+      "avg_semantic_similarity": 0.08583908045977012,
+      "avg_latency_ms": 24744.722952842712,
+      "total_latency_ms": 1237236.1476421356,
+      "avg_input_tokens": 154753.78,
+      "avg_output_tokens": 1511.66,
+      "avg_tool_calls": 16.64,
+      "run_timestamp": "2026-01-04T12:07:32.420649",
+      "run_duration_seconds": 1263.7895505428314
+    },
+    "timestamp": "20260104_114623",
+    "run_duration_seconds": 1268.6307656764984,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\rag_comparison\\claude-haiku\\batch_50ex_20260104_114350\\rag_chunked_with_tools"
+  }
+]

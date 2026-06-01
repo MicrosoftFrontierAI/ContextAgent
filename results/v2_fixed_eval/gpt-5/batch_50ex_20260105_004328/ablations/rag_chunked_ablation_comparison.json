@@ -1,0 +1,61 @@
+[
+  {
+    "strategy": "rag_chunked",
+    "ablation": "baseline",
+    "full_name": "rag_chunked_baseline",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000
+      },
+      "total_examples": 50,
+      "correct_count": 3,
+      "error_count": 0,
+      "accuracy": 0.06,
+      "exact_match_rate": 0.0,
+      "numeric_match_rate": 0.02,
+      "avg_semantic_similarity": 0.037925925925925925,
+      "avg_latency_ms": 1115.344820022583,
+      "total_latency_ms": 55767.24100112915,
+      "avg_input_tokens": 1526.06,
+      "avg_output_tokens": 37.94,
+      "avg_tool_calls": 0.0,
+      "run_timestamp": "2026-01-05T00:45:45.220971",
+      "run_duration_seconds": 130.00250244140625
+    },
+    "timestamp": "20260105_004328",
+    "run_duration_seconds": 136.32846474647522,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\v2_fixed_eval\\gpt-5\\batch_50ex_20260105_004328\\rag_chunked_baseline"
+  },
+  {
+    "strategy": "rag_chunked",
+    "ablation": "with_tools",
+    "full_name": "rag_chunked_with_tools",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000,
+        "tools_mode": true
+      },
+      "total_examples": 50,
+      "correct_count": 8,
+      "error_count": 0,
+      "accuracy": 0.16,
+      "exact_match_rate": 0.04,
+      "numeric_match_rate": 0.08,
+      "avg_semantic_similarity": 0.13121739130434784,
+      "avg_latency_ms": 7502.340259552002,
+      "total_latency_ms": 375117.0129776001,
+      "avg_input_tokens": 26749.38,
+      "avg_output_tokens": 155.04,
+      "avg_tool_calls": 6.24,
+      "run_timestamp": "2026-01-05T00:53:12.486409",
+      "run_duration_seconds": 442.69512581825256
+    },
+    "timestamp": "20260105_004545",
+    "run_duration_seconds": 447.2321627140045,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\v2_fixed_eval\\gpt-5\\batch_50ex_20260105_004328\\rag_chunked_with_tools"
+  }
+]

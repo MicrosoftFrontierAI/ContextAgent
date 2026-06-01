@@ -1,0 +1,50 @@
+[
+  {
+    "example_id": "docfinqa_test_0",
+    "question": "what is the net change in net revenue during 2015 for entergy corporation?",
+    "expected_answer": "94",
+    "model_answer": "Looking at the document, I need to find the net revenue change for Entergy Corporation during 2015.\n\nFrom the \"Net Revenue\" section under \"Utility\":\n\n| 2014 net revenue | $5,735 |\n| 2015 net revenue | $5,829 |\n\nThe net change = $5,829 - $5,735 = $94 million\n\nHowever, let me verify this is asking about total Entergy Corporation. Looking at the combined Utility and Entergy Wholesale Commodities segments:\n\nFor 2014 to 2015:\n- Utility: $5,735M to $5,829M = +$94M\n- Entergy Wholesale Commodities: $2,224M to $1,666M = -$558M\n- Total net revenue change: $94M - $558M = -$464M\n\nBut the document also shows a variance table stating \"Net revenue (operating revenue less fuel expense, purchased power, and other regulatory charges/credits)\" decreased by $465,750 thousand from 2014 to 2015.\n\n$94",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 5956.043481826782,
+    "input_tokens": 33521,
+    "output_tokens": 252,
+    "tool_calls": 0,
+    "strategy_name": "full_document_compressed",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 1,
+      "total_tool_calls": 0,
+      "tools_used": []
+    }
+  },
+  {
+    "example_id": "docfinqa_test_1",
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "expected_answer": "14%",
+    "model_answer": "I cannot find information in this document about the percentage of total facilities measured in square feet that are leased.\n\nThe document discusses Intel's manufacturing facilities and their locations (Arizona, Oregon, New Mexico, Ireland, Israel, and China), as well as assembly and test facilities in Malaysia, China, and Vietnam. However, it does not provide specific square footage data or information about what percentage of facilities are leased versus owned.\n\nTo find this information, you would need to refer to other sections of Intel's SEC filings, such as the detailed property disclosures typically found in Item 2 (Properties) or the financial statement notes.",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 2926.9280433654785,
+    "input_tokens": 29813,
+    "output_tokens": 134,
+    "tool_calls": 0,
+    "strategy_name": "full_document_compressed",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 1,
+      "total_tool_calls": 0,
+      "tools_used": []
+    }
+  }
+]

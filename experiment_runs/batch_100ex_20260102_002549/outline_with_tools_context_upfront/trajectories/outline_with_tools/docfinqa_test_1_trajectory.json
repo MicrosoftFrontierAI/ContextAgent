@@ -1,0 +1,224 @@
+{
+  "example_id": "docfinqa_test_1",
+  "question": "what percentage of total facilities as measured in square feet are leased?",
+  "expected_answer": "14%",
+  "model_answer": "2%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 5748,
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total facilities square feet leased"
+            },
+            "result": "No results found for query: 'total facilities square feet leased'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities square feet"
+            },
+            "result": "No results found for query: 'facilities square feet'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: # UNITED\\tSTATES\\tSECURITIES\\tAND\\tEXCHANGE\\tCOMMISSION\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Accelerated\\tfiler\\t\\t\\u00a8\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: # ITEM\\t1. BUSINESS\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: \\u2022Security.\\tThrough\\tour\\texpertise\\tin\\thardware\\tand\\tsoftware,\\twe\\tare\\table\\tto\\tembed\\t\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"4\",\n    \"title\"...",
+            "result_length": 9414
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities leased"
+            },
+            "result": "No results found for query: 'facilities leased'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "square feet leased"
+            },
+            "result": "No results found for query: 'square feet leased'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities"
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: # ITEM\\t1. BUSINESS\",\n    \"snippet\": \"...chnology,\\tand\\tunlike\\tmany\\tsemiconductor\\tcompanies,\\twe\\tprimarily\\tmanufacture\\tour\\tproducts\\tin\\tour\\town\\tfacilities.\\tThis\\tin-house\\tmanufacturing capability\\tenables\\tus\\tto\\toptimize\\tperformance,\\tshorten\\tour\\ttime-to-mar...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"5\",\n    \"section_title\": \"Section 6: The\\tcomputing\\tindustry\\tcontinuously\\tevolves\\twith\\tnew\\tand\\...",
+            "result_length": 4306
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "13"
+            },
+            "result": "Section ID: 13\nTitle: Section 14: As\tof\tFebruary\t5,\t2016,\tthere\twere\tapproximately\t130,000\tregistered\tholders\tof\tr\nType: text\nLevel: 1\n\nContent:\nAs\tof\tFebruary\t5,\t2016,\tthere\twere\tapproximately\t130,000\tregistered\tholders\tof\trecord\tof\tIntel's\tcommon\tstock.\tA\tsubstantially\tgreater\tnumber\tof\tholders of\tIntel\tcommon\tstock\tare\t\"street\tname\"\tor\tbeneficial\tholders,\twhose\tshares\tof\trecord\tare\theld\tby\tbanks,\tbrokers,\tand\tother\tfinancial\tinstitutions.\n\n# Issuer\tPurchases\tof\tEquity\tSecurities\n\nWe\thave\tan\to...",
+            "result_length": 4123
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "12"
+            },
+            "result": "Section ID: 12\nTitle: Section 13: \u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\nType: text\nLevel: 1\n\nContent:\n\u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\tgoodwill;\n\n\u2022changes\tin\tavailable\ttax\tcredits;\n\n\u2022changes\tin\ttax\tlaws\tor\ttheir\tinterpretation,\tincluding\tchanges\tin\tthe\tU.S.\tto\tthe\ttaxation\tof\tmanufacturing\tenterprises\tand\tof\tnon-U.S.\tincome\tand expenses;\n\n\u2022changes\tin\tU.S.\tgenerally\taccepted\taccounting\tprinciples;\tand\n\n\u2022our...",
+            "result_length": 6000
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "2"
+            },
+            "result": "Section ID: 2\nTitle: Section 3: # ITEM\t1. BUSINESS\nType: text\nLevel: 1\n\nContent:\n# ITEM\t1. BUSINESS\n\n# Company\tOverview\n\nWe\tare\ta\tleader\tin\tthe\tdesign\tand\tmanufacturing\tof\tadvanced\tintegrated\tdigital\ttechnology\tplatforms.\tA\tplatform\tconsists\tof\ta\tmicroprocessor\tand chipset,\tand\tmay\tbe\tenhanced\tby\tadditional\thardware,\tsoftware,\tand\tservices.\tWe\tsell\tthese\tplatforms\tprimarily\tto\toriginal\tequipment\tmanufacturers (OEMs),\toriginal\tdesign\tmanufacturers\t(ODMs),\tand\tindustrial\tand\tcommunications\tequipme...",
+            "result_length": 8815
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "get_section_preview",
+            "arguments": {
+              "section_id": "3"
+            },
+            "result": "Preview of section 3 (Section 4: \u2022Security.\tThrough\tour\texpertise\tin\thardware\tand\tsoftware,\twe\tare\table\tto\tembed\t):\n\n\u2022Security.\tThrough\tour\texpertise\tin\thardware\tand\tsoftware,\twe\tare\table\tto\tembed\tsecurity\tinto\tmany\tfacets\tof\tcomputing\tand\tbring\tunique\thardware, software,\tand\tend-to-end\tsecurity\tsolutions\tto\tthe\tmarket.\tWe\toffer\tproactive\tsolutions\tand\tservices\tto\thelp\tsecure\tthe\tworld's\tmost\tcritical\tsystems and\tnetworks.\tAdditionally,\tthrough\tour\tMcAfee\u00ae\tsecurity\tproducts,\twe\tprotect\tconsumers...",
+            "result_length": 644
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "get_section_preview",
+            "arguments": {
+              "section_id": "4"
+            },
+            "result": "Preview of section 4 (Section 5: Our\tcommunication\tand\tconnectivity\tofferings\tfor\ttablets,\tphones,\tand\tother\tconn):\n\nOur\tcommunication\tand\tconnectivity\tofferings\tfor\ttablets,\tphones,\tand\tother\tconnected\tdevices\tinclude\tbaseband\tprocessors,\tradio\tfrequency transceivers,\tand\tpower\tmanagement\tintegrated\tcircuits.\tWe\talso\toffer\tcomprehensive\ttablet,\tphone,\tand\tInternet\tof\tThings\tsolutions,\twhich\tinclude multimode\t4G\tLTE*\tmodems,\tBluetooth\u00ae\ttechnology\tand\tGPS\treceivers,\tsoftware\tsolutions,\tcustomizat...",
+            "result_length": 644
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "get_section_preview",
+            "arguments": {
+              "section_id": "5"
+            },
+            "result": "Preview of section 5 (Section 6: The\tcomputing\tindustry\tcontinuously\tevolves\twith\tnew\tand\tenhanced\ttechnologies\ta):\n\nThe\tcomputing\tindustry\tcontinuously\tevolves\twith\tnew\tand\tenhanced\ttechnologies\tand\tproducts\tfrom\texisting\tand\tnew\tproviders.\tThe\tmarketplace\tcan change\tquickly\tin\tresponse\tto\tthe\tintroduction\tof\tsuch\ttechnologies\tand\tproducts\tand\tother\tfactors\tsuch\tas\tchanges\tin\tcustomer\tand\tend-user requirements,\texpectations,\tand\tpreferences.\tAs\ttechnologies\tevolve\tand\tnew\tmarket\tsegments\temerge...",
+            "result_length": 644
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "get_section_preview",
+            "arguments": {
+              "section_id": "6"
+            },
+            "result": "Preview of section 6 (Section 7: Our\tNAND\tflash\tmemory\tproducts\tare\tmanufactured\tby\tIMFT\tand\tMicron\tusing\t20nm\tor):\n\nOur\tNAND\tflash\tmemory\tproducts\tare\tmanufactured\tby\tIMFT\tand\tMicron\tusing\t20nm\tor\t25nm\tprocess\ttechnology,\tand\tassembly\tand\ttest\tof\tthese products\tis\tperformed\tby\tMicron\tand\tother\texternal\tsubcontractors.\tFor\tfurther\tinformation,\tsee\t\"Note\t5:\tCash\tand\tInvestments\"\tin\tPart\tII,\tItem\t8\tof\tthis Form\t10-K.\tAdditionally,\tin\tthe\tsecond\thalf\tof\t2016,\twe\twill\tstart\tusing\tour\tfacility\tin\tDal...",
+            "result_length": 645
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "get_section_preview",
+            "arguments": {
+              "section_id": "7"
+            },
+            "result": "Preview of section 7 (Section 8: Distributors\ttypically\thandle\ta\twide\tvariety\tof\tproducts,\tincluding\tthose\tthat\tc):\n\nDistributors\ttypically\thandle\ta\twide\tvariety\tof\tproducts,\tincluding\tthose\tthat\tcompete\twith\tour\tproducts,\tand\tfill\torders\tfor\tmany\tcustomers.\tCustomers\tmay place\torders\tdirectly\twith\tus\tor\tthrough\tdistributors.\tWe\thave\tseveral\tdistribution\twarehouses\tthat\tare\tlocated\tin\tproximity\tto\tkey\tcustomers.\n\n# Backlog\n\nOver\ttime,\tour\tlarger\tcustomers\thave\tgenerally\tmoved\tto\tlean-inventory\to...",
+            "result_length": 645
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "get_section_preview",
+            "arguments": {
+              "section_id": "8"
+            },
+            "result": "Preview of section 8 (Section 9: # Dr.\tVenkata\tS.M.\t\"Murthy\"\tRenduchintala,\tage\t50):\n\n# Dr.\tVenkata\tS.M.\t\"Murthy\"\tRenduchintala,\tage\t50\n\n\u2022\t2001\t\u2013\t2007 Executive\tVP;\tChief\tFinancial\tand\tEnterprise\tServices Officer\n\n\u2022\tMember\tof\tIntel\tCorporation\tBoard\tof\tDirectors\n\n\u2022\tMember\tof\tColumbia\tSportswear\tCompany\tBoard\tof\tDirectors\n\n\u2022\t2012\t\u2013\tpresent \t Executive\tVP;\tChief\tFinancial\tOfficer\n\n\u2022\tMember\tof\tMcKesson\tCorporation\tBoard\tof\tDirectors \u2022\t2010\t\u2013\t2012 \t Senior\tVP;\tChief\tFinancial\tOfficer\n\n# ITEM\t1A. RIS...",
+            "result_length": 613
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "2%"
+      }
+    ],
+    "final_answer": "2%",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 156413,
+    "total_output_tokens": 252
+  }
+}

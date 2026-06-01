@@ -1,0 +1,218 @@
+{
+  "example_id": "docfinqa_test_46",
+  "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+  "expected_answer": "83%",
+  "model_answer": "Based on the consolidated balance sheet I found earlier, the total assets at December 31, 2012 were $305,107 million. The investment securities on the balance sheet were listed at $61,406 million (fair value).\n\nHowever, the question asks about \"total amortized assets\" and \"total securities available for sale.\" Let me verify the investment securities figure on the balance sheet matches what I found in the notes.\n\nFrom the balance sheet: Investment securities = $61,406 million (fair value)\nFrom Note 8:\n- Securities available for sale (fair value): $51,052 million\n- Securities held to maturity (fair value): $10,860 million\n- Total: $51,052 + $10,860 = $61,912 million\n\nThe slight difference might be due to rounding or trading securities. Let me check if the question is specifically about securities available for sale only.\n\nThe question asks: \"what was the percent of the total amortized assets that was made of total securities available for sale\"\n\nThis is asking for:\n(Total Securities Available for Sale - Amortized Cost) / (Total Amortized Assets) \u00d7 100%\n\nFrom the data I found:\n- Securities Available for Sale (Amortized Cost): $49,447 million\n- Total Assets: $305,107 million\n\nCalculation:\n$49,447 / $305,107 = 0.16198 = 16.198%\n\nRounding to one decimal place: 16.2%\n\n16.2%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities available for sale 2012 amortized cost",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total amortized assets 2012",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "I'll search for information about total securities available for sale and total amortized assets in 2012."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities available for sale December 31 2012",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          },
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n      \"leve...",
+            "result_length": 26356
+          }
+        ],
+        "assistant_content": "Let me search for investment securities information more broadly."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "consolidated balance sheet December 31 2012 total assets",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Note 8 Investment Securities summary 2012",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me search for the consolidated balance sheet which should have the investment securities information."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "84"
+            },
+            "result": "Section: Section 85: | Comprehensive\\tincome | \\t 3,940 | \\t 3,397 | \\t4,928 |\nType: text\n\n| Comprehensive\\tincome | \\t 3,940 | \\t 3,397 | \\t4,928 |\n| Less:\\tComprehensive\\tincome\\t(loss)\\tattributable\\tto\\tnoncontrolling\\tinterests | (12) | 15 | (15) |\n| Comprehensive\\tincome\\tattributable\\tto\\tPNC | $3,952 | $3,382 | \\t4,943 |\n| (a) |  |  |  |\n\n(a) Other\tcomprehensive\tincome\tfor\t2010\talso\tincludes\tthe\tcumulative\teffect\tof\tadopting\tASU\t2009-17\ton\tAccumulated\tother\tcomprehensive\tincome.\n\n# CONSO...",
+            "result_length": 3069
+          }
+        ],
+        "assistant_content": "Let me try reading the financial statements section directly."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Table 83 Investment Securities Summary amortized cost fair value",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Good! I found the consolidated balance sheet. Now let me search for the investment securities details to get the breakdown of securities available for sale."
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities available for sale held to maturity trading 61,406",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me search for the investment securities note more directly."
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "U.S. Treasury securities mortgage-backed securities corporate debt securities 2012",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Let me try a different approach and search for the investment securities breakdown."
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "116"
+            },
+            "result": "Section: Section 117: | Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\nType: text\n\n| Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,332 | 50 |  |  | 1,382 |\n| Non-agency | 3,467 | 108 |  | (2) | 3,573 |\n| Asset-backed | 1,251 | 14 |  | (3) | 1,262 |\n| State\\tand\\tmunicipal | 671 | 31 |  |  | 702 |\n| Other\\tdebt | 363 | 16 |  |  | 379 |\n| Total\\tsecurities\\theld\\tto\\tmaturity | \\t\\t $12...",
+            "result_length": 4938
+          }
+        ],
+        "assistant_content": "Let me read the section that contains Note 8 on Investment Securities."
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "December 31 2012 securities available for sale debt securities US Treasury residential mortgage-backed",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Good! I can see this is showing 2010 data. Let me search for the 2012 investment securities data."
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "115"
+            },
+            "result": "Section: Section 116: |  | Amortized |  | Unrealized |  | Fair |\nType: text\n\n|  | Amortized |  | Unrealized |  | Fair |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| In\\tmillions | Cost | Gains |  | Losses | Value |\n| December\\t31,\\t2012 |  |  |  |  |  |\n| SECURITIES\\tAVAILABLE\\tFOR\\tSALE |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |\n| US\\tTreasury\\tand\\tgovernment\\tagencies | \\t\\t $2,868 | \\t\\t $245 |  |  | $3,113 |\n| Residential\\tmortgage-backed |  |  |  |  |  |\n| Agency | \\t 25,844 | 9...",
+            "result_length": 2715
+          }
+        ],
+        "assistant_content": "Let me try reading a section that should contain the 2012 investment securities table."
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total amortized assets balance sheet 305,107",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "Perfect! I found the investment securities data for December 31, 2012. Now I have:\n\n**Securities Available for Sale (December 31, 2012):**\n- Total amortized cost: $49,447 million\n\n**Securities Held to Maturity (December 31, 2012):**\n- Total amortized cost: $10,354 million\n\n**Total Investment Securities (amortized cost):**\n- $49,447 + $10,354 = $59,801 million\n\nNow I need to find the total amortized assets. From the balance sheet I saw earlier, the total assets were $305,107 million. However, I need to verify if this is asking for total amortized assets specifically or if it's asking about the total assets figure.\n\nLet me search for clarification on what \"total amortized assets\" means in this context."
+      },
+      {
+        "turn": 12,
+        "tool_calls": [],
+        "assistant_content": "Based on the consolidated balance sheet I found earlier, the total assets at December 31, 2012 were $305,107 million. The investment securities on the balance sheet were listed at $61,406 million (fair value).\n\nHowever, the question asks about \"total amortized assets\" and \"total securities available for sale.\" Let me verify the investment securities figure on the balance sheet matches what I found in the notes.\n\nFrom the balance sheet: Investment securities = $61,406 million (fair value)\nFrom Note 8:\n- Securities available for sale (fair value): $51,052 million\n- Securities held to maturity (fair value): $10,860 million\n- Total: $51,052 + $10,860 = $61,912 million\n\nThe slight difference might be due to rounding or trading securities. Let me check if the question is specifically about securities available for sale only.\n\nThe question asks: \"what was the percent of the total amortized assets that was made of total securities available for sale\"\n\nThis is asking for:\n(Total Securities Available for Sale - Amortized Cost) / (Total Amortized Assets) \u00d7 100%\n\nFrom the data I found:\n- Securities Available for Sale (Amortized Cost): $49,447 million\n- Total Assets: $305,107 million\n\nCalculation:\n$49,447 / $305,107 = 0.16198 = 16.198%\n\nRounding to one decimal place: 16.2%\n\n16.2%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Based on the consolidated balance sheet I found earlier, the total assets at December 31, 2012 were $305,107 million. The investment securities on the balance sheet were listed at $61,406 million (fair value).\n\nHowever, the question asks about \"total amortized assets\" and \"total securities available for sale.\" Let me verify the investment securities figure on the balance sheet matches what I found in the notes.\n\nFrom the balance sheet: Investment securities = $61,406 million (fair value)\nFrom Note 8:\n- Securities available for sale (fair value): $51,052 million\n- Securities held to maturity (fair value): $10,860 million\n- Total: $51,052 + $10,860 = $61,912 million\n\nThe slight difference might be due to rounding or trading securities. Let me check if the question is specifically about securities available for sale only.\n\nThe question asks: \"what was the percent of the total amortized assets that was made of total securities available for sale\"\n\nThis is asking for:\n(Total Securities Available for Sale - Amortized Cost) / (Total Amortized Assets) \u00d7 100%\n\nFrom the data I found:\n- Securities Available for Sale (Amortized Cost): $49,447 million\n- Total Assets: $305,107 million\n\nCalculation:\n$49,447 / $305,107 = 0.16198 = 16.198%\n\nRounding to one decimal place: 16.2%\n\n16.2%",
+    "total_tool_calls": 14,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 385403,
+    "total_output_tokens": 1714
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "example_id": "docfinqa_test_19",
+  "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+  "expected_answer": "1.6",
+  "model_answer": "1.59",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 843,
+    "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "flight attendants",
+              "max_results": 10
+            },
+            "result": "No matches found for 'flight attendants'",
+            "result_length": 40
+          },
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "maintenance personnel",
+              "max_results": 10
+            },
+            "result": "No matches found for 'maintenance personnel'",
+            "result_length": 44
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "personnel",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 41,\n    \"snippet\": \"...ructors | 13,400 | 3,400 | 16,800 |\\n| Flight\\\\tAttendants | 24,700 | 2,200 | 26,900 |\\n| Maintenance\\\\tpersonnel | 14,900 | 2,000 | 16,900 |\\n| Fleet\\\\tService\\\\tpersonnel | 16,600 | 3,500 | 20,100 |\\n| Passenger\\\\tSe...\"\n  },\n  {\n    \"chunk_id\": 122,\n    \"snippet\": \"...e\\timpact\\tof\\tadverse\\teconomic\\tconditions,\\tthe\\tinability\\tof\\tthird\\tparties\\tto\\thire\\tor\\tretain necessary\\tpersonnel,\\t including\\t in\\tparticular\\tpilots,\\tand\\tother\\trisk\\t...",
+            "result_length": 2570
+          },
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "employees",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 37,\n    \"snippet\": \"...route networks.\\tSee\\t\\\"Ticket\\tDistribution\\tand\\tMarketing\\tAgreements\\\"\\tabove\\tfor\\tfurther\\tdiscussion.\\n\\n# Employees\\tand\\tLabor\\tRelations\\n\\nThe\\t airline\\t business\\t is\\t labor\\t intensive....\"\n  },\n  {\n    \"chunk_id\": 38,\n    \"snippet\": \"...route networks.\\tSee\\t\\\"Ticket\\tDistribution\\tand\\tMarketing\\tAgreements\\\"\\tabove\\tfor\\tfurther\\tdiscussion.\\n\\n# Employees\\tand\\tLabor\\tRelations\\n\\nThe\\t airline\\t business\\t is\\t labor\\t intensive. I...",
+            "result_length": 2661
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 41,
+              "context_chunks": 2
+            },
+            "result": "Chunks 39 to 43 (target: 41):\n\n\n--- Chunk 39 ---\nan\tRLA\tCBA\tbecomes\tamendable,\t if\teither\tparty\t to\t the\tagreement\twishes\t to\tmodify\t its\t terms,\t it\tmust\tnotify\t the\tother\tparty\t in\t the\tmanner prescribed\tunder\tthe\tRLA\tand\tas\tagreed\tby\tthe\tparties.\tUnder\tthe\tRLA,\tthe\tparties\tmust\tmeet\tfor\tdirect\tnegotiations,\tand,\tif\tno\tagreement\tis\treached, either\tparty\tmay\trequest\tthe\tNMB\tto\tappoint\ta\tfederal\tmediator.\tThe\tRLA\tprescribes\tno\tset\ttimetable\tfor\tthe\tdirect\tnegotiation\tand\tmediation\tprocess.\tIt is...",
+            "result_length": 3156
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [],
+        "assistant_content": "1.59",
+        "final_response": true
+      }
+    ],
+    "final_answer": "1.59",
+    "total_tool_calls": 5,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 8085,
+    "total_output_tokens": 140
+  }
+}

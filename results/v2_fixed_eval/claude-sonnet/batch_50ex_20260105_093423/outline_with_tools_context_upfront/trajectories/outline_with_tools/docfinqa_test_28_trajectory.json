@@ -1,0 +1,223 @@
+{
+  "example_id": "docfinqa_test_28",
+  "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+  "expected_answer": "3876875",
+  "model_answer": "Perfect! I found the information I need. In the section about \"Restricted Common Stock and Common Stock Subscribed\", it clearly states:\n\n\"In 2004 and 2003, the Company had 1,939,734 shares and 1,937,141 shares, respectively, of common stock that were issued to employees.\"\n\nSo the total shares issued to employees were:\n- 2004: 1,939,734 shares\n- 2003: 1,937,141 shares\n\nTotal = 1,939,734 + 1,937,141 = 3,876,875 shares\n\n3,876,875",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 4765,
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares common stock issued employees 2004 2003"
+            },
+            "result": "No results found for query: 'shares common stock issued employees 2004 2003'",
+            "result_length": 76
+          }
+        ],
+        "assistant_content": "I need to find information about shares of common stock issued to employees in 2004 and 2003."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "common stock employees"
+            },
+            "result": "No results found for query: 'common stock employees'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued 2004 2003"
+            },
+            "result": "No results found for query: 'shares issued 2004 2003'",
+            "result_length": 53
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock compensation employee"
+            },
+            "result": "No results found for query: 'stock compensation employee'",
+            "result_length": 57
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "equity stock options"
+            },
+            "result": "No results found for query: 'equity stock options'",
+            "result_length": 50
+          }
+        ],
+        "assistant_content": "Let me try searching for equity or stock-related sections:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "2004 2003"
+            },
+            "result": "No results found for query: '2004 2003'",
+            "result_length": 39
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "42"
+            },
+            "result": "Section ID: 42\nTitle: Section 43: | capital,\\toptions | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 293 | \u2014 | \u2014 | \u2014 | \u2014 | 293 |\nType: text\nLevel: 1\n\nContent:\n| capital,\\toptions | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 293 | \u2014 | \u2014 | \u2014 | \u2014 | 293 |\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\tstock |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| options | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1,580 | \u2014 | \u2014 | \u2014 | \u2014 | 1,580 |\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\toptions |  ...",
+            "result_length": 3096
+          }
+        ],
+        "assistant_content": "Let me look at the sections that might contain financial statements or stock information:"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "issuance common stock employees"
+            },
+            "result": "No results found for query: 'issuance common stock employees'",
+            "result_length": 61
+          }
+        ],
+        "assistant_content": "This looks like a statement of stockholders' equity. Let me search for more specific information about shares issued to employees:"
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued employees exercise"
+            },
+            "result": "No results found for query: 'shares issued employees exercise'",
+            "result_length": 62
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "41"
+            },
+            "result": "Section ID: 41\nTitle: Section 42: | Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\nType: text\nLevel: 1\n\nContent:\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\twarrants | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 8,624 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 8,624 |\n| Additional\\tpaid-in |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| capital,\\tstock |  |  |  |  |  |  |  |  |  |  |  |  |  |\n| options | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | \u2014 | 1,193 | \u2014 | \u2014 | \u2014 | \u2014 | 1,193 |\n| Earned |  |  |  |  |  |  |  |  ...",
+            "result_length": 3444
+          }
+        ],
+        "assistant_content": "Let me look at sections that might contain stockholders' equity information:"
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "voting common stock issued"
+            },
+            "result": "No results found for query: 'voting common stock issued'",
+            "result_length": 56
+          }
+        ],
+        "assistant_content": "Great! I can see in the stockholders' equity statement that there are entries for \"Issuance of common stock voting\" for both 2003 and 2004. Let me look for more details. Let me search for information about stock issuance:"
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock option exercise"
+            },
+            "result": "No results found for query: 'stock option exercise'",
+            "result_length": 51
+          }
+        ],
+        "assistant_content": "Let me look at the notes to financial statements to find more details:"
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "230 80 shares"
+            },
+            "result": "No results found for query: '230 80 shares'",
+            "result_length": 43
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "50"
+            },
+            "result": "Section ID: 50\nTitle: Section 51: Series\tF\t\u2014\tOn\tMarch\t23,\t2001,\tthe\tCompany\tissued\t1,126,219\tshares\tof\tSeries\tF\tre\nType: text\nLevel: 1\n\nContent:\n\t\t\t\t\t\tSeries\tF\t\u2014\tOn\tMarch\t23,\t2001,\tthe\tCompany\tissued\t1,126,219\tshares\tof\tSeries\tF\tredeemable\tconvertible\tpreferred\tstock\t(\"Series\tF\tPreferred\tStock\")\tat\t$40.00\tper share\tfor\ttotal\tconsideration\tof\t$45,049.\tAs\tdefined\tin\tthe\tSixth\tAmended\tand\tRestated\tCertificate\tof\tIncorporation,\tthe\tSeries\tF\tPreferred\tStock\thad\ta\tliquidation preference\tprice\tof\t$56.2...",
+            "result_length": 9525
+          }
+        ],
+        "assistant_content": "Let me look at section 50 and 51 which might have information about stock issuances:"
+      },
+      {
+        "turn": 15,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the information I need. In the section about \"Restricted Common Stock and Common Stock Subscribed\", it clearly states:\n\n\"In 2004 and 2003, the Company had 1,939,734 shares and 1,937,141 shares, respectively, of common stock that were issued to employees.\"\n\nSo the total shares issued to employees were:\n- 2004: 1,939,734 shares\n- 2003: 1,937,141 shares\n\nTotal = 1,939,734 + 1,937,141 = 3,876,875 shares\n\n3,876,875",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the information I need. In the section about \"Restricted Common Stock and Common Stock Subscribed\", it clearly states:\n\n\"In 2004 and 2003, the Company had 1,939,734 shares and 1,937,141 shares, respectively, of common stock that were issued to employees.\"\n\nSo the total shares issued to employees were:\n- 2004: 1,939,734 shares\n- 2003: 1,937,141 shares\n\nTotal = 1,939,734 + 1,937,141 = 3,876,875 shares\n\n3,876,875",
+    "total_tool_calls": 14,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 84594,
+    "total_output_tokens": 1127
+  }
+}

@@ -1,0 +1,61 @@
+[
+  {
+    "strategy": "rag_chunked",
+    "ablation": "baseline",
+    "full_name": "rag_chunked_baseline",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000
+      },
+      "total_examples": 50,
+      "correct_count": 2,
+      "error_count": 0,
+      "accuracy": 0.04,
+      "exact_match_rate": 0.0,
+      "numeric_match_rate": 0.02,
+      "avg_semantic_similarity": 0.020608695652173915,
+      "avg_latency_ms": 6059.030165672302,
+      "total_latency_ms": 302951.5082836151,
+      "avg_input_tokens": 1797.84,
+      "avg_output_tokens": 135.22,
+      "avg_tool_calls": 0.0,
+      "run_timestamp": "2026-01-05T00:59:41.834794",
+      "run_duration_seconds": 383.3948805332184
+    },
+    "timestamp": "20260105_005312",
+    "run_duration_seconds": 389.20107531547546,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\v2_fixed_eval\\claude-opus\\batch_50ex_20260105_005312\\rag_chunked_baseline"
+  },
+  {
+    "strategy": "rag_chunked",
+    "ablation": "with_tools",
+    "full_name": "rag_chunked_with_tools",
+    "summary": {
+      "benchmark_name": "docfinqa",
+      "strategy_name": "rag_chunked",
+      "strategy_config": {
+        "max_context_tokens": 32000,
+        "tools_mode": true
+      },
+      "total_examples": 50,
+      "correct_count": 20,
+      "error_count": 0,
+      "accuracy": 0.4,
+      "exact_match_rate": 0.0,
+      "numeric_match_rate": 0.32,
+      "avg_semantic_similarity": 0.3057500000000001,
+      "avg_latency_ms": 52226.892952919006,
+      "total_latency_ms": 2611344.6476459503,
+      "avg_input_tokens": 104392.0,
+      "avg_output_tokens": 955.66,
+      "avg_tool_calls": 10.28,
+      "run_timestamp": "2026-01-05T01:44:37.242710",
+      "run_duration_seconds": 2686.910110473633
+    },
+    "timestamp": "20260105_005941",
+    "run_duration_seconds": 2695.38335108757,
+    "output_dir": "c:\\Users\\singhmukul\\Documents\\ContextAgent\\results\\v2_fixed_eval\\claude-opus\\batch_50ex_20260105_005312\\rag_chunked_with_tools"
+  }
+]

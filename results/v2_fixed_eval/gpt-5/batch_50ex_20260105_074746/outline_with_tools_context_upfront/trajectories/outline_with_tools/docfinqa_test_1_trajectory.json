@@ -1,0 +1,124 @@
+{
+  "example_id": "docfinqa_test_1",
+  "question": "what percentage of total facilities as measured in square feet are leased?",
+  "expected_answer": "14%",
+  "model_answer": "Not provided in the document.",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 5748,
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "percentage of total facilities leased"
+            },
+            "result": "No results found for query: 'percentage of total facilities leased'",
+            "result_length": 67
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total facilities square feet leased"
+            },
+            "result": "No results found for query: 'total facilities square feet leased'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities square feet"
+            },
+            "result": "No results found for query: 'facilities square feet'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased facilities"
+            },
+            "result": "No results found for query: 'leased facilities'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased property"
+            },
+            "result": "No results found for query: 'leased property'",
+            "result_length": 45
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "properties"
+            },
+            "result": "[\n  {\n    \"section_id\": \"1\",\n    \"section_title\": \"Section 2: Accelerated\\tfiler\\t\\t\\u00a8\",\n    \"snippet\": \"... |\\n| Item\\\\t1A. | Risk\\\\tFactors | 20 |\\n| Item\\\\t1B. | Unresolved\\\\tStaff\\\\tComments | 28 |\\n| Item\\\\t2. | Properties | 28 |\\n| Item\\\\t3. | Legal\\\\tProceedings | 28 |\\n| Item\\\\t4. | Mine\\\\tSafety\\\\tDisclosures | 28 |\\n|  | PA...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"12\",\n    \"section_title\": \"Section 13: \\u2022increases\\tin\\texpenses\\tnot\\tdeductible\\tfor\\ttax\\tpur...",
+            "result_length": 839
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "12"
+            },
+            "result": "Section ID: 12\nTitle: Section 13: \u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\nType: text\nLevel: 1\n\nContent:\n\u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\tgoodwill;\n\n\u2022changes\tin\tavailable\ttax\tcredits;\n\n\u2022changes\tin\ttax\tlaws\tor\ttheir\tinterpretation,\tincluding\tchanges\tin\tthe\tU.S.\tto\tthe\ttaxation\tof\tmanufacturing\tenterprises\tand\tof\tnon-U.S.\tincome\tand expenses;\n\n\u2022changes\tin\tU.S.\tgenerally\taccepted\taccounting\tprinciples;\tand\n\n\u2022our...",
+            "result_length": 6000
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "Not provided in the document.",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Not provided in the document.",
+    "total_tool_calls": 7,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 24747,
+    "total_output_tokens": 127
+  }
+}

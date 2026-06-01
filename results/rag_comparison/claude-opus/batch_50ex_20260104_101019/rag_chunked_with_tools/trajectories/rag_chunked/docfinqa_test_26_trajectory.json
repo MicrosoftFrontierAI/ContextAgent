@@ -1,0 +1,100 @@
+{
+  "example_id": "docfinqa_test_26",
+  "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+  "expected_answer": "61545",
+  "model_answer": "Perfect! I found the information I need. From the table, I can see that for December 31, 2012 (the first column of data):\n\n- Total securities available for sale: $49,959 million\n- Corporate stocks and other: $350 million\n\nTo find the fair value of total securities available for sale WITHOUT the corporate stocks:\n\n$49,959 million - $350 million = $49,609 million\n\n49609",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9551,
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities available for sale December 31, 2012"
+            },
+            "result": "No matches found for 'securities available for sale december 31, 2012'",
+            "result_length": 70
+          }
+        ],
+        "assistant_content": "I need to find information about securities available for sale and corporate stocks as of December 31, 2012. Let me search for more specific information about these securities and their fair values."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "available for sale"
+            },
+            "result": "No matches found for 'available for sale'",
+            "result_length": 41
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "securities available for sale fair value corporate stocks December 31 2012",
+              "num_results": 10
+            },
+            "result": "Found 10 similar excerpts:\n\n\n--- Chunk 913 (similarity: 0.191) ---\ne\tconditions,\tthe\tembedded\tderivative\tis\trecorded\tseparately from\tthe\thost\tcontract\twith\tchanges\tin\tfair\tvalue\trecorded\tin\tearnings,\tunless\twe elect\tto\taccount\tfor\tthe\thybrid\tinstrument\tat\tfair\tvalue.\n\nWe\thave\telected\ton\tan\tinstrument-by-instrument\tbasis,\tfair\tvalue\tmeasurement for\tcertain\tfinancial\tinstruments\twith\tembedded\tderivatives.\n\nWe\tenter\tinto\tcommitments\tto\toriginate\tresidential\tand\tcommercial\tmortgage loans\tfor\tsale.\tW...",
+            "result_length": 8523
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: New\\tYork\\tStock\\tExchange\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: | Item\\\\t6 | \\\\t\\\\t Selected\\\\tFinancial\\\\tData. | 29 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | Note\\\\t16\\\\tStock\\\\tBased\\\\tCompensation\\\\tPlans | \\\\t202 |\",\n      \"leve...",
+            "result_length": 26356
+          }
+        ],
+        "assistant_content": "Let me search for more specific information about securities and their fair values."
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "167"
+            },
+            "result": "Section: Section 168: | Securities\\tavailable\\tfor\\tsale |  |  |  |  |  |  |  |  |  |\nType: text\n\n| Securities\\tavailable\\tfor\\tsale |  |  |  |  |  |  |  |  |  |\n| Residential\\tmortgage-backed |  |  |  |  |  |  |  |  |  |\n| Agency | $26,522 | $815 | 3.07% | $25,892 | $894 | 3.45% | $23,437 | $911 | 3.89% |\n| Non-agency | 6,506 | 350 | 5.38 | 7,413 | 394 | 5.31 | 9,240 | 558 | 6.04 |\n| Commercial\\tmortgage-backed | 3,682 | 156 | 4.24 | 3,461 | 158 | 4.57 | 3,679 | 191 | 5.19 |\n| Asset-backed | 5,...",
+            "result_length": 4311
+          }
+        ],
+        "assistant_content": "Let me search for information about securities available for sale and their components."
+      },
+      {
+        "turn": 6,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the information I need. From the table, I can see that for December 31, 2012 (the first column of data):\n\n- Total securities available for sale: $49,959 million\n- Corporate stocks and other: $350 million\n\nTo find the fair value of total securities available for sale WITHOUT the corporate stocks:\n\n$49,959 million - $350 million = $49,609 million\n\n49609",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the information I need. From the table, I can see that for December 31, 2012 (the first column of data):\n\n- Total securities available for sale: $49,959 million\n- Corporate stocks and other: $350 million\n\nTo find the fair value of total securities available for sale WITHOUT the corporate stocks:\n\n$49,959 million - $350 million = $49,609 million\n\n49609",
+    "total_tool_calls": 5,
+    "model": "dev-anthropic-claude-opus-4-1",
+    "is_anthropic": true,
+    "total_input_tokens": 64356,
+    "total_output_tokens": 465
+  }
+}

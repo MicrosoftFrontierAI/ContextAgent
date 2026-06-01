@@ -1,0 +1,169 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "Perfect! I now have all the information I need. Based on the document:\n\n**As of December 31, 2012:**\n- Total securities held to maturity (amortized cost): $10,354 million\n- Total securities (amortized cost): $59,801 million\n\nHowever, the question asks about \"carrying amount\" which is the amount shown on the balance sheet. According to the text:\n- Securities available for sale are carried at fair value: $51,052 million\n- Securities held to maturity are carried at amortized cost: $10,354 million\n- Total carrying amount: $61,406 million (or $51,052 + $10,354)\n\nThe percentage of total carrying amount that is held to maturity:\n$10,354 / $61,406 = 0.16857 = 16.857%\n\nRounding to one decimal place: 16.9%\n\nOr if rounding to two decimal places: 16.86%\n\nLet me verify this calculation:\n$10,354 \u00f7 $61,406 = 0.168567... \u2248 16.86%\n\n16.86%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 169833\nSections/Pages: 364\n\nStructure:\n  [0] Section 1: Table\tof\tContents\n  [1] Section 2: New\tYork\tStock\tExchange\n  [2] Section 3: | Item\\t6 | \\t\\t Selected\\tFinancial\\tData. | 29 |\n  [3] Section 4: |  | Note\\t16\\tStock\\tBased\\tCompensation\\tPlans | \\t202 |\n  [4] Section 5: | 21 | Retail\\tBanking\\tTable | 59 |\n  [5] Section 6: | 65 | Nonperforming\\tAssets | \\t147 |\n  [6] Section 7: | 109 | Fees\\tfrom\\tMortgage\\tand\\tOther\\t...",
+            "result_length": 14818
+          }
+        ],
+        "assistant_content": "I'll help you find the percentage of total carrying amount of investment securities that are held to maturity. Let me start by exploring the document structure."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "held to maturity investment securities carrying amount",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'held to maturity investment securities carrying amount'",
+            "result_length": 84
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total carrying amount investment securities",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'total carrying amount investment securities'",
+            "result_length": 73
+          }
+        ],
+        "assistant_content": "Now let me search for information about investment securities and held to maturity securities."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "held to maturity securities",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'held to maturity securities'",
+            "result_length": 57
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities available for sale held to maturity",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'investment securities available for sale held to maturity'",
+            "result_length": 87
+          }
+        ],
+        "assistant_content": "Let me try different search terms:"
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities table",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'investment securities table'",
+            "result_length": 57
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities maturity amortized cost fair value",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'securities maturity amortized cost fair value'",
+            "result_length": 75
+          }
+        ],
+        "assistant_content": "Let me search more broadly for investment securities:"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "maturity",
+              "max_results": 20
+            },
+            "result": "[\n  {\n    \"section_id\": \"5\",\n    \"section_title\": \"Section 6: | 65 | Nonperforming\\\\tAssets | \\\\t147 |\",\n    \"snippet\": \"...89 | Gains\\\\t(Losses)\\\\ton\\\\tSales\\\\tof\\\\tSecurities\\\\tAvailable\\\\tfor\\\\tSale | \\\\t169 |\\n| 90 | Contractual\\\\tMaturity\\\\tof\\\\tDebt\\\\tSecurities | \\\\t170 |\\n| 91 | Weighted-Average\\\\tExpected\\\\tMaturity\\\\tof\\\\tMortgage\\\\tand\\\\tOth...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"13\",\n    \"section_title\": \"Section 14: \\u2022\\tNew\\tprovisions\\tunder\\tDodd-Frank\\tco...",
+            "result_length": 8589
+          }
+        ],
+        "assistant_content": "Let me try searching for \"maturity\" alone:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "115"
+            },
+            "result": "Section ID: 115\nTitle: Section 116: |  | Amortized |  | Unrealized |  | Fair |\nType: text\nLevel: 1\n\nContent:\n|  | Amortized |  | Unrealized |  | Fair |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| In\\tmillions | Cost | Gains |  | Losses | Value |\n| December\\t31,\\t2012 |  |  |  |  |  |\n| SECURITIES\\tAVAILABLE\\tFOR\\tSALE |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |\n| US\\tTreasury\\tand\\tgovernment\\tagencies | \\t\\t $2,868 | \\t\\t $245 |  |  | $3,113 |\n| Residential\\tmortgage-backed |  |  |  ...",
+            "result_length": 2747
+          },
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "116"
+            },
+            "result": "Section ID: 116\nTitle: Section 117: | Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\nType: text\nLevel: 1\n\nContent:\n| Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,332 | 50 |  |  | 1,382 |\n| Non-agency | 3,467 | 108 |  | (2) | 3,573 |\n| Asset-backed | 1,251 | 14 |  | (3) | 1,262 |\n| State\\tand\\tmunicipal | 671 | 31 |  |  | 702 |\n| Other\\tdebt | 363 | 16 |  |  | 379 |\n| Total\\tsecuritie...",
+            "result_length": 4970
+          }
+        ],
+        "assistant_content": "Great! I found relevant information. Let me read the section that contains the investment securities table with held to maturity information:"
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "33"
+            },
+            "result": "Section ID: 33\nTitle: Section 34: Net\tunfunded\tcredit\tcommitments\tare\tcomprised\tof\tthe\tfollowing:\nType: text\nLevel: 1\n\nContent:\n\nNet\tunfunded\tcredit\tcommitments\tare\tcomprised\tof\tthe\tfollowing:\n\n# Table\t10:\tNet\tUnfunded\tCredit\tCommitments\n\n| In\tmillions | December\t31<br>2012 | December\t31<br>2011 |\n| :--- | :--- | :--- |\n| Commercial/commercial\\treal\\testate\\t(a) | $78,703 | $64,955 |\n| Home\\tequity\\tlines\\tof\\tcredit | 19,814 | 18,317 |\n| Credit\\tcard | 17,381 | 16,216 |\n| Other | 4,694 | 3,783 ...",
+            "result_length": 6054
+          }
+        ],
+        "assistant_content": "Perfect! I found the data I need. Let me also check section 33 which mentioned total securities:"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I now have all the information I need. Based on the document:\n\n**As of December 31, 2012:**\n- Total securities held to maturity (amortized cost): $10,354 million\n- Total securities (amortized cost): $59,801 million\n\nHowever, the question asks about \"carrying amount\" which is the amount shown on the balance sheet. According to the text:\n- Securities available for sale are carried at fair value: $51,052 million\n- Securities held to maturity are carried at amortized cost: $10,354 million\n- Total carrying amount: $61,406 million (or $51,052 + $10,354)\n\nThe percentage of total carrying amount that is held to maturity:\n$10,354 / $61,406 = 0.16857 = 16.857%\n\nRounding to one decimal place: 16.9%\n\nOr if rounding to two decimal places: 16.86%\n\nLet me verify this calculation:\n$10,354 \u00f7 $61,406 = 0.168567... \u2248 16.86%\n\n16.86%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I now have all the information I need. Based on the document:\n\n**As of December 31, 2012:**\n- Total securities held to maturity (amortized cost): $10,354 million\n- Total securities (amortized cost): $59,801 million\n\nHowever, the question asks about \"carrying amount\" which is the amount shown on the balance sheet. According to the text:\n- Securities available for sale are carried at fair value: $51,052 million\n- Securities held to maturity are carried at amortized cost: $10,354 million\n- Total carrying amount: $61,406 million (or $51,052 + $10,354)\n\nThe percentage of total carrying amount that is held to maturity:\n$10,354 / $61,406 = 0.16857 = 16.857%\n\nRounding to one decimal place: 16.9%\n\nOr if rounding to two decimal places: 16.86%\n\nLet me verify this calculation:\n$10,354 \u00f7 $61,406 = 0.168567... \u2248 16.86%\n\n16.86%",
+    "total_tool_calls": 11,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 80863,
+    "total_output_tokens": 1068
+  }
+}

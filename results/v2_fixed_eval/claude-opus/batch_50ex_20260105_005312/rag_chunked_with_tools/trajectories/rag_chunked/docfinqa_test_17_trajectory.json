@@ -1,0 +1,139 @@
+{
+  "example_id": "docfinqa_test_17",
+  "question": "what was the difference in percentage cumulative 5-year total shareholder return on common stock fidelity national information services , inc . compared to the s&p 500 for the period ending 12/16?",
+  "expected_answer": "113.63%",
+  "model_answer": "Perfect! I found the stock performance data. The table shows the cumulative 5-year total shareholder return comparing FIS, S&P 500, and S&P Supercap Data Processing & Outsourced Services index. Let me extract the specific values for 12/16:\n\nFrom the data:\n- Fidelity National Information Services, Inc. (12/16): 311.81\n- S&P 500 (12/16): 198.18\n\nThe difference is: 311.81 - 198.18 = 113.63 percentage points\n\n113.63",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 70,
+    "question": "what was the difference in percentage cumulative 5-year total shareholder return on common stock fidelity national information services , inc . compared to the s&p 500 for the period ending 12/16?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "5-year total shareholder return"
+            },
+            "result": "No matches found for '5-year total shareholder return'",
+            "result_length": 54
+          }
+        ],
+        "assistant_content": "I'll search for information about the 5-year total shareholder return comparison between Fidelity National Information Services and the S&P 500 for the period ending 12/16."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "cumulative total shareholder return"
+            },
+            "result": "No matches found for 'cumulative total shareholder return'",
+            "result_length": 58
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "Fidelity National Information Services FIS shareholder return S&P 500 comparison 2016 December performance"
+            },
+            "result": "Found 0 similar excerpts:\n",
+            "result_length": 26
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "shareholder return"
+            },
+            "result": "No matches found for 'shareholder return'",
+            "result_length": 41
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "S&P 500"
+            },
+            "result": "No matches found for 's&p 500'",
+            "result_length": 30
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\tif\\tdisclosure\\tof\\tdelinquent\\tfilers\\tpursuant\\tto\\tItem\\t405\\to\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: # PART\\tI\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | 2016 | 2015 | 2014 |\",\n      \"level\": 1\n    },\n    {...",
+            "result_length": 7074
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "12/16"
+            },
+            "result": "[\n  {\n    \"chunk_id\": 194,\n    \"snippet\": \"...\\tDecember\\t31,\\t2016.\\n\\n# stockperformancegraph2016f.jpg\\n\\n|  | 12/11 | 12/12 | 12/13 | 12/14 | 12/15 | 12/16 |\\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\\n| Fidelity\\\\tNational\\\\tInformation\\\\tServices,\\\\t...\"\n  }\n]",
+            "result_length": 274
+          }
+        ],
+        "assistant_content": "Let me search for performance comparison or stock return information in the document."
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 194,
+              "context_chunks": 3
+            },
+            "result": "Chunks 191 to 197 (target: 194):\n\n\n--- Chunk 191 ---\nh | Low | Dividend |\n| :--- | :--- | :--- | :--- |\n| 2016 |  |  |  |\n| First\\tQuarter | $63.31 | $56.04 | $0.26 |\n| Second\\tQuarter | $75.45 | $63.44 | $0.26 |\n| Third\\tQuarter | $80.84 | $74.25 | $0.26 |\n| Fourth\\tQuarter | $79.00 | $73.92 | $0.26 |\n| 2015 |  |  |  |\n| First\\tQuarter | $68.68 | $61.25 | $0.26 |\n| Second\\tQuarter | $68.51 | $61.78 | $0.26 |\n| Third\\tQuarter | $71.86 | $61.58 | $0.26 |\n| Fourth\\tQuarter | $73.50 | $58.52 | $0.2...",
+            "result_length": 4412
+          }
+        ],
+        "assistant_content": "Great! I found a stock performance graph section. Let me get more context around this chunk."
+      },
+      {
+        "turn": 9,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the stock performance data. The table shows the cumulative 5-year total shareholder return comparing FIS, S&P 500, and S&P Supercap Data Processing & Outsourced Services index. Let me extract the specific values for 12/16:\n\nFrom the data:\n- Fidelity National Information Services, Inc. (12/16): 311.81\n- S&P 500 (12/16): 198.18\n\nThe difference is: 311.81 - 198.18 = 113.63 percentage points\n\n113.63",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the stock performance data. The table shows the cumulative 5-year total shareholder return comparing FIS, S&P 500, and S&P Supercap Data Processing & Outsourced Services index. Let me extract the specific values for 12/16:\n\nFrom the data:\n- Fidelity National Information Services, Inc. (12/16): 311.81\n- S&P 500 (12/16): 198.18\n\nThe difference is: 311.81 - 198.18 = 113.63 percentage points\n\n113.63",
+    "total_tool_calls": 8,
+    "model": "dev-anthropic-claude-opus-4-1",
+    "is_anthropic": true,
+    "total_input_tokens": 25005,
+    "total_output_tokens": 689
+  }
+}

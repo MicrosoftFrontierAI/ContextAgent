@@ -1,0 +1,136 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "12.5%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 169833\nSections/Pages: 364\n\nStructure:\n  [0] Section 1: Table\tof\tContents\n  [1] Section 2: New\tYork\tStock\tExchange\n  [2] Section 3: | Item\\t6 | \\t\\t Selected\\tFinancial\\tData. | 29 |\n  [3] Section 4: |  | Note\\t16\\tStock\\tBased\\tCompensation\\tPlans | \\t202 |\n  [4] Section 5: | 21 | Retail\\tBanking\\tTable | 59 |\n  [5] Section 6: | 65 | Nonperforming\\tAssets | \\t147 |\n  [6] Section 7: | 109 | Fees\\tfrom\\tMortgage\\tand\\tOther\\t...",
+            "result_length": 14818
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities held to maturity carrying amount"
+            },
+            "result": "No results found for query: 'investment securities held to maturity carrying amount'",
+            "result_length": 84
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities carrying amount"
+            },
+            "result": "No results found for query: 'investment securities carrying amount'",
+            "result_length": 67
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities available for sale and held to maturity"
+            },
+            "result": "No results found for query: 'investment securities available for sale and held to maturity'",
+            "result_length": 91
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities held to maturity"
+            },
+            "result": "No results found for query: 'securities held to maturity'",
+            "result_length": 57
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "available for sale and held to maturity securities"
+            },
+            "result": "No results found for query: 'available for sale and held to maturity securities'",
+            "result_length": 80
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "investment securities"
+            },
+            "result": "[\n  {\n    \"section_id\": \"34\",\n    \"section_title\": \"Section 35: We\\testimate\\tthat,\\tat\\tDecember\\t31,\\t2012,\\tthe\\teffective\\tduration\\tof\\tinvestment sec\",\n    \"snippet\": \"...\\nWe\\testimate\\tthat,\\tat\\tDecember\\t31,\\t2012,\\tthe\\teffective\\tduration\\tof\\tinvestment securities\\twas\\t2.3\\tyears\\tfor\\tan\\timmediate\\t50\\tbasis\\tpoints\\tparallel\\tincrease\\tin interest\\trates\\tand\\t2.2\\tyears\\tfo...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"116\",\n    \"section_title\": \"Section 117: | Re...",
+            "result_length": 1310
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "116"
+            },
+            "result": "Section ID: 116\nTitle: Section 117: | Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\nType: text\nLevel: 1\n\nContent:\n| Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,332 | 50 |  |  | 1,382 |\n| Non-agency | 3,467 | 108 |  | (2) | 3,573 |\n| Asset-backed | 1,251 | 14 |  | (3) | 1,262 |\n| State\\tand\\tmunicipal | 671 | 31 |  |  | 702 |\n| Other\\tdebt | 363 | 16 |  |  | 379 |\n| Total\\tsecuritie...",
+            "result_length": 4970
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [],
+        "assistant_content": "12.5%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "12.5%",
+    "total_tool_calls": 8,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 52492,
+    "total_output_tokens": 153
+  }
+}

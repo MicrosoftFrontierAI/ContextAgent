@@ -1,0 +1,89 @@
+{
+  "example_id": "docfinqa_test_49",
+  "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+  "expected_answer": "-17.6%",
+  "model_answer": "The relevant data is in chunk 112:\n\n- 2018 pre-tax pension and postretirement expense: $164 million  \n- 2017 pre-tax pension and postretirement expense: $199 million  \n\nNow calculate the percentage change:  \n\\[\n\\text{Percentage change} = \\frac{164 - 199}{199} \\times 100 = -17.6\\%\n\\]  \n\nFinal answer:\n-17.6%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 1123,
+    "question": "what is the percentage change in the pre-tax pension and postretirement expense from 2017 to 2018?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "pre-tax pension and postretirement expense"
+            },
+            "result": "No matches found for 'pre-tax pension and postretirement expense'",
+            "result_length": 65
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "pre-tax pension and postretirement expense",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 220 (similarity: 0.248) ---\n| \\t $22,635 | \\t $20,531 | \\t $2,104 | 10.2\\t% |\n| Excise\\ttaxes\\ton\\tproducts | 11,845 | 11,850 | (5) | \u2014\\t% |\n| Net\\trevenues,\\texcluding\\texcise\\ttaxes\\ton\\tproducts | 10,790 | 8,681 | 2,109 | 24.3\\t% |\n| Operating\\tcompanies\\tincome | 4,149 | 3,196 | 953 | 29.8\\t% |\n\nNet\trevenues\tincreased\tby\t$2.1\tbillion.\tExcluding\texcise\ttaxes,\tnet\trevenues\tincreased\tby\t$2.1\tbillion,\tdue\tto:\n\n\u2022favorable volume/mix ($1.7 billion) and\n\n\u2022price...",
+            "result_length": 887
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "pension",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 110,\n    \"snippet\": \"...ancial\\tstatements,\\twe\\tprovide\\ta\\trange\\tof\\tbenefits\\tto\\tour\\temployees\\tand retired\\temployees,\\tincluding\\tpensions,\\tpostretirement\\thealth\\tcare\\tand\\tpostemployment\\tbenefits\\t(primarily\\tseverance).\\tWe\\trecord\\tannual\\tam...\"\n  },\n  {\n    \"chunk_id\": 111,\n    \"snippet\": \"...loyees,\\tincluding\\tpensions,\\tpostretirement\\thealth\\tcare\\tand\\tpostemployment\\tbenefits\\t(primarily\\tseverance).\\tWe\\trecord\\tannual\\tam...\"\n  },\n  {\n    \"chunk_id\"...",
+            "result_length": 2692
+          }
+        ],
+        "assistant_content": "0 matches found for the exact keyword, and the similar excerpt retrieved does not contain relevant information about pre-tax pension and postretirement expense. I will try searching for related terms like \"pension\" or \"postretirement\"."
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 113,
+              "context_chunks": 2
+            },
+            "result": "Chunks 111 to 115 (target: 113):\n\n\n--- Chunk 111 ---\nloyees,\tincluding\tpensions,\tpostretirement\thealth\tcare\tand\tpostemployment\tbenefits\t(primarily\tseverance).\tWe\trecord\tannual\tamounts\trelating\tto\tthese\tplans based\ton\tcalculations\tspecified\tby\tU.S.\tGAAP.\tThese\tcalculations\tinclude\tvarious\tactuarial\tassumptions,\tsuch\tas\tdiscount\trates,\tassumed\trates\tof\treturn\ton\tplan\tassets, compensation\tincreases,\tmortality,\tturnover\trates\tand\thealth\tcare\tcost\ttrend\trates.\tWe\treview\tactuarial\tassumptions\ton\tan\tan...",
+            "result_length": 3164
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [],
+        "assistant_content": "The relevant data is in chunk 112:\n\n- 2018 pre-tax pension and postretirement expense: $164 million  \n- 2017 pre-tax pension and postretirement expense: $199 million  \n\nNow calculate the percentage change:  \n\\[\n\\text{Percentage change} = \\frac{164 - 199}{199} \\times 100 = -17.6\\%\n\\]  \n\nFinal answer:\n-17.6%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "The relevant data is in chunk 112:\n\n- 2018 pre-tax pension and postretirement expense: $164 million  \n- 2017 pre-tax pension and postretirement expense: $199 million  \n\nNow calculate the percentage change:  \n\\[\n\\text{Percentage change} = \\frac{164 - 199}{199} \\times 100 = -17.6\\%\n\\]  \n\nFinal answer:\n-17.6%",
+    "total_tool_calls": 4,
+    "model": "dev-gpt-5-chat-jj",
+    "is_anthropic": false,
+    "total_input_tokens": 9242,
+    "total_output_tokens": 236
+  }
+}

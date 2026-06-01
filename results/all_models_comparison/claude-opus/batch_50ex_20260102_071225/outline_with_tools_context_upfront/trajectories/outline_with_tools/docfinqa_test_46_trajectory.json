@@ -1,0 +1,170 @@
+{
+  "example_id": "docfinqa_test_46",
+  "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+  "expected_answer": "83%",
+  "model_answer": "Perfect! Now I have all the information I need:\n\nFrom the data:\n- Total securities available for sale (amortized cost) at December 31, 2012: $49,447 million\n- Total assets at December 31, 2012: $305,107 million\n\nLet me calculate the percentage:\n($49,447 / $305,107) \u00d7 100 = 16.2%\n\n16.2%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 14929,
+    "question": "in 2012 what was the percent of the total amortized assets that was made of total securities available for sale",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "securities available for sale 2012 amortized"
+            },
+            "result": "No results found for query: 'securities available for sale 2012 amortized'",
+            "result_length": 74
+          }
+        ],
+        "assistant_content": "I'll help you find the percentage of total amortized assets that was made up of securities available for sale in 2012. Let me search for the relevant financial information."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "December 31 2012 securities available for sale"
+            },
+            "result": "No results found for query: 'December 31 2012 securities available for sale'",
+            "result_length": 76
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total assets 2012"
+            },
+            "result": "No results found for query: 'total assets 2012'",
+            "result_length": 47
+          }
+        ],
+        "assistant_content": "Let me search for balance sheet or asset information:"
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "amortized cost securities"
+            },
+            "result": "No results found for query: 'amortized cost securities'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "116"
+            },
+            "result": "Section ID: 116\nTitle: Section 117: | Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\nType: text\nLevel: 1\n\nContent:\n| Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,332 | 50 |  |  | 1,382 |\n| Non-agency | 3,467 | 108 |  | (2) | 3,573 |\n| Asset-backed | 1,251 | 14 |  | (3) | 1,262 |\n| State\\tand\\tmunicipal | 671 | 31 |  |  | 702 |\n| Other\\tdebt | 363 | 16 |  |  | 379 |\n| Total\\tsecuritie...",
+            "result_length": 4970
+          }
+        ],
+        "assistant_content": "Let me check the sections that appear to contain financial data about securities:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "115"
+            },
+            "result": "Section ID: 115\nTitle: Section 116: |  | Amortized |  | Unrealized |  | Fair |\nType: text\nLevel: 1\n\nContent:\n|  | Amortized |  | Unrealized |  | Fair |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| In\\tmillions | Cost | Gains |  | Losses | Value |\n| December\\t31,\\t2012 |  |  |  |  |  |\n| SECURITIES\\tAVAILABLE\\tFOR\\tSALE |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |\n| US\\tTreasury\\tand\\tgovernment\\tagencies | \\t\\t $2,868 | \\t\\t $245 |  |  | $3,113 |\n| Residential\\tmortgage-backed |  |  |  ...",
+            "result_length": 2747
+          }
+        ],
+        "assistant_content": "Let me look for the complete securities available for sale data for 2012:"
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "consolidated balance sheet assets"
+            },
+            "result": "No results found for query: 'consolidated balance sheet assets'",
+            "result_length": 63
+          }
+        ],
+        "assistant_content": "Now I need to find the total assets information to calculate the percentage. Let me search for balance sheet data:"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total assets December 31"
+            },
+            "result": "No results found for query: 'total assets December 31'",
+            "result_length": 54
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "30"
+            },
+            "result": "Section ID: 30\nTitle: Section 31: | Liabilities |  |  |\nType: text\nLevel: 1\n\nContent:\n| Liabilities |  |  |\n| Deposits | $213,142 | $187,966 |\n| Borrowed\\tfunds |  |  |\n| Commercial\\tpaper | 8,453 | 4,271 |\n| Other | 32,454 | 32,433 |\n| Other | 9,293 | 9,289 |\n| Total\\tliabilities | 263,342 | 233,959 |\n| Total\\tshareholders'\\tequity | 39,003 | 34,053 |\n\nThe\tsummarized\tbalance\tsheet\tdata\tabove\tis\tbased\tupon\tthe\tConsolidated Balance\tSheet\tin\tItem\t8\tof\tthis\tReport.\n\nThe\tincrease\tin\ttotal\tassets\tof\t...",
+            "result_length": 5416
+          }
+        ],
+        "assistant_content": "Let me check section 30 which appears to contain balance sheet information:"
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "29"
+            },
+            "result": "Section ID: 29\nTitle: Section 30: In\taddition\tto\tcredit\tand\tdeposit\tproducts\tfor\tcommercial\tcustomers, Corporate\t&\nType: text\nLevel: 1\n\nContent:\n\nIn\taddition\tto\tcredit\tand\tdeposit\tproducts\tfor\tcommercial\tcustomers, Corporate\t&\tInstitutional\tBanking\toffers\tother\tservices,\tincluding\ttreasury management,\tcapital\tmarkets-related\tproducts\tand\tservices,\tand\tcommercial mortgage\tbanking\tactivities\tfor\tcustomers\tof\tall\tour\tbusiness\tsegments.\tA portion\tof\tthe\trevenue\tand\texpense\trelated\tto\tthese\tproducts\t...",
+            "result_length": 6432
+          }
+        ],
+        "assistant_content": "Let me look for the total assets figure in another section:"
+      },
+      {
+        "turn": 11,
+        "tool_calls": [],
+        "assistant_content": "Perfect! Now I have all the information I need:\n\nFrom the data:\n- Total securities available for sale (amortized cost) at December 31, 2012: $49,447 million\n- Total assets at December 31, 2012: $305,107 million\n\nLet me calculate the percentage:\n($49,447 / $305,107) \u00d7 100 = 16.2%\n\n16.2%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! Now I have all the information I need:\n\nFrom the data:\n- Total securities available for sale (amortized cost) at December 31, 2012: $49,447 million\n- Total assets at December 31, 2012: $305,107 million\n\nLet me calculate the percentage:\n($49,447 / $305,107) \u00d7 100 = 16.2%\n\n16.2%",
+    "total_tool_calls": 10,
+    "model": "dev-anthropic-claude-opus-4-1",
+    "is_anthropic": true,
+    "total_input_tokens": 112679,
+    "total_output_tokens": 805
+  }
+}

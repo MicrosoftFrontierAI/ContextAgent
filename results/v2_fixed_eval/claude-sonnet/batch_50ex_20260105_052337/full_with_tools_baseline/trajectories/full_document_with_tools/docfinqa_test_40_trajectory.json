@@ -1,0 +1,167 @@
+{
+  "example_id": "docfinqa_test_40",
+  "question": "what was the average number of shares issued to employees from 2013 to 2015",
+  "expected_answer": "[6] : in 2015 , 2014 , and 2013 , shares , respectively , were issued to employees under the plan .",
+  "model_answer": "Perfect! I found the information I need in the Consolidated Statements of Shareholders' Equity. I can see the \"Shares issued \u2014 employee compensation\" line for each year:\n\n- 2013: 5.9 million shares\n- 2014: 4.7 million shares  \n- 2015: 5.3 million shares\n\nNow I need to calculate the average:\n\nAverage = (5.9 + 4.7 + 5.3) / 3 = 15.9 / 3 = 5.3 million shares\n\n5.3",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "what was the average number of shares issued to employees from 2013 to 2015",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued to employees 2013 2014 2015",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ],
+        "assistant_content": "I need to search for information about shares issued to employees from 2013 to 2015."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock compensation equity awards employees",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: # UNITED\\tSTATES\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\tis\\ta\\tlarge\\taccelerated\\tfiler,\\tan\\ta\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: Retail\\tbrokerage\\tencompasses\\tour\\tretail\\tbrokerage\\tservices,\\taffinity\\tproducts,\\tm\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"...",
+            "result_length": 10449
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued granted vested employees stock options restricted",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "27"
+            },
+            "result": "Section: Section 28: # Performance\tShare\tAwards\nType: text\n\n\n# Performance\tShare\tAwards\n\nPerformance\tshare\tawards\t(\"PSAs\")\tare\tperformance-based\tawards\tfor\twhich\tvesting\tis\tdependent\ton\tthe\tachievement\tof\tcertain\tobjectives.\tSuch\tobjectives\tmay be\tmade\ton\ta\tpersonal,\tgroup\tor\tcompany\tlevel.\tWe\testimate\tthe\tfair\tvalue\tof\tthe\tawards\tbased\ton\tthe\tmarket\tprice\tof\tthe\tunderlying\tstock\ton\tthe\tdate\tof\tgrant,\treduced by\tthe\tpresent\tvalue\tof\testimated\tdividends\tforegone\tduring\tthe\tvesting\tperiod.\n\nCompen...",
+            "result_length": 7988
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock-based compensation table shares granted 2013 2014 2015",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Note 11 stock compensation equity",
+              "max_results": 10
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "consolidated statements of shareholders equity",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "31"
+            },
+            "result": "Section: Section 32: | Dividends\\tpaid\\tto\\tnon-controlling\\tinterests\\ton\\tsubsidiary\\tcommon\\tstock\nType: text\n\n| Dividends\\tpaid\\tto\\tnon-controlling\\tinterests\\ton\\tsubsidiary\\tcommon\\tstock | \u2014 | \u2014 | \u2014 | \u2014 | (27) | (27) |\n| Balance\\tat\\tDecember\\t31,\\t2015 | 269.8 | $5,412 | $4,117 | $(3,423) | $57 | $6,163 |\n\n# Consolidated\tStatements\tof\tCash\tFlows\n\n| (millions) | Years\tended\tDecember\t31 | 2015 | 2014 | 2013 |\n| :--- | :--- | :--- | :--- | :--- |\n| CASH\\tFLOWS\\tFROM\\tOPERATING\\tACTIVITIES ...",
+            "result_length": 4048
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "30"
+            },
+            "result": "Section: Section 31: | Additional\\tpaid-in\\tcapital | Additional\\tpaid-in\\tcapital | 5,409 | 5,097 |\nType: text\n\n| Additional\\tpaid-in\\tcapital | Additional\\tpaid-in\\tcapital | 5,409 | 5,097 |\n| Retained\\tearnings |  | 4,117 | 4,605 |\n| Accumulated\\tother\\tcomprehensive\\tloss | Accumulated\\tother\\tcomprehensive\\tloss | (3,423) | (3,134) |\n| TOTAL\\tAON\\tSHAREHOLDERS'\\tEQUITY |  | 6,106 | 6,571 |\n| Noncontrolling\\tinterests | Noncontrolling\\tinterests | 57 | 60 |\n| TOTAL\\tEQUITY |  | 6,163 | 6,631...",
+            "result_length": 3822
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the information I need in the Consolidated Statements of Shareholders' Equity. I can see the \"Shares issued \u2014 employee compensation\" line for each year:\n\n- 2013: 5.9 million shares\n- 2014: 4.7 million shares  \n- 2015: 5.3 million shares\n\nNow I need to calculate the average:\n\nAverage = (5.9 + 4.7 + 5.3) / 3 = 15.9 / 3 = 5.3 million shares\n\n5.3",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the information I need in the Consolidated Statements of Shareholders' Equity. I can see the \"Shares issued \u2014 employee compensation\" line for each year:\n\n- 2013: 5.9 million shares\n- 2014: 4.7 million shares  \n- 2015: 5.3 million shares\n\nNow I need to calculate the average:\n\nAverage = (5.9 + 4.7 + 5.3) / 3 = 15.9 / 3 = 5.3 million shares\n\n5.3",
+    "total_tool_calls": 10,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 252317,
+    "total_output_tokens": 842
+  }
+}

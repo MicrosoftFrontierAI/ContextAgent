@@ -1,0 +1,140 @@
+{
+  "example_id": "docfinqa_test_8",
+  "question": "what is the growth rate in the balance of standby letters of credit from 2006 to 2007?",
+  "expected_answer": "-4.4%",
+  "model_answer": "-4.37%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 5840,
+    "question": "what is the growth rate in the balance of standby letters of credit from 2006 to 2007?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "standby letters of credit",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'standby letters of credit'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "balance of standby letters of credit",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'balance of standby letters of credit'",
+            "result_length": 66
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: QuickLinks\\t--\\tClick\\there\\tto\\trapidly\\tnavigate\\tthrough\\tthis\\tdocument\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\t(1)\\thas\\tfiled\\tall\\treports\\trequired\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: The\\tparent\\tcompany\\toperates\\tas\\ta\\tfinancial\\tholding\\tcompany,\\twhich\\treduces\\tto\\tsom\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Secti...",
+            "result_length": 9480
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "letters of credit",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'letters of credit'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "standby letters",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'standby letters'",
+            "result_length": 45
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "standby",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"26\",\n    \"section_title\": \"Section 27: In\\tJuly\\t2007,\\tthe\\ttrusts,\\tconsistent\\twith\\tthe\\tterms\\tof\\ttheir\\tapplicable\\tgovernin\",\n    \"snippet\": \"...9 | $1,678 |\\n| Unfunded\\\\tcommitments\\\\tto\\\\textend\\\\tcredit | 17,404 | 13,555 | 1,175 | 2,599 | 75 |\\n| Standby\\\\tletters\\\\tof\\\\tcredit | 4,505 | 925 | 2,567 | 1,002 | 11 |\\n| Total\\\\tcommercial\\\\tcommitments | $615,2...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"31\",\n    \"section_title\": \"Section 32: Sin...",
+            "result_length": 2145
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "26"
+            },
+            "result": "Section ID: 26\nTitle: Section 27: In\tJuly\t2007,\tthe\ttrusts,\tconsistent\twith\tthe\tterms\tof\ttheir\tapplicable\tgovernin\nType: text\nLevel: 1\n\nContent:\n\t\t\t\t\t\t\t\tIn\tJuly\t2007,\tthe\ttrusts,\tconsistent\twith\tthe\tterms\tof\ttheir\tapplicable\tgoverning\tdocuments,\tredeemed\ttheir\trespective\toutstanding\tcapital\tsecurities,\twith\tan aggregate\tliquidation\tamount\tof\t$500\tmillion,\tcorresponding\tto\tthe\tdebentures.\tThe\ttrusts\tpaid\tto\tthe\tholders\tof\tthe\toutstanding\tcapital\tsecurities\tthe\tsame\tamount\tthat was\tpaid\tby\tthe\tpar...",
+            "result_length": 12330
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "45"
+            },
+            "result": "Section ID: 45\nTitle: Section 46: # Parent\tCompany\tand\tNon-Bank\tSubsidiary\tIssuances:\nType: text\nLevel: 1\n\nContent:\n\n# Parent\tCompany\tand\tNon-Bank\tSubsidiary\tIssuances:\n\n\t\t\t\t\t\t\t\tAt\tDecember\t31,\t2007\tand\t2006,\t$486\tmillion\tand\t$501\tmillion,\trespectively,\twere\tincluded\tin\tlong-term\tdebt\trelated\tto\tthe\tcapital\tleases\tfor\tOne\tLincoln\tStreet and\tthe\tOne\tLincoln\tStreet\tparking\tgarage.\tSee\tnote\t18\tfor\tadditional\tinformation.\tThe\t7.65%\tsubordinated\tnotes\tdue\t2010\tqualify\tas\ttier\t2\tregulatory\tcapital\tund...",
+            "result_length": 9369
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [],
+        "assistant_content": "-4.37%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "-4.37%",
+    "total_tool_calls": 8,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 60563,
+    "total_output_tokens": 165
+  }
+}

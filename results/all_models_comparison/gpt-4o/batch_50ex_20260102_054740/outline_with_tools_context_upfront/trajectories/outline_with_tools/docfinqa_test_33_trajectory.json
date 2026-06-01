@@ -1,0 +1,96 @@
+{
+  "example_id": "docfinqa_test_33",
+  "question": "what is the percentage change in revenue generated from non-us currencies from 2015 to 2016?",
+  "expected_answer": "42.9%",
+  "model_answer": "-1.1%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 4325,
+    "question": "what is the percentage change in revenue generated from non-us currencies from 2015 to 2016?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "revenue generated from non-us currencies 2015 2016"
+            },
+            "result": "No results found for query: 'revenue generated from non-us currencies 2015 2016'",
+            "result_length": 80
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "revenues by reporting segment"
+            },
+            "result": "No results found for query: 'revenues by reporting segment'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\tif\\tdisclosure\\tof\\tdelinquent\\tfilers\\tpursuant\\tto\\tItem\\t405\\to\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: EX-32.1 EX-32.2 EX-101\\tINSTANCE\\tDOCUMENT EX-101\\tSCHEMA\\tDOCUMENT EX-101\\tCALCULATI\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: The\\ttable\\tbelow\\tsummarizes\\tour\\trevenues\\tby\\treport...",
+            "result_length": 6988
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "3"
+            },
+            "result": "Section ID: 3\nTitle: Section 4: The\ttable\tbelow\tsummarizes\tour\trevenues\tby\treporting\tsegment\t(in\tmillions):\nType: text\nLevel: 1\n\nContent:\nThe\ttable\tbelow\tsummarizes\tour\trevenues\tby\treporting\tsegment\t(in\tmillions):\n\n|  | 2017 | 2016 | 2015 |\n| :--- | :--- | :--- | :--- |\n| IFS | $4,630 | $4,525 | $3,809 |\n| GFS | 4,138 | 4,250 | 2,361 |\n| Corporate\\tand\\tOther | 355 | 466 | 426 |\n| Total\\tConsolidated\\tRevenues | $9,123 | $9,241 | $6,596 |\n\n# Integrated\tFinancial\tSolutions\t(\"IFS\")\n\nThe\tIFS\tsegmen...",
+            "result_length": 14407
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "4"
+            },
+            "result": "Section ID: 4\nTitle: Section 5: # Corporate\tand\tOther\tSegment\nType: text\nLevel: 1\n\nContent:\n\n# Corporate\tand\tOther\tSegment\n\nThe\tCorporate\tand\tOther\tsegment\tconsists\tof\tcorporate\toverhead\texpense,\tcertain\tleveraged\tfunctions\tand\tmiscellaneous\texpenses\tthat\tare\tnot\tincluded\tin\tthe operating\tsegments,\tas\twell\tas\tcertain\tnon-strategic\tbusinesses.\tThe\toverhead\tand\tleveraged\tcosts\trelate\tto\tmarketing,\tcorporate\tfinance\tand\taccounting,\thuman resources,\tlegal,\tand\tamortization\tof\tacquisition-related\tint...",
+            "result_length": 16293
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [],
+        "assistant_content": "-1.1%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "-1.1%",
+    "total_tool_calls": 5,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 33273,
+    "total_output_tokens": 97
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "example_id": "docfinqa_test_12",
+  "question": "what was the average net annual change in discounted future net cash flows ( in millions ) for the years 2011 , 2010 , and 2009?",
+  "expected_answer": "3298",
+  "model_answer": "Cannot determine",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 6756,
+    "question": "what was the average net annual change in discounted future net cash flows ( in millions ) for the years 2011 , 2010 , and 2009?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "discounted future net cash flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'discounted future net cash flows'",
+            "result_length": 62
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "future net cash flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'future net cash flows'",
+            "result_length": 51
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "net cash flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'net cash flows'",
+            "result_length": 44
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "discounted future net revenues",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'discounted future net revenues'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "annual change in discounted future net cash flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'annual change in discounted future net cash flows'",
+            "result_length": 79
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "summary of changes in discounted future net cash flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'summary of changes in discounted future net cash flows'",
+            "result_length": 84
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "changes in discounted future net cash flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'changes in discounted future net cash flows'",
+            "result_length": 73
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Standardized Measure of Discounted Future Net Cash Flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'Standardized Measure of Discounted Future Net Cash Flows'",
+            "result_length": 86
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Standardized Measure",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'Standardized Measure'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "cash flows",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'cash flows'",
+            "result_length": 40
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "future net",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'future net'",
+            "result_length": 40
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "discounted future net",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'discounted future net'",
+            "result_length": 51
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: # Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\tis\\ta\\tshell\\tcompany\\t(as\\tdefined\\tin\\t\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: E&P\\t\\u2013\\tOur\\tExploration\\tand\\tProduction\\tsegment\\twhich\\texplores\\tfor,\\tproduces\\tand\\tma\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: mmbtu\\t\\u2013\\tMillion\\tBritish\\tthermal\\...",
+            "result_length": 10982
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "get_section_preview",
+            "arguments": {
+              "section_id": "16",
+              "max_chars": 1000
+            },
+            "result": "Preview of section 16 (Section 17: The\tdiscounted\tfuture\tnet\trevenues\tfrom\tour\tproved\t liquid\thydrocarbon,\tnatural\t):\n\n\nThe\tdiscounted\tfuture\tnet\trevenues\tfrom\tour\tproved\t liquid\thydrocarbon,\tnatural\tgas\tand\tsynthetic\tcrude\toil\treserves\treflected\t in\t this\tReport\tshould\tnot\tbe considered\tas\tthe\tmarket\tvalue\tof\tthe\treserves\tattributable\tto\tour\tproperties.\tAs\trequired\tby\tSEC\tRule\t4-10\tof\tRegulation\tS-X,\tthe\testimated\tdiscounted\tfuture\tnet revenues\tfrom\tour\tproved\tliquid\thydrocarbon,\tnatural\tgas\tan...",
+            "result_length": 1146
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "discounted future net revenues table",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'discounted future net revenues table'",
+            "result_length": 66
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Cannot determine"
+      }
+    ],
+    "final_answer": "Cannot determine",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 67782,
+    "total_output_tokens": 355
+  }
+}

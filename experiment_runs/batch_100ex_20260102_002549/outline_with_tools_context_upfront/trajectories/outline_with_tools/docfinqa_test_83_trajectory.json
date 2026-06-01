@@ -1,0 +1,149 @@
+{
+  "example_id": "docfinqa_test_83",
+  "question": "what portion of the total bankruptcy settlement obligations are related to single-dip equity obligations?",
+  "expected_answer": "23.0%",
+  "model_answer": "2.45 billion",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 9093,
+    "question": "what portion of the total bankruptcy settlement obligations are related to single-dip equity obligations?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "single-dip equity obligations"
+            },
+            "result": "No results found for query: 'single-dip equity obligations'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "bankruptcy settlement obligations"
+            },
+            "result": "No results found for query: 'bankruptcy settlement obligations'",
+            "result_length": 63
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "settlement obligations"
+            },
+            "result": "No results found for query: 'settlement obligations'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "single-dip equity"
+            },
+            "result": "No results found for query: 'single-dip equity'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "bankruptcy obligations"
+            },
+            "result": "No results found for query: 'bankruptcy obligations'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "bankruptcy"
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: |  | Security\\\\tOwnership\\\\tof\\\\tCertain\\\\tBeneficial\\\\tOwners\\\\tand\\\\tManagement\\\\tand\\\\\",\n    \"snippet\": \"...,\\tfiled\\tvoluntary\\tpetitions\\tfor\\trelief\\t(the\\tChapter\\t11\\tCases)\\tunder\\tChapter\\t11\\tof\\tthe United\\tStates\\tBankruptcy\\tCode\\t(the\\tBankruptcy\\tCode)\\tin\\tthe\\tUnited\\tStates\\tBankruptcy\\tCourt\\tfor\\tthe\\tSouthern\\tDistrict\\tof\\tNew\\tY...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"9\",\n    \"section_title\"...",
+            "result_length": 4418
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "25"
+            },
+            "result": "Section ID: 25\nTitle: Section 26: # ITEM\t4. MINE\tSAFETY\tDISCLOSURES\nType: text\nLevel: 1\n\nContent:\n# ITEM\t4. MINE\tSAFETY\tDISCLOSURES\n\nNot\tApplicable.\n\n# PART\tII\n\n# ITEM\t5. MARKET\tFOR\tAMERICAN\tAIRLINES\tGROUP'S\tCOMMON\tSTOCK,\tRELATED\tSTOCKHOLDER\tMATTERS\tAND\tISSUER PURCHASES\tOF\tEQUITY\tSECURITIES\n\nPursuant\tto\tthe\tPlan\tand\tin\taccordance\twith\tthe\tMerger\tAgreement,\teffective\tDecember\t9,\t2013,\tall\texisting\tshares\tof\tAMR\tCorporation\tcommon\tstock (OTCQB:\tAAMRQ)\twere\tcanceled\tand\tceased\ttrading\ton\tthe\tOTCQB\t...",
+            "result_length": 9445
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "single-dip"
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: |  | Security\\\\tOwnership\\\\tof\\\\tCertain\\\\tBeneficial\\\\tOwners\\\\tand\\\\tManagement\\\\tand\\\\\",\n    \"snippet\": \"...-Dip\\tGeneral\\tUnsecured\\tClaims\\t(as\\tdefined\\tin\\tthe\\tPlan)\\twas\\tapproximately\\t$2.45\\tbillion,\\tthe\\tAllowed\\tSingle-Dip\\tGeneral\\tUnsecured\\tClaims\\t(as\\tdefined\\tin the\\tPlan)\\twere\\tapproximately\\t$2.45\\tbillion\\tand\\tthe\\tDisputed...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"11\",\n    \"section_title\": \"...",
+            "result_length": 3583
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "55"
+            },
+            "result": "Section ID: 55\nTitle: Section 56: # Tax\tMatters\nType: text\nLevel: 1\n\nContent:\n# Tax\tMatters\n\nThe\tCompany\texperienced\tan\t\"ownership\tchange\"\tin\tconnection\twith\tits\temergence\tfrom\tbankruptcy\twhich\tunder\tSection\t382\tcould\tsubstantially\tconstrain the\tuse\tof\ta\tcompany's\tNOL\tcarryforwards\tand\tother\ttax\tattributes.\tHowever,\tthe\tgeneral\tlimitation\trules\tof\tSection\t382\tare\tliberalized\twhere\tthe\townership\tchange occurs\tupon\temergence\tfrom\tbankruptcy.\tWhile\tthe\tCompany\tanticipates\ttaking\tadvantage\tof\tthese\t...",
+            "result_length": 6969
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [],
+        "assistant_content": "2.45 billion",
+        "final_response": true
+      }
+    ],
+    "final_answer": "2.45 billion",
+    "total_tool_calls": 9,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 59260,
+    "total_output_tokens": 160
+  }
+}

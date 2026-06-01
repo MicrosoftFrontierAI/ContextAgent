@@ -1,0 +1,101 @@
+{
+  "example_id": "docfinqa_test_12",
+  "question": "what was the average net annual change in discounted future net cash flows ( in millions ) for the years 2011 , 2010 , and 2009?",
+  "expected_answer": "3298",
+  "model_answer": "Perfect! I found the information I need. The table shows \"Changes in the Standardized Measure of Discounted Future Net Cash Flows\" with the \"Net change for the year\" for 2011, 2010, and 2009.\n\nFrom the table:\n- 2011: $4,648 million\n- 2010: $3,625 million\n- 2009: $1,620 million\n\nNow I need to calculate the average net annual change:\nAverage = (4,648 + 3,625 + 1,620) / 3 = 9,893 / 3 = 3,297.67 million\n\n3297.67",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 6756,
+    "question": "what was the average net annual change in discounted future net cash flows ( in millions ) for the years 2011 , 2010 , and 2009?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "discounted future net cash flows"
+            },
+            "result": "No results found for query: 'discounted future net cash flows'",
+            "result_length": 62
+          }
+        ],
+        "assistant_content": "I need to find information about discounted future net cash flows for the years 2011, 2010, and 2009. Let me search for this information."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "discounted future net revenues"
+            },
+            "result": "No results found for query: 'discounted future net revenues'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "10 percent annual discount"
+            },
+            "result": "No results found for query: '10 percent annual discount'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "71"
+            },
+            "result": "Section ID: 71\nTitle: Section 72: | Income\\tfrom\\tcontinuing\\toperations | 1,707 | 1,882 | 716 |\nType: text\nLevel: 1\n\nContent:\n| Income\\tfrom\\tcontinuing\\toperations | 1,707 | 1,882 | 716 |\n| Discontinued\\toperations^(a) | 1,239 | 686 | 747 |\n| Net\\tincome | $2,946 | $2,568 | $1,463 |\n| Capital\\tExpenditures^(b) |  |  |  |\n| Exploration\\tand\\tProduction |  |  |  |\n| United\\tStates | $2,145 | $1,528 | $1,420 |\n| International | 893 | 946 | 742 |\n| E&amp;P\\tsegment | 3,038 | 2,474 | 2,162 |\n| Oil\\...",
+            "result_length": 2275
+          }
+        ],
+        "assistant_content": "Let me read the section that mentions \"10 percent annual discount for estimated timing of cash flows\":"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "70"
+            },
+            "result": "Section ID: 70\nTitle: Section 71: | 10\\tpercent\\tannual\\tdiscount\\tfor\\testimated\\ttiming\\tof\\tcash\\tflows | (4,53\nType: text\nLevel: 1\n\nContent:\n| 10\\tpercent\\tannual\\tdiscount\\tfor\\testimated\\ttiming\\tof\\tcash\\tflows | (4,539) | (11,845) | (1,330) | (733) | (528) | (18,975) |\n| Standardized\\tmeasure\\tof\\tdiscounted\\tfuture\\tnet\\tcash\\tflows\\trelating\\tto\\tproved\\toil\\tand\\tgas\\treserves | $3,737 | $4,636 | $ 2,254 | $1,310 | $1,991 | $13,928 |\n| 2010 |  |  |  |  |  |  |\n| Future\\tcash\\tinflows ...",
+            "result_length": 3706
+          }
+        ],
+        "assistant_content": "Let me look at section 71 which mentions the discount:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the information I need. The table shows \"Changes in the Standardized Measure of Discounted Future Net Cash Flows\" with the \"Net change for the year\" for 2011, 2010, and 2009.\n\nFrom the table:\n- 2011: $4,648 million\n- 2010: $3,625 million\n- 2009: $1,620 million\n\nNow I need to calculate the average net annual change:\nAverage = (4,648 + 3,625 + 1,620) / 3 = 9,893 / 3 = 3,297.67 million\n\n3297.67",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the information I need. The table shows \"Changes in the Standardized Measure of Discounted Future Net Cash Flows\" with the \"Net change for the year\" for 2011, 2010, and 2009.\n\nFrom the table:\n- 2011: $4,648 million\n- 2010: $3,625 million\n- 2009: $1,620 million\n\nNow I need to calculate the average net annual change:\nAverage = (4,648 + 3,625 + 1,620) / 3 = 9,893 / 3 = 3,297.67 million\n\n3297.67",
+    "total_tool_calls": 5,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 30656,
+    "total_output_tokens": 511
+  }
+}

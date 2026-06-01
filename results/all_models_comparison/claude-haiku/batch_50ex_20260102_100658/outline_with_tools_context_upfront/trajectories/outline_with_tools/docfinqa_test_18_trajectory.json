@@ -1,0 +1,170 @@
+{
+  "example_id": "docfinqa_test_18",
+  "question": "of the total contractual obligations and off-balance sheet arrangements contractual obligations what percentage is due to capital lease obligations?",
+  "expected_answer": "2%",
+  "model_answer": "Perfect! I found the information I need. Now I can calculate the percentage of capital lease obligations out of total contractual obligations.\n\nFrom the table:\n- Capital lease obligations (total): $230 million\n- Total contractual obligations: $13,208 million\n\nCalculation:\n($230 / $13,208) \u00d7 100 = 1.74%\n\n1.74%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 4336,
+    "question": "of the total contractual obligations and off-balance sheet arrangements contractual obligations what percentage is due to capital lease obligations?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "contractual obligations capital lease obligations",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'contractual obligations capital lease obligations'",
+            "result_length": 79
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total contractual obligations off-balance sheet arrangements",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'total contractual obligations off-balance sheet arrangements'",
+            "result_length": 90
+          }
+        ],
+        "assistant_content": "I'll help you find the information about contractual obligations and capital lease obligations."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "contractual obligations table",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'contractual obligations table'",
+            "result_length": 59
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "capital lease",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'capital lease'",
+            "result_length": 43
+          }
+        ],
+        "assistant_content": "Let me try different search terms:"
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "lease obligations",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'lease obligations'",
+            "result_length": 47
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "off-balance sheet",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'off-balance sheet'",
+            "result_length": 47
+          }
+        ],
+        "assistant_content": "Let me search for lease obligations more broadly:"
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\tis\\ta\\tlarge\\taccelerated\\tfiler,\\tan\\ta\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: On\\tNovember\\t30,\\t2018,\\twe\\tannounced\\ta\\tdata\\tsecurity\\tincident\\tinvolving\\tunauthoriz\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: | Properties | 25 | 6 | 3 | 15 | 6 | 55 |\",\n    \"l...",
+            "result_length": 7010
+          }
+        ],
+        "assistant_content": "Let me get a list of all sections to find the relevant section:"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "commitments and contingencies",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'commitments and contingencies'",
+            "result_length": 59
+          },
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "future minimum lease payments",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'future minimum lease payments'",
+            "result_length": 59
+          }
+        ],
+        "assistant_content": "Let me search for \"commitments\" which is often used in contractual obligations sections:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "obligations",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"6\",\n    \"section_title\": \"Section 7: regulations\\tand\\tgovernment\\tpolicies\\tthat\\tmay\\timpact\\tour\\toperations,\\tsuch\\tas\\tfore\",\n    \"snippet\": \"...e\\trevenue\\tfrom\\tthe\\tproperty,\\tand\\twe\\tcould\\tremain\\tobligated\\tfor\\tguarantees,\\tdebt,\\tor\\tother financial\\tobligations\\tfor\\tthe\\tproperty.\\n\\n# Development\\tand\\tFinancing\\tRisks\\n\\nWhile\\twe\\tare\\tpredominantly\\ta\\tmanager\\tand\\tfran...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"7\",\n    \"section_titl...",
+            "result_length": 4840
+          }
+        ],
+        "assistant_content": "Let me try searching for \"obligations\":"
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "19"
+            },
+            "result": "Section ID: 19\nTitle: Section 20: Dispositions.\tProperty\tand\tasset\tsales\tgenerated\t$479\tmillion\tcash\tproceeds\tin\t2\nType: text\nLevel: 1\n\nContent:\nDispositions.\tProperty\tand\tasset\tsales\tgenerated\t$479\tmillion\tcash\tproceeds\tin\t2018\tand\t$1,418\tmillion\tin\t2017.\tSee\tFootnote\t3.\tDispositions\tand\tAcquisitions\tfor more\tinformation\ton\tdispositions.\n\nLoan\tActivity.\tFrom\ttime\tto\ttime,\twe\tmake\tloans\tto\towners\tof\thotels\tthat\twe\toperate\tor\tfranchise.\tLoan\tcollections,\tnet\tof\tloan\tadvances,\tamounted\tto\t$35 mill...",
+            "result_length": 4423
+          }
+        ],
+        "assistant_content": "Great! I found the relevant section. Let me read section 19 which contains \"Contractual Obligations and Off-Balance Sheet Arrangements\":"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the information I need. Now I can calculate the percentage of capital lease obligations out of total contractual obligations.\n\nFrom the table:\n- Capital lease obligations (total): $230 million\n- Total contractual obligations: $13,208 million\n\nCalculation:\n($230 / $13,208) \u00d7 100 = 1.74%\n\n1.74%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the information I need. Now I can calculate the percentage of capital lease obligations out of total contractual obligations.\n\nFrom the table:\n- Capital lease obligations (total): $230 million\n- Total contractual obligations: $13,208 million\n\nCalculation:\n($230 / $13,208) \u00d7 100 = 1.74%\n\n1.74%",
+    "total_tool_calls": 11,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 49740,
+    "total_output_tokens": 899
+  }
+}

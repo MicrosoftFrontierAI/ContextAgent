@@ -1,0 +1,154 @@
+{
+  "example_id": "docfinqa_test_90",
+  "question": "what is the percent change in total acquisition integration and other expenses from 2006 to 2007?",
+  "expected_answer": "313%",
+  "model_answer": "313.1%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what is the percent change in total acquisition integration and other expenses from 2006 to 2007?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 45720\nSections/Pages: 100\n\nStructure:\n  [0] Section 1: # Table\tof\tContents\n  [1] Section 2: # PART\tI\n  [2] Section 3: In\tSeptember\t2007,\twe\tand\tother\tmajor\tU.S.\torthopaedic\tmanufacturers\tannounced\ta\n  [3] Section 4: trauma.\tTrauma\tproducts\tare\tused\tprimarily\tto\treattach\tor\tstabilize\tdamaged\tbone\n  [4] Section 5: Zimmer\u00ae\tM/L\tTaper\tHip\tProsthesis\twith\tKinectivTM\tTechnology.\t\tThe\tZimmer\tM/L\tTap\n  [5] Section 6: Zimmer\u00ae\tHex-Lock...",
+            "result_length": 3869
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total acquisition integration and other expenses",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'total acquisition integration and other expenses'",
+            "result_length": 78
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "acquisition integration and other expenses",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'acquisition integration and other expenses'",
+            "result_length": 72
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "integration and other expenses",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'integration and other expenses'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "acquisition expenses",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'acquisition expenses'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "expenses 2006 2007",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'expenses 2006 2007'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "expenses",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"11\",\n    \"section_title\": \"Section 12: The\\tUnited\\tStates\\tPatent\\tand\\tTrademark\\tOffice\\t(USPTO)\\tand\\tthe\\tcourts\\thave\\tnot\\tco\",\n    \"snippet\": \"...intellectual\\tproperty\\tlitigation\\tand\\tinfringement\\tclaims,\\twhich\\tcould\\tcause\\tus\\tto\\tincur\\tsignificant\\texpenses\\tor\\tprevent\\tus\\tfrom\\tselling\\tour\\tproducts.\\n\\nA\\tsuccessful\\tclaim\\tof\\tpatent\\tor\\tother\\tintellectual\\tproper...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"13\",\n    \"section_titl...",
+            "result_length": 4278
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "26"
+            },
+            "result": "Section ID: 26\nTitle: Section 27: | Restricted\\tcash | 2.5 | 2.4 |\nType: text\nLevel: 1\n\nContent:\n| Restricted\\tcash | 2.5 | 2.4 |\n| Accounts\\treceivable,\\tless\\tallowance\\tfor\\tdoubtful\\taccounts | 674.3 | 625.5 |\n| Inventories,\\tnet | 727.8 | 638.3 |\n| Prepaid\\texpenses\\tand\\tother\\tcurrent\\tassets | 59.4 | 55.1 |\n| Deferred\\tincome\\ttaxes | 154.8 | 159.2 |\n| Total\\tCurrent\\tAssets | 2,082.7 | \\t1,746.2 |\n| Property,\\tplant\\tand\\tequipment,\\tnet | 971.9 | 807.1 |\n| Goodwill | 2,621.4 | \\t2,515....",
+            "result_length": 2764
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "25"
+            },
+            "result": "Section ID: 25\nTitle: Section 26: # Report\tof\tIndependent\tRegistered\tPublic\tAccounting\tFirm\nType: text\nLevel: 1\n\nContent:\n\n# Report\tof\tIndependent\tRegistered\tPublic\tAccounting\tFirm\n\nTo\tthe\tStockholders\tand\tBoard\tof\tDirectors\tof\tZimmer\tHoldings,\tInc.:\n\nIn\tour\topinion,\tthe\tconsolidated\tfinancial\tstatements\tlisted\tin\tthe\tindex\tappearing\tunder\tItem\t15(a)(1)\tpresent\tfairly,\tin\tall\tmaterial\trespects,\tthe\tfinancial\tposition\tof\tZimmer\tHoldings,\tInc,\tand\tits\tsubsidiaries\tat\tDecember\t31,\t2007 and\t2006,\tan...",
+            "result_length": 6433
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [],
+        "assistant_content": "313.1%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "313.1%",
+    "total_tool_calls": 9,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 29796,
+    "total_output_tokens": 191
+  }
+}

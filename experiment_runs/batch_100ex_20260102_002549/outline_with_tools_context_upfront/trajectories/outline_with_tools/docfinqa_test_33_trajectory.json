@@ -1,0 +1,156 @@
+{
+  "example_id": "docfinqa_test_33",
+  "question": "what is the percentage change in revenue generated from non-us currencies from 2015 to 2016?",
+  "expected_answer": "42.9%",
+  "model_answer": "26%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 4325,
+    "question": "what is the percentage change in revenue generated from non-us currencies from 2015 to 2016?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "revenue generated from non-us currencies",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'revenue generated from non-us currencies'",
+            "result_length": 70
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "revenue by reporting segment",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'revenue by reporting segment'",
+            "result_length": 58
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "revenues by reporting segment",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'revenues by reporting segment'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "revenue",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: EX-32.1 EX-32.2 EX-101\\tINSTANCE\\tDOCUMENT EX-101\\tSCHEMA\\tDOCUMENT EX-101\\tCALCULATI\",\n    \"snippet\": \"...tical\\tapplications\\tand\\tservices\\tthat\\tcomplement\\tor\\tenhance\\tour\\texisting offerings,\\tdiversifying\\tour\\trevenues\\tby\\tcustomer,\\tgeography\\tand\\tservice\\toffering.\\tThese\\tacquired\\tofferings\\tinclude\\tintegrated\\tcore\\tbank...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"3\",\n    \"section_title\": \"Section 4: T...",
+            "result_length": 2075
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "3"
+            },
+            "result": "Section ID: 3\nTitle: Section 4: The\ttable\tbelow\tsummarizes\tour\trevenues\tby\treporting\tsegment\t(in\tmillions):\nType: text\nLevel: 1\n\nContent:\nThe\ttable\tbelow\tsummarizes\tour\trevenues\tby\treporting\tsegment\t(in\tmillions):\n\n|  | 2017 | 2016 | 2015 |\n| :--- | :--- | :--- | :--- |\n| IFS | $4,630 | $4,525 | $3,809 |\n| GFS | 4,138 | 4,250 | 2,361 |\n| Corporate\\tand\\tOther | 355 | 466 | 426 |\n| Total\\tConsolidated\\tRevenues | $9,123 | $9,241 | $6,596 |\n\n# Integrated\tFinancial\tSolutions\t(\"IFS\")\n\nThe\tIFS\tsegmen...",
+            "result_length": 14407
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "non-us currencies",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'non-us currencies'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "foreign currency",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"section_id\": \"37\",\n    \"section_title\": \"Section 38: The\\tfollowing\\tsummarizes\\tthe\\taggregate\\tmaturities\\tof\\tour\\tdebt\\tand\\tcapital\\tleases\",\n    \"snippet\": \"...denominated\\tforeign\\tcurrency\\texchange\\tforward\\tcontracts\\ttotaling\\t\\u20ac999\\tmillion\\tand\\ta\\tGBP-denominated\\tforeign currency\\texchange\\tforward\\tcontract\\tof\\t\\u00a3298\\tmillion,\\twhich\\twere\\tdesignated\\tas\\ta\\tnet\\tinvestment\\thedge\\tof\\tits\\ti...\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 470
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "currency",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"section_id\": \"4\",\n    \"section_title\": \"Section 5: # Corporate\\tand\\tOther\\tSegment\",\n    \"snippet\": \"...\\tincluding\\tthe\\tFederal\\tDeposit\\tInsurance\\tCorporation\\t(\\\"FDIC\\\"),\\tthe\\tOffice\\tof\\tthe Comptroller\\tof\\tthe\\tCurrency\\t(\\\"OCC\\\"),\\tthe\\tBoard\\tof\\tGovernors\\tof\\tthe\\tFederal\\tReserve\\tSystem\\t(\\\"FRB\\\"),\\tthe\\tNational\\tCredit\\tUnion\\tAd...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"5\",\n    \"section_title\": \"Section 6: Our\\tfinancial\\tinstitution\\tclients\\toper...",
+            "result_length": 2067
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "8"
+            },
+            "result": "Section ID: 8\nTitle: Section 9: # Privacy\tlaws\tand\tregulations,\tsuch\tas\tthe\tGDPR,\trequire\tFIS\tto\tadopt\tnew\tbusin\nType: text\nLevel: 1\n\nContent:\n\n# Privacy\tlaws\tand\tregulations,\tsuch\tas\tthe\tGDPR,\trequire\tFIS\tto\tadopt\tnew\tbusiness\tpractices\tand\tcontractual\tprovisions\tin\texisting\tand\tnew\tcontracts\twhich\tmay require\ttransitional\tand\tincremental\texpenses\twhich\tmay\timpact\tour\tfuture\toperating\tresults.\n\nNew\tprivacy\tlaws,\tsuch\tas\tthe\tGDPR,\tcontinue\tto\tdevelop\tin\tways\twe\tcannot\tpredict.\tPrivacy\tlaws\tmay\tb...",
+            "result_length": 12697
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [],
+        "assistant_content": "26%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "26%",
+    "total_tool_calls": 9,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 51270,
+    "total_output_tokens": 194
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "example_id": "docfinqa_test_19",
+  "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+  "expected_answer": "1.6",
+  "model_answer": "Perfect! I found the employee table. Now I can calculate the ratio of total flight attendants to total maintenance personnel.\n\nFrom the table:\n- Flight Attendants: 26,900 (24,700 mainline + 2,200 regional)\n- Maintenance personnel: 16,900 (14,900 mainline + 2,000 regional)\n\nRatio = 26,900 / 16,900 = 1.59\n\n1.59",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 7117,
+    "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "flight attendants maintenance personnel employees",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'flight attendants maintenance personnel employees'",
+            "result_length": 79
+          }
+        ],
+        "assistant_content": "I'll help you find the ratio of total flight attendants to total maintenance personnel. Let me search for this information in the document."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "flight attendants",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'flight attendants'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "TWU Fleet Service",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'TWU Fleet Service'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "5"
+            },
+            "result": "Section ID: 5\nTitle: Section 6: | TWU | Fleet\\tService\\tClerks | 3,400 | 2019 |\nType: text\nLevel: 1\n\nContent:\n| TWU | Fleet\\tService\\tClerks | 3,400 | 2019 |\n| TWU | Dispatchers | 100 | 2019 |\n| Communications\\tWorkers\\tof\\tAmerica\\t(CWA) | Passenger\\tService | 3,900 | Initial\\tContract\\tin\\tNegotiation |\n| Piedmont:\\t^(3) |  |  |  |\n| ALPA | Pilots | 400 | 2024 |\n| AFA | Flight\\tAttendants | 200 | 2019 |\n| International\\tBrotherhood\\tof\\tTeamsters\\t(IBT) | Mechanics | 300 | 2021 |\n| IBT | Stock...",
+            "result_length": 6189
+          }
+        ],
+        "assistant_content": "Let me read the section that mentions TWU and Fleet Service Clerks from the outline:"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "AFA Flight Attendants mechanics maintenance",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'AFA Flight Attendants mechanics maintenance'",
+            "result_length": 73
+          }
+        ],
+        "assistant_content": "Good! I can see some employee numbers in this section. Let me search for more complete information about all employee categories, particularly looking for a table with flight attendants and maintenance personnel."
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "union employees covered agreement",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'union employees covered agreement'",
+            "result_length": 63
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "4"
+            },
+            "result": "Section ID: 4\nTitle: Section 5: In\taddition\tto\tprice\tcompetition,\tairlines\tcompete\tfor\tmarket\tshare\tby\tincreasin\nType: text\nLevel: 1\n\nContent:\nIn\taddition\tto\tprice\tcompetition,\tairlines\tcompete\tfor\tmarket\tshare\tby\tincreasing\tthe\tsize\tof\ttheir\troute\tsystem\tand\tthe\tnumber\tof\tmarkets\tthey\tserve. The\tAmerican\tEagle\tregional\tcarriers\tincrease\tthe\tnumber\tof\tmarkets\twe\tserve\tby\tflying\tto\tlower\tdemand\tmarkets\tand\tproviding\tconnections\tat\tour hubs.\tMany\tof\tour\tcompetitors\talso\town\tor\thave\tagreements\twith...",
+            "result_length": 6266
+          }
+        ],
+        "assistant_content": "Let me look at sections around section 5 to find the complete employee table:"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I found the employee table. Now I can calculate the ratio of total flight attendants to total maintenance personnel.\n\nFrom the table:\n- Flight Attendants: 26,900 (24,700 mainline + 2,200 regional)\n- Maintenance personnel: 16,900 (14,900 mainline + 2,000 regional)\n\nRatio = 26,900 / 16,900 = 1.59\n\n1.59",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I found the employee table. Now I can calculate the ratio of total flight attendants to total maintenance personnel.\n\nFrom the table:\n- Flight Attendants: 26,900 (24,700 mainline + 2,200 regional)\n- Maintenance personnel: 16,900 (14,900 mainline + 2,000 regional)\n\nRatio = 26,900 / 16,900 = 1.59\n\n1.59",
+    "total_tool_calls": 7,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 49562,
+    "total_output_tokens": 703
+  }
+}

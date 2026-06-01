@@ -1,0 +1,74 @@
+{
+  "example_id": "docfinqa_test_25",
+  "question": "what was the greatest provision for income taxes , in millions?",
+  "expected_answer": "829",
+  "model_answer": "829",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 5052,
+    "question": "what was the greatest provision for income taxes , in millions?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "provision for income taxes",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'provision for income taxes'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "provision",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"9\",\n    \"section_title\": \"Section 10: The\\tCompany\\tmust\\tsuccessfully\\tmanage\\tfrequent\\tproduct\\tintroductions\\tand\\ttransiti\",\n    \"snippet\": \"...ts\\tand\\tcomponents\\tthat\\thave\\tbeen\\tcancelled.\\tAlthough\\tthe\\tCompany\\tbelieves\\tits\\tinventory\\tand related\\tprovisions\\tare\\tcurrently\\tadequate,\\tgiven\\tthe\\trapid\\tand\\tunpredictable\\tpace\\tof\\tproduct\\tobsolescence\\tin\\tthe\\tcomp...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"11\",\n    \"section_title\": \"...",
+            "result_length": 4271
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "28"
+            },
+            "result": "Section ID: 28\nTitle: Section 29: | Net\\tsales | $19,315 | $13,931 | $8,279 |\nType: text\nLevel: 1\n\nContent:\n| Net\\tsales | $19,315 | $13,931 | $8,279 |\n| Cost\\tof\\tsales\\t(2) | 13,717 | 9,889 | 6,022 |\n| Gross\\tmargin | 5,598 | 4,042 | 2,257 |\n| Operating\\texpenses: |  |  |  |\n| Research\\tand\\tdevelopment\\t(2) | 712 | 535 | 491 |\n| Selling,\\tgeneral,\\tand\\tadministrative\\t(2) | 2,433 | 1,864 | 1,430 |\n| Restructuring\\tcosts | \u2014 | \u2014 | 23 |\n| Total\\toperating\\texpenses | 3,145 | 2,399 | 1,944 |\n| ...",
+            "result_length": 2860
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [],
+        "assistant_content": "829",
+        "final_response": true
+      }
+    ],
+    "final_answer": "829",
+    "total_tool_calls": 3,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 13759,
+    "total_output_tokens": 64
+  }
+}

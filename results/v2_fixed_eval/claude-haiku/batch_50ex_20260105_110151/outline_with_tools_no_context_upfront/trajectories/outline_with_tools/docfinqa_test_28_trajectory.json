@@ -1,0 +1,252 @@
+{
+  "example_id": "docfinqa_test_28",
+  "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+  "expected_answer": "3876875",
+  "model_answer": "Based on my search through the document, I found the following information about shares of common stock issued to employees:\n\nFrom Section 10 (Price Range section), the document states:\n\n\"Between January 2003 and December 2004, we issued an aggregate of 98,161 shares of common stock to 11 former employees and one current employee upon exercise of vested stock options.\"\n\nHowever, the document does not provide a breakdown of these 98,161 shares by individual year (2004 vs. 2003). The only figure provided is the combined total for the two-year period from January 2003 through December 2004.\n\n98,161",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "in 2004 and 2003 , what were the total shares of common stock that were issued to employees?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 58158\nSections/Pages: 126\n\nStructure:\n  [0] Section 1: Table\tof\tContents\n  [1] Section 2: Portions\tof\tthe\tregistrant's\tdefinitive\tproxy\tstatement\tfor\tthe\t2005\tAnnual\tMeet\n  [2] Section 3: With\tlimited\texceptions,\twe\tare\tnot\ta\tparty\tto\tthe\tactual\ttrades\tthat\toccur\ton\to\n  [3] Section 4: \u2022\tCommon\tliquidity\tpool\t\u2014\tThe\tlarger\tcapital\tpool\tcreated\tby\tthe\tcommon\tcurrency\n  [4] Section 5: Greater\tTrading\tAccuracy.\tOur\telectronic\ttra...",
+            "result_length": 4654
+          }
+        ],
+        "assistant_content": "I'll help you find the information about shares of common stock issued to employees in 2004 and 2003. Let me start by exploring the document structure."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares common stock issued employees 2004 2003",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'shares common stock issued employees 2004 2003'",
+            "result_length": 76
+          }
+        ],
+        "assistant_content": "Now let me search for information about shares issued to employees in 2004 and 2003."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued employees stock options",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'shares issued employees stock options'",
+            "result_length": 67
+          }
+        ],
+        "assistant_content": "Let me try a different search approach:"
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "employee stock compensation equity",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'employee stock compensation equity'",
+            "result_length": 64
+          }
+        ],
+        "assistant_content": "Let me search for employee compensation or equity compensation:"
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock-based compensation",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"45\",\n    \"section_title\": \"Section 46: \\u2022\\tPlan\\t1:\\tUnder\\tthis\\tplan,\\tthe\\tbroker-dealer\\tpays\\ta\\tfixed\\tmonthly\\tfee\\tfor\\ttradin\",\n    \"snippet\": \"...issued\\tSFAS\\tNo.\\t123(R),\\t\\\"Share-Based\\tPayment,\\\"\\twhich\\tis\\ta\\trevision\\tof\\tSFAS\\tNo.\\t123,\\t\\\"Accounting\\tfor\\tStock-Based Compensation,\\\"\\tand\\tsupersedes\\tAPB\\tOpinion\\tNo.\\t25,\\t\\\"Accounting\\tfor\\tStock\\tIssued\\tto\\tEmployees,\\\"\\tand\\trequires\\tthat\\t...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"sectio...",
+            "result_length": 967
+          }
+        ],
+        "assistant_content": "Let me try searching for stock-based compensation:"
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "45"
+            },
+            "result": "Section ID: 45\nTitle: Section 46: \u2022\tPlan\t1:\tUnder\tthis\tplan,\tthe\tbroker-dealer\tpays\ta\tfixed\tmonthly\tfee\tfor\ttradin\nType: text\nLevel: 1\n\nContent:\n\n\u2022\tPlan\t1:\tUnder\tthis\tplan,\tthe\tbroker-dealer\tpays\ta\tfixed\tmonthly\tfee\tfor\ttrading\tU.S.\thigh-grade\tcorporate\tbonds,\twhich\tprovides\tthe\tCompany\twith\ta\trecurring revenue\tstream.\tIn\texchange\tfor\tpaying\tthe\tfixed\tmonthly\tfee,\tthe\tbroker-dealer\tpays\tvariable\tfees\tper\ttrade\tthat\tare\tlower\tthan\tthose\tin\tthe\tstandard\ttransaction fee\tplan.\tThere\tis\tno\tcap\ton\tthe...",
+            "result_length": 11969
+          }
+        ],
+        "assistant_content": "Good! Let me read section 45 which mentions accounting for stock issued to employees:"
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stockholders equity note 9",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'stockholders equity note 9'",
+            "result_length": 56
+          }
+        ],
+        "assistant_content": "This section mentions accounting standards but not the specific numbers. Let me search for stockholders' equity or note 9 which was referenced:"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "restricted stock units RSU issued",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'restricted stock units RSU issued'",
+            "result_length": 63
+          }
+        ],
+        "assistant_content": "Let me search for restricted stock or RSU:"
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "common stock issued",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'common stock issued'",
+            "result_length": 49
+          }
+        ],
+        "assistant_content": "Let me try searching for \"common stock issued\":"
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "shares issued 2004 2003",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'shares issued 2004 2003'",
+            "result_length": 53
+          }
+        ],
+        "assistant_content": "Let me try a broader search for \"shares issued\":"
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "employee",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"7\",\n    \"section_title\": \"Section 8: Post-trade\\tprocessing,\\twhich\\tis\\tan\\timportant\\tpart\\tof\\tthe\\ttrading\\tcycle,\\tgenerall\",\n    \"snippet\": \"...nvestors.\\\"\\n\\n# Board\\tof\\tDirectors\\n\\n\\t\\t\\t\\t\\t\\tWe\\tcurrently\\thave\\tnine\\tdirectors,\\teight\\tof\\twhom\\tare\\tnot\\tour\\temployees.\\tOf\\tthe\\teight\\tnon-employee\\tdirectors,\\ttwo\\tare\\temployees\\tof\\tentities\\tthat\\tare\\taffiliates\\tof broker-...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"8\",\n    \"section_t...",
+            "result_length": 6229
+          }
+        ],
+        "assistant_content": "Let me search for \"employee\" more broadly:"
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "10"
+            },
+            "result": "Section ID: 10\nTitle: Section 11: # Price\tRange\nType: text\nLevel: 1\n\nContent:\n\n# Price\tRange\n\n\t\t\t\t\t\tOur\tcommon\tstock\tcommenced\ttrading\ton\tthe\tNASDAQ\tNational\tMarket\tunder\tthe\tsymbol\t\"MKTX\"\ton\tNovember\t5,\t2004.\tPrior\tto\tthat\tdate,\tthere\twas\tno\tpublic market\tfor\tour\tcommon\tstock.\tOn\tNovember\t4,\t2004,\tthe\tregistration\tstatement\trelating\tto\tour\tinitial\tpublic\toffering\twas\tdeclared\teffective\tby\tthe\tSEC.\tThe\thigh\tand low\tbid\tinformation\tfor\tour\tcommon\tstock,\tas\treported\tby\tNASDAQ,\twas\tas\tfollows:\n\n\t\t\t...",
+            "result_length": 4771
+          }
+        ],
+        "assistant_content": "Great! I found a reference in section 10 that mentions shares issued to employees. Let me read that section:"
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "Stock-Based Employee Compensation",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'Stock-Based Employee Compensation'",
+            "result_length": 63
+          }
+        ],
+        "assistant_content": "Good! I found information about shares issued to employees between January 2003 and December 2004 (98,161 shares total). However, I need to find the breakdown by year (2004 and 2003 separately). Let me search for more specific information about stock-based employee compensation:"
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "21"
+            },
+            "result": "Section ID: 21\nTitle: Section 22: # Net\tOperating\tLoss\tCarryforwards\nType: text\nLevel: 1\n\nContent:\n# Net\tOperating\tLoss\tCarryforwards\n\n\t\t\t\t\t\tA\tnet\toperating\tloss\tcarryforward\tenables\ta\tcompany\tto\tapply\tnet\toperating\tlosses\tincurred\tduring\ta\tcurrent\tperiod\tagainst\ta\tfuture\tperiod's\tprofits\tin\torder\tto\treduce tax\tliability\tin\tthose\tfuture\tperiods.\tIn\tperiods\twhen\ta\tcompany\tis\tgenerating\toperating\tlosses,\tits\tnet\toperating\tloss\tcarryforward\twill\tincrease.\tThe\tincome\ttax\teffect\tof the\tnet\toperating\t...",
+            "result_length": 12072
+          }
+        ],
+        "assistant_content": "Let me read section 21 which mentioned \"Stock-Based Employee Compensation\":"
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "restricted stock granted vested",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'restricted stock granted vested'",
+            "result_length": 61
+          }
+        ],
+        "assistant_content": "This section discusses stock-based compensation accounting but doesn't give the specific number of shares issued. Let me search for information about restricted stock or RSU grants:"
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Based on my search through the document, I found the following information about shares of common stock issued to employees:\n\nFrom Section 10 (Price Range section), the document states:\n\n\"Between January 2003 and December 2004, we issued an aggregate of 98,161 shares of common stock to 11 former employees and one current employee upon exercise of vested stock options.\"\n\nHowever, the document does not provide a breakdown of these 98,161 shares by individual year (2004 vs. 2003). The only figure provided is the combined total for the two-year period from January 2003 through December 2004.\n\n98,161"
+      }
+    ],
+    "final_answer": "Based on my search through the document, I found the following information about shares of common stock issued to employees:\n\nFrom Section 10 (Price Range section), the document states:\n\n\"Between January 2003 and December 2004, we issued an aggregate of 98,161 shares of common stock to 11 former employees and one current employee upon exercise of vested stock options.\"\n\nHowever, the document does not provide a breakdown of these 98,161 shares by individual year (2004 vs. 2003). The only figure provided is the combined total for the two-year period from January 2003 through December 2004.\n\n98,161",
+    "total_tool_calls": 15,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 140346,
+    "total_output_tokens": 1513
+  }
+}

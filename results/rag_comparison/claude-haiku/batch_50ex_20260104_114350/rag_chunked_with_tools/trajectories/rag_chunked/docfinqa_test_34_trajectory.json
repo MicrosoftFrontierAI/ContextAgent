@@ -1,0 +1,72 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "Perfect! I now have the data I need. Looking at the chunks, I can see this is showing data for different years. Let me identify which year's data is being presented in Chunk 1087:\n\nFrom Chunk 1086 and 1087, I can see:\n- Total securities available for sale: $48,568 million (from Chunk 1086)\n- Total securities held to maturity: $12,450 million (from Chunk 1087)\n\nThe total carrying amount of investment securities = $48,568 + $12,450 = $61,018 million\n\nPercentage of securities held to maturity = ($12,450 / $61,018) \u00d7 100 = 20.4%\n\nLet me verify this calculation:\n$12,450 \u00f7 $61,018 = 0.20397... = 20.4%\n\n20.4%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9673,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities held to maturity total carrying amount",
+              "max_results": 10
+            },
+            "result": "No matches found for 'securities held to maturity total carrying amount'",
+            "result_length": 72
+          },
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "total investment securities carrying amount held to maturity available for sale",
+              "num_results": 10
+            },
+            "result": "Found 10 similar excerpts:\n\n\n--- Chunk 1070 (similarity: 0.228) ---\n,\tand\t(iii)\tqualitative\t(judgmental)\treserves.\tSee Note\t6\tPurchased\tLoans\tfor\tadditional\tALLL\tinformation.\tThe\treserve calculation\tand\tdetermination\tprocess\tis\tdependent\ton\tthe\tuse\tof\tkey assumptions.\tKey\treserve\tassumptions\tand\testimation\tprocesses\treact\tto\tand\tare influenced\tby\tobserved\tchanges\tin\tloan\tportfolio\tperformance\texperience,\tthe financial\tstrength\tof\tthe\tborrower,\tand\teconomic\tconditions.\tKey\treserve assumptions\tare...",
+            "result_length": 8603
+          }
+        ],
+        "assistant_content": "I need to find information about the total carrying amount of investment securities and specifically the securities held to maturity. Let me search for more detailed information about investment securities."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 1087,
+              "context_chunks": 3
+            },
+            "result": "Chunks 1084 to 1090 (target: 1087):\n\n\n--- Chunk 1084 ---\n |  |\n| SECURITIES\\tAVAILABLE\\tFOR\\tSALE |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |\n| US\\tTreasury\\tand\\tgovernment\\tagencies | \\t\\t $2,868 | \\t\\t $245 |  |  | $3,113 |\n| Residential\\tmortgage-backed |  |  |  |  |  |\n| Agency | \\t 25,844 | 952 |  | $(12) | \\t 26,784 |\n| Non-agency | 6,102 | 314 |  | (309) | 6,107 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 602 | 31 |  |  | 633 |\n| Non-agency | 3,055 | 210 |  | (1)...",
+            "result_length": 4422
+          }
+        ],
+        "assistant_content": "Good! I found relevant information in Chunk 1087. I can see:\n- Total securities held to maturity: $12,450 million\n- Total securities available for sale: $48,568 million\n\nLet me get more context to confirm these are the complete totals and calculate the percentage."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [],
+        "assistant_content": "Perfect! I now have the data I need. Looking at the chunks, I can see this is showing data for different years. Let me identify which year's data is being presented in Chunk 1087:\n\nFrom Chunk 1086 and 1087, I can see:\n- Total securities available for sale: $48,568 million (from Chunk 1086)\n- Total securities held to maturity: $12,450 million (from Chunk 1087)\n\nThe total carrying amount of investment securities = $48,568 + $12,450 = $61,018 million\n\nPercentage of securities held to maturity = ($12,450 / $61,018) \u00d7 100 = 20.4%\n\nLet me verify this calculation:\n$12,450 \u00f7 $61,018 = 0.20397... = 20.4%\n\n20.4%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "Perfect! I now have the data I need. Looking at the chunks, I can see this is showing data for different years. Let me identify which year's data is being presented in Chunk 1087:\n\nFrom Chunk 1086 and 1087, I can see:\n- Total securities available for sale: $48,568 million (from Chunk 1086)\n- Total securities held to maturity: $12,450 million (from Chunk 1087)\n\nThe total carrying amount of investment securities = $48,568 + $12,450 = $61,018 million\n\nPercentage of securities held to maturity = ($12,450 / $61,018) \u00d7 100 = 20.4%\n\nLet me verify this calculation:\n$12,450 \u00f7 $61,018 = 0.20397... = 20.4%\n\n20.4%",
+    "total_tool_calls": 3,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 28056,
+    "total_output_tokens": 528
+  }
+}

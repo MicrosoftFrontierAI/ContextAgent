@@ -1,0 +1,161 @@
+{
+  "example_id": "docfinqa_test_51",
+  "question": "what was the percentage change in the weighted-average estimated fair value of employee stock options granted during from 2013 to 2014",
+  "expected_answer": "15.8%",
+  "model_answer": "15.8%",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 4403,
+    "question": "what was the percentage change in the weighted-average estimated fair value of employee stock options granted during from 2013 to 2014",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "weighted-average estimated fair value of employee stock options granted",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'weighted-average estimated fair value of employee stock options granted'",
+            "result_length": 101
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "employee stock options granted",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'employee stock options granted'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: # UNITED\\tSTATES\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\tif\\tdisclosure\\tof\\tdelinquent\\tfilers\\tpursuant\\tto\\tItem\\t405\\to\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: Systems:\\tSystems\\tincludes:\\t(i)\\tthe\\tradio\\tnetwork\\tcore\\tand\\tcentral\\tprocessing\\tsof\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: This\\tfocus\\tprovides\\tus\\twith\\tthe\\tleadership\\tpos...",
+            "result_length": 7197
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "43"
+            },
+            "result": "Section ID: 43\nTitle: Section 44: | Other\\tgovernment\\tbonds | \u2014 | 42 | 42 |\nType: text\nLevel: 1\n\nContent:\n| Other\\tgovernment\\tbonds | \u2014 | 42 | 42 |\n| Corporate\\tbonds | \u2014 | 336 | 336 |\n| Mortgage-backed\\tbonds | \u2014 | 15 | 15 |\n| Commingled\\tbond\\tfunds | \u2014 | 1,862 | 1,862 |\n| Commingled\\tshort-term\\tinvestment\\tfunds | \u2014 | 96 | 96 |\n| Total\\tinvestment\\tsecurities | $1,430 | $4,634 | $6,064 |\n| Accrued\\tincome\\treceivable |  |  | 7 |\n| Fair\\tvalue\\tplan\\tassets |  |  | $6,071 |\n\nThe\ttable\tabove...",
+            "result_length": 2613
+          },
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "48"
+            },
+            "result": "Section ID: 48\nTitle: Section 49: |  |  | 2014 |  | 2013 |\nType: text\nLevel: 1\n\nContent:\n\n|  |  | 2014 |  | 2013 |\n| :--- | :--- | :--- | :--- | :--- |\n| December\\t31 | Gross\\nCarrying\\nAmount | Accumulated\\nAmortization | Gross\\nCarrying\\nAmount | Accumulated\\nAmortization |\n| Intangible\\tassets: |  |  |  |  |\n| Completed\\ttechnology | $37 | $27 | $24 | $24 |\n| Patents | 8 | 4 | 8 | 3 |\n| Customer-related | 15 | 8 | 6 | 6 |\n| Other\\tintangibles | 17 | 15 | 15 | 14 |\n|  | $77 | $54 | $53 | $47 |...",
+            "result_length": 4078
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "weighted-average estimated fair value",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'weighted-average estimated fair value'",
+            "result_length": 67
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "fair value of employee stock options",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'fair value of employee stock options'",
+            "result_length": 66
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "employee stock options",
+              "max_results": 10
+            },
+            "result": "No results found for query: 'employee stock options'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "stock options",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"section_id\": \"40\",\n    \"section_title\": \"Section 41: Beginning\\tJanuary\\t1,\\t2012,\\tthe\\tCompany\\tmay\\tmake\\tan\\tadditional\\tdiscretionary\\t401(\",\n    \"snippet\": \"...ion\\tis\\tbased\\ton\\tthe\\tCompany's\\tfuture\\texpectation\\tof\\tdividend\\tpayouts.\\tThe\\texpected\\tlife\\tof\\temployee\\tstock options\\trepresents\\tthe\\taverage\\tof\\tthe\\tcontractual\\tterm\\tof\\tthe\\toptions\\tand\\tthe\\tweighted-average\\tvesting\\tperi...\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 459
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "40"
+            },
+            "result": "Section ID: 40\nTitle: Section 41: Beginning\tJanuary\t1,\t2012,\tthe\tCompany\tmay\tmake\tan\tadditional\tdiscretionary\t401(\nType: text\nLevel: 1\n\nContent:\n\nBeginning\tJanuary\t1,\t2012,\tthe\tCompany\tmay\tmake\tan\tadditional\tdiscretionary\t401(k)\tplan\tmatching\tcontribution\tto\teligible\temployees.\tFor\tthe\tyears\tended December\t31,\t2014,\t2013,\tand\t2012\tthe\tCompany\tmade\tno\tdiscretionary\tmatching\tcontributions.\n\n# 8.\t\t\t\tShare-Based\tCompensation\tPlans\tand\tOther\tIncentive\tPlans\n\n# Stock\tOptions,\tStock\tAppreciation\tRights...",
+            "result_length": 6333
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [],
+        "assistant_content": "15.8%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "15.8%",
+    "total_tool_calls": 10,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 61671,
+    "total_output_tokens": 225
+  }
+}

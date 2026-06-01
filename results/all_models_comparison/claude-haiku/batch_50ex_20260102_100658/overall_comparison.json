@@ -1,0 +1,40 @@
+{
+  "config": {
+    "strategies": [
+      "full_compressed",
+      "outline_with_tools"
+    ],
+    "max_examples": 50,
+    "max_context_tokens": 32000,
+    "model": "dev-anthropic-claude-haiku-4-5",
+    "split": "test",
+    "use_llm_judge": true,
+    "judge_model": "dev-gpt-4o-mini-2024-07-18-chat-completions",
+    "experiment_name": "batch_50ex_20260102_100658",
+    "started_at": "2026-01-02T10:06:58.129011"
+  },
+  "results": {
+    "full_compressed_baseline": {
+      "accuracy": 0.16,
+      "exact_match": 0.02,
+      "numeric_match": 0.02,
+      "avg_latency_ms": 3329.2813777923584,
+      "avg_tool_calls": 0.0
+    },
+    "outline_with_tools_context_upfront": {
+      "accuracy": 0.08,
+      "exact_match": 0.0,
+      "numeric_match": 0.0,
+      "avg_latency_ms": 23971.48386001587,
+      "avg_tool_calls": 14.46
+    },
+    "outline_with_tools_no_context_upfront": {
+      "accuracy": 0.2,
+      "exact_match": 0.0,
+      "numeric_match": 0.0,
+      "avg_latency_ms": 24730.35611152649,
+      "avg_tool_calls": 12.8
+    }
+  },
+  "completed_at": "2026-01-02T10:51:52.790178"
+}

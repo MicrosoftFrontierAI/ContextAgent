@@ -1,0 +1,191 @@
+{
+  "example_id": "docfinqa_test_82",
+  "question": "for equity investment balances including unfunded commitments what was the change in millions between december 31 , 2014 and december 31 , 2013/",
+  "expected_answer": "-85",
+  "model_answer": "793",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document content and have tools to search and read specific sections.\n\nGuidelines:\n- First check the provided content for answers\n- Use search_document to find specific information\n- Use read_section to get detailed content from a section\n- Use get_document_structure to understand the document layout\n- Reference specific sections when answering\n- Be thorough and accurate",
+    "initial_context_length": 48229,
+    "question": "for equity investment balances including unfunded commitments what was the change in millions between december 31 , 2014 and december 31 , 2013/",
+    "tools_available": [
+      "get_document_structure",
+      "search_document",
+      "read_section",
+      "get_section_around"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "equity investment balances including unfunded commitments change between December 31, 2014 and December 31, 2013",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "equity investment balances including unfunded commitments",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: # $1.80\\tCumulative\\tConvertible\\tPreferred\\tStock\\t-\\tSeries\\tB,\\tpar\\tvalue\\t$1.00\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: |  | Consolidated\\\\tBalance\\\\tSheet\\\\tReview | 39 |\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: |  | Note\\\\t23\\\\tParent\\...",
+            "result_length": 27075
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "equity investment balances",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "equity investment balances including unfunded commitments change",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "equity investment balances including unfunded commitments December 31, 2014",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "equity investment balances including unfunded commitments December 31, 2013",
+              "max_results": 5
+            },
+            "result": "[]",
+            "result_length": 2
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "2"
+            },
+            "result": "Section: Section 3: |  | Consolidated\\tBalance\\tSheet\\tReview | 39 |\nType: text\n\n|  | Consolidated\\tBalance\\tSheet\\tReview | 39 |\n|  | Off-Balance\\tSheet\\tArrangements\\tAnd\\tVariable\\tInterest\\tEntities | 49 |\n|  | Fair\\tValue\\tMeasurements | 50 |\n|  | Business\\tSegments\\tReview | 50 |\n|  | Critical\\tAccounting\\tEstimates\\tAnd\\tJudgments | 61 |\n|  | Status\\tOf\\tQualified\\tDefined\\tBenefit\\tPension\\tPlan | 65 |\n|  | Recourse\\tAnd\\tRepurchase\\tObligations | 67 |\n|  | Risk\\tManagement | 69 |\n|  | 2...",
+            "result_length": 2749
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "5"
+            },
+            "result": "Section: Section 6: | 104 | Bank\\tNotes,\\tSenior\\tDebt\\tand\\tSubordinated\\tDebt | \\t174 |\nType: text\n\n| 104 | Bank\\tNotes,\\tSenior\\tDebt\\tand\\tSubordinated\\tDebt | \\t174 |\n| 105 | Capital\\tSecurities\\tof\\ta\\tSubsidiary\\tTrust | \\t175 |\n| 106 | Perpetual\\tTrust\\tSecurities\\tSummary | \\t175 |\n| 107 | Summary\\tof\\tReplacement\\tCapital\\tCovenants\\tof\\tPerpetual\\tTrust\\tSecurities | \\t176 |\n| 108 | Summary\\tof\\tContractual\\tCommitments\\tof\\tPerpetual\\tTrust\\tSecurities | \\t176 |\n| 109 | Reconciliatio...",
+            "result_length": 6722
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "24"
+            },
+            "result": "Section: Section 25: a\tresult\tof\tgrowth\tin\tcommercial\tand\tcommercial\treal\testate loans.\nType: text\n\na\tresult\tof\tgrowth\tin\tcommercial\tand\tcommercial\treal\testate loans.\n\n\u2022\tTotal\tconsumer\tlending\tdecreased\t$2.0\tbillion,\tor\t3%,\tdue\tto\n\nlower\thome\tequity,\teducation\tand\tresidential\tmortgage\tloans, partially\toffset\tby\tgrowth\tin\tautomobile\tloans.\n\n\u2022\tTotal\tdeposits\tincreased\tby\t$11.3\tbillion,\tor\t5%,\tto\t$232\tbillion\tat December\t31,\t2014\tcompared\twith\tDecember\t31,\t2013,\tdriven\tby growth\tin\ttransaction\tdepo...",
+            "result_length": 4949
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "8"
+            },
+            "result": "Section: Section 9: additional\tdiscussion\tof\tcapital\tadequacy\trequirements,\twe\trefer\tyou\tto\tthe Capi\nType: text\n\n\nadditional\tdiscussion\tof\tcapital\tadequacy\trequirements,\twe\trefer\tyou\tto\tthe Capital\tportion\tof\tthe\tConsolidated\tBalance\tSheet\tReview\tsection\tof\tItem\t7\tof this\tReport\tand\tto\tNote\t20\tRegulatory\tMatters\tin\tthe\tNotes\tTo\tConsolidated Financial\tStatements\tin\tItem\t8\tof\tthis\tReport.\n\nIn\taddition\tto\tthese\tregulatory\tcapital\trequirements,\tPNC\tis\tsubject\tto\tthe Federal\tReserve's\tcapital\tplan\tru...",
+            "result_length": 19738
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "68"
+            },
+            "result": "Section: Section 69: (a) Other\tcommitments\tare\tfunding\tcommitments\tthat\tcould\tpotentially\trequire\tper\nType: text\n\n(a) Other\tcommitments\tare\tfunding\tcommitments\tthat\tcould\tpotentially\trequire\tperformance\tin\tthe\tevent\tof\tdemands\tby\tthird\tparties\tor\tcontingent\tevents.\tLoan\tcommitments\tare\treported\tnet\tof\tsyndications, assignments\tand\tparticipations.\n\n(b) Includes\t$5.2\tbillion\tof\tstandby\tletters\tof\tcredit\tthat\tsupport\tremarketing\tprograms\tfor\tcustomers'\tvariable\trate\tdemand\tnotes.\n\n(c) Reinsurance\ta...",
+            "result_length": 5290
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [],
+        "assistant_content": "793",
+        "final_response": true
+      }
+    ],
+    "final_answer": "793",
+    "total_tool_calls": 12,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 324958,
+    "total_output_tokens": 285
+  }
+}

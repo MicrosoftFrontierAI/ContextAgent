@@ -1,0 +1,224 @@
+{
+  "example_id": "docfinqa_test_50",
+  "question": "what percentage of the outstanding options were from plans approved by security holders?",
+  "expected_answer": "99.5%",
+  "model_answer": "0",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 5352,
+    "question": "what percentage of the outstanding options were from plans approved by security holders?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "percentage of the outstanding options were from plans approved by security holders"
+            },
+            "result": "No results found for query: 'percentage of the outstanding options were from plans approved by security holders'",
+            "result_length": 112
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "outstanding options plans approved by security holders"
+            },
+            "result": "No results found for query: 'outstanding options plans approved by security holders'",
+            "result_length": 84
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "outstanding options"
+            },
+            "result": "No results found for query: 'outstanding options'",
+            "result_length": 49
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "list_all_sections",
+            "arguments": {},
+            "result": "[\n  {\n    \"id\": \"0\",\n    \"title\": \"Section 1: Table\\tof\\tContents\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"1\",\n    \"title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\thas\\tsubmitted\\telectronically\\tand\\tp\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"2\",\n    \"title\": \"Section 3: # FORWARD-LOOKING\\tSTATEMENTS\",\n    \"level\": 1\n  },\n  {\n    \"id\": \"3\",\n    \"title\": \"Section 4: \\u2022the\\timposition\\tof\\ta\\ttransaction\\ttax\\tor\\tuser\\tfee\\ton\\tfutures\\tand\\toptions\\ton\\tfutur\",\n    \"level\":...",
+            "result_length": 8661
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "plans approved by security holders"
+            },
+            "result": "No results found for query: 'plans approved by security holders'",
+            "result_length": 64
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "approved by security holders"
+            },
+            "result": "No results found for query: 'approved by security holders'",
+            "result_length": 58
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "options approved by security holders"
+            },
+            "result": "No results found for query: 'options approved by security holders'",
+            "result_length": 66
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "options plans"
+            },
+            "result": "No results found for query: 'options plans'",
+            "result_length": 43
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "options"
+            },
+            "result": "[\n  {\n    \"section_id\": \"1\",\n    \"section_title\": \"Section 2: Indicate\\tby\\tcheck\\tmark\\twhether\\tthe\\tregistrant\\thas\\tsubmitted\\telectronically\\tand\\tp\",\n    \"snippet\": \"...ence Part\\tIII\\n\\n# ANNUAL\\tREPORT\\tON\\tFORM\\t10-K\\n\\n# INDEX\\n\\n# PART\\tI\\n\\n# Certain\\tTerms\\n\\nAll\\treferences\\tto\\t\\\"options\\\"\\tor\\t\\\"options\\tcontracts\\\"\\tin\\tthe\\ttext\\tof\\tthis\\tdocument\\trefer\\tto\\toptions\\ton\\tfutures\\tcontracts.\\n\\nUnless...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"3\",\n    \"section...",
+            "result_length": 4356
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "security holders"
+            },
+            "result": "No results found for query: 'security holders'",
+            "result_length": 46
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "plans"
+            },
+            "result": "[\n  {\n    \"section_id\": \"6\",\n    \"section_title\": \"Section 7: # Competition\\tin\\tour\\tDerivatives\\tBusiness\",\n    \"snippet\": \"...\\tdesignated\\tclearing\\torganization\\tfrom\\tthe\\tCFTC.\\tIt\\tis\\tcurrently\\tawaiting\\tapproval\\tfrom\\tthe\\tSEC.\\tIt\\tplans\\tto\\tclear\\tinterest rate\\tproducts\\ttraded\\ton\\tNYSE\\tLiffe\\tU.S.,\\tNYSE's\\tfutures\\texchange,\\twith\\tthe\\tabilit...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"11\",\n    \"section_title\": \"Section 12: \\u2022take\\tgreater\\tadvantage\\tof\\...",
+            "result_length": 4296
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "outstanding options plans approved"
+            },
+            "result": "No results found for query: 'outstanding options plans approved'",
+            "result_length": 64
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "outstanding options plans"
+            },
+            "result": "No results found for query: 'outstanding options plans'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "outstanding options percentage"
+            },
+            "result": "No results found for query: 'outstanding options percentage'",
+            "result_length": 60
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "outstanding options were from plans approved by security holders"
+            },
+            "result": "No results found for query: 'outstanding options were from plans approved by security holders'",
+            "result_length": 94
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "0"
+      }
+    ],
+    "final_answer": "0",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 100599,
+    "total_output_tokens": 276
+  }
+}

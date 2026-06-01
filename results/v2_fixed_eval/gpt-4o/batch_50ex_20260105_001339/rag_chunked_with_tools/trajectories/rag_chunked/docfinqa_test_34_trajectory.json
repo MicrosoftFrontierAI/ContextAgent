@@ -1,0 +1,131 @@
+{
+  "example_id": "docfinqa_test_34",
+  "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+  "expected_answer": "16.93%",
+  "model_answer": "20.5%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9673,
+    "question": "what percentage of the total carrying amount of investment securities is the securities held to maturity?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "total carrying amount of investment securities",
+              "max_results": 5
+            },
+            "result": "No matches found for 'total carrying amount of investment securities'",
+            "result_length": 69
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities held to maturity",
+              "max_results": 5
+            },
+            "result": "No matches found for 'securities held to maturity'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "percentage of the total carrying amount of investment securities is the securities held to maturity",
+              "num_results": 5
+            },
+            "result": "Found 5 similar excerpts:\n\n\n--- Chunk 1070 (similarity: 0.329) ---\n,\tand\t(iii)\tqualitative\t(judgmental)\treserves.\tSee Note\t6\tPurchased\tLoans\tfor\tadditional\tALLL\tinformation.\tThe\treserve calculation\tand\tdetermination\tprocess\tis\tdependent\ton\tthe\tuse\tof\tkey assumptions.\tKey\treserve\tassumptions\tand\testimation\tprocesses\treact\tto\tand\tare influenced\tby\tobserved\tchanges\tin\tloan\tportfolio\tperformance\texperience,\tthe financial\tstrength\tof\tthe\tborrower,\tand\teconomic\tconditions.\tKey\treserve assumptions\tare\t...",
+            "result_length": 4295
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "total carrying amount of investment securities",
+              "max_results": 10
+            },
+            "result": "No matches found for 'total carrying amount of investment securities'",
+            "result_length": 69
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "investment securities",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 359,\n    \"snippet\": \"...\\t3.7\\tyears\\tat December\\t31,\\t2011.\\n\\nWe\\testimate\\tthat,\\tat\\tDecember\\t31,\\t2012,\\tthe\\teffective\\tduration\\tof\\tinvestment securities\\twas\\t2.3\\tyears\\tfor\\tan\\timmediate\\t50\\tbasis\\tpoints\\tparallel\\tincrease\\tin interest\\trates\\tand\\t2.2\\tyears\\tfo...\"\n  },\n  {\n    \"chunk_id\": 1089,\n    \"snippet\": \"...ehensive\\tincome\\tincluded\\tpretax gains\\tof\\t$89\\tmillion\\tfrom\\tderivatives\\tused\\tto\\thedge\\tthe\\tpurchase\\tof\\tinvestment securities\\tclass...",
+            "result_length": 1181
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 1089,
+              "context_chunks": 2
+            },
+            "result": "Chunks 1087 to 1091 (target: 1089):\n\n\n--- Chunk 1087 ---\ny\\tand\\tgovernment\\tagencies | \\t\\t $221 | \\t\\t $40 |  |  | $261 |\n| Residential\\tmortgage-backed\\t(agency) | 4,761 | 131 |  | $(1) | 4,891 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,332 | 50 |  |  | 1,382 |\n| Non-agency | 3,467 | 108 |  | (2) | 3,573 |\n| Asset-backed | 1,251 | 14 |  | (3) | 1,262 |\n| State\\tand\\tmunicipal | 671 | 31 |  |  | 702 |\n| Other\\tdebt | 363 | 16 |  |  | 379 |\n| Total\\tsecurities\\theld\\tto\\tmatu...",
+            "result_length": 3172
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 1087,
+              "context_chunks": 2
+            },
+            "result": "Chunks 1085 to 1089 (target: 1087):\n\n\n--- Chunk 1085 ---\n$2,031 |  | $(426) | $51,052 |\n| SECURITIES\\tHELD\\tTO\\tMATURITY |  |  |  |  |  |\n| Debt\\tsecurities |  |  |  |  |  |\n| US\\tTreasury\\tand\\tgovernment\\tagencies | \\t\\t $230 | \\t\\t $47 |  |  | $277 |\n| Residential\\tmortgage-backed\\t(agency) | 4,380 | 202 |  |  | 4,582 |\n| Commercial\\tmortgage-backed |  |  |  |  |  |\n| Agency | 1,287 | 87 |  |  | 1,374 |\n| Non-agency | 2,582 | 85 |  |  | 2,667 |\n| Asset-backed | 858 | 5 |  |  | 863 |\n| State\\t...",
+            "result_length": 3172
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "20.5%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "20.5%",
+    "total_tool_calls": 7,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 46563,
+    "total_output_tokens": 182
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "example_id": "docfinqa_test_1",
+  "question": "what percentage of total facilities as measured in square feet are leased?",
+  "expected_answer": "14%",
+  "model_answer": "Not disclosed",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with the document structure/outline. You MUST use the provided tools to access the actual content.\n\nAvailable tools:\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n- list_all_sections: Get all section IDs and titles\n\nGuidelines:\n1. First understand what information you need\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 5748,
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "tools_available": [
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities square feet leased"
+            },
+            "result": "No results found for query: 'facilities square feet leased'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities square feet"
+            },
+            "result": "No results found for query: 'facilities square feet'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased facilities"
+            },
+            "result": "No results found for query: 'leased facilities'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased"
+            },
+            "result": "[\n  {\n    \"section_id\": \"3\",\n    \"section_title\": \"Section 4: \\u2022Security.\\tThrough\\tour\\texpertise\\tin\\thardware\\tand\\tsoftware,\\twe\\tare\\table\\tto\\tembed\\t\",\n    \"snippet\": \"...ration\\tcoupled\\twith\\tthe\\tlowest\\tpower consumption,\\twhich\\tenables\\tsmaller\\tform\\tfactors.\\tIn\\t2015,\\twe\\treleased\\tour\\t6th\\tgeneration\\tIntel\\u00ae\\tCore\\u2122\\tprocessor,\\tformerly\\tcode-named\\tSkylake.\\n\\nWe\\talso\\toffer\\tfeatures\\tdes...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"4\",\n    \"sec...",
+            "result_length": 1775
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "facilities"
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: # ITEM\\t1. BUSINESS\",\n    \"snippet\": \"...chnology,\\tand\\tunlike\\tmany\\tsemiconductor\\tcompanies,\\twe\\tprimarily\\tmanufacture\\tour\\tproducts\\tin\\tour\\town\\tfacilities.\\tThis\\tin-house\\tmanufacturing capability\\tenables\\tus\\tto\\toptimize\\tperformance,\\tshorten\\tour\\ttime-to-mar...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"5\",\n    \"section_title\": \"Section 6: The\\tcomputing\\tindustry\\tcontinuously\\tevolves\\twith\\tnew\\tand\\...",
+            "result_length": 4306
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased square feet"
+            },
+            "result": "No results found for query: 'leased square feet'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "properties square feet"
+            },
+            "result": "No results found for query: 'properties square feet'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "ITEM 2. PROPERTIES"
+            },
+            "result": "No results found for query: 'ITEM 2. PROPERTIES'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "major facilities"
+            },
+            "result": "No results found for query: 'major facilities'",
+            "result_length": 46
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total square feet"
+            },
+            "result": "No results found for query: 'total square feet'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "12"
+            },
+            "result": "Section ID: 12\nTitle: Section 13: \u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\nType: text\nLevel: 1\n\nContent:\n\u2022increases\tin\texpenses\tnot\tdeductible\tfor\ttax\tpurposes,\tincluding\timpairments\tof\tgoodwill;\n\n\u2022changes\tin\tavailable\ttax\tcredits;\n\n\u2022changes\tin\ttax\tlaws\tor\ttheir\tinterpretation,\tincluding\tchanges\tin\tthe\tU.S.\tto\tthe\ttaxation\tof\tmanufacturing\tenterprises\tand\tof\tnon-U.S.\tincome\tand expenses;\n\n\u2022changes\tin\tU.S.\tgenerally\taccepted\taccounting\tprinciples;\tand\n\n\u2022our...",
+            "result_length": 6000
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "square feet leased facilities"
+            },
+            "result": "No results found for query: 'square feet leased facilities'",
+            "result_length": 59
+          }
+        ]
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "square feet"
+            },
+            "result": "No results found for query: 'square feet'",
+            "result_length": 41
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased property"
+            },
+            "result": "No results found for query: 'leased property'",
+            "result_length": 45
+          }
+        ]
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "leased and owned"
+            },
+            "result": "No results found for query: 'leased and owned'",
+            "result_length": 46
+          }
+        ]
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Not disclosed"
+      }
+    ],
+    "final_answer": "Not disclosed",
+    "total_tool_calls": 15,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 77769,
+    "total_output_tokens": 257
+  }
+}

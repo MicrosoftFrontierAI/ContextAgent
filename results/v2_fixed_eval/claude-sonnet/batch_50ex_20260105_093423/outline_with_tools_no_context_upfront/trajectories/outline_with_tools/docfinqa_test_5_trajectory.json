@@ -1,0 +1,246 @@
+{
+  "example_id": "docfinqa_test_5",
+  "question": "what percent of total recourse debt is current?",
+  "expected_answer": "10%",
+  "model_answer": "Let me search for more specific information about the breakdown of recourse debt between current and long-term portions.",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what percent of total recourse debt is current?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 159864\nSections/Pages: 342\n\nStructure:\n  [0] Section 1: Table\tof\tContents\n  [1] Section 2: Indicate\tby\tcheck\tmark\tif\tthe\tRegistrant\tis\tnot\trequired\tto\tfile\treports\tpursuan\n  [2] Section 3: | ITEM\\t\\t7.\\tMANAGEMENT'S\\tDISCUSSION\\tAND\\tANALYSIS\\tOF\\tFINANCIAL\\tCONDITION\\\n  [3] Section 4: \u2022our\tability\tto\tcompete\tin\tmarkets\twhere\twe\tdo\tbusiness;\n  [4] Section 5: # ITEM\t1. BUSINESS\n  [5] Section 6: We\troutinely\tencounter\tand\taddr...",
+            "result_length": 10585
+          }
+        ],
+        "assistant_content": "I'll help you find the percentage of total recourse debt that is current. Let me start by exploring the document structure."
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "recourse debt current",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'recourse debt current'",
+            "result_length": 51
+          }
+        ],
+        "assistant_content": "Now let me search for information about recourse debt to find the relevant data."
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "recourse debt",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"93\",\n    \"section_title\": \"Section 94: |  | December\\t31,<br>2010 | 2009 |\",\n    \"snippet\": \"...te\\toption\\tagreements\\tin\\tan\\taggregate\\tnotional\\tprincipal\\tamount\\tof\\tapproximately\\t$4.3\\tbillion\\ton\\tnon-recourse debt\\toutstanding\\tat\\tDecember\\t31,\\t2010.\\tThe\\tswap\\tagreements\\teconomically\\tchange\\tthe\\tvariable\\tinterest\\trat...\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 400
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "total recourse",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"95\",\n    \"section_title\": \"Section 96: |  | (in\\\\tmillions) |\",\n    \"snippet\": \"...ourse\\tdebt\\tto\\tcash\\tflow\\tratio,\\tcalculated\\tquarterly,\\twhich\\tprovides\\tthat\\tthe\\tratio\\tof\\tthe\\tCompany's\\ttotal recourse\\tdebt\\tto\\tthe\\tCompany's\\tadjusted\\toperating\\tcash\\tflow\\tmust\\tnot\\texceed\\ta\\tmaximum\\tat\\tany\\ttime\\tof\\tcalcula...\",\n    \"section_type\": \"text\"\n  }\n]",
+            "result_length": 394
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "recourse debt maturity schedule",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'recourse debt maturity schedule'",
+            "result_length": 61
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "debt maturity 2011",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'debt maturity 2011'",
+            "result_length": 48
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "debt scheduled maturity",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'debt scheduled maturity'",
+            "result_length": 53
+          }
+        ],
+        "assistant_content": "Let me search for debt tables and schedules:"
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "current portion debt",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'current portion debt'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "long-term debt current",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'long-term debt current'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "indebtedness",
+              "max_results": 15
+            },
+            "result": "[\n  {\n    \"section_id\": \"5\",\n    \"section_title\": \"Section 6: We\\troutinely\\tencounter\\tand\\taddress\\trisks,\\tsome\\tof\\twhich\\tmay\\tcause\\tour\\tfuture\\tres\",\n    \"snippet\": \"...osure\\tcontrols\\tand\\tinternal\\tcontrols\\tover\\tfinancial\\treporting;\\n\\n\\u2022risks\\trelated\\tto\\tour\\thigh\\tlevel\\tof\\tindebtedness;\\n\\n\\u2022risks\\tassociated\\twith\\tour\\tability\\tto\\traise\\tneeded\\tcapital;\\n\\n\\u2022external\\trisks\\tassociated\\twith\\treve...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"19\"...",
+            "result_length": 5258
+          }
+        ],
+        "assistant_content": "Let me look at sections related to debt more broadly:"
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "31"
+            },
+            "result": "Section ID: 31\nTitle: Section 32: As\tof\tDecember\t31,\t2010,\twe\thad\tapproximately\t$19.7\tbillion\tof\toutstanding\tindeb\nType: text\nLevel: 1\n\nContent:\n\nAs\tof\tDecember\t31,\t2010,\twe\thad\tapproximately\t$19.7\tbillion\tof\toutstanding\tindebtedness\ton\ta\tconsolidated\tbasis,\tof\twhich\tapproximately\t$4.6\tbillion\twas recourse\tdebt\tof\tThe\tAES\tCorporation\tand\tapproximately\t$15.1\tbillion\twas\tnon-recourse\tdebt.\tIn\taddition,\twe\thave\toutstanding\tguarantees,\tletters\tof\tcredit,\tand\tother credit\tsupport\tcommitments\twhich\tar...",
+            "result_length": 4491
+          }
+        ],
+        "assistant_content": "Great! I found relevant information. Let me read section 31 which mentions the recourse debt amount:"
+      },
+      {
+        "turn": 12,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "recourse debt table schedule",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'recourse debt table schedule'",
+            "result_length": 58
+          }
+        ],
+        "assistant_content": "Good! Now I need to find more specific information about the current portion of recourse debt. Let me search for balance sheet information or debt tables:"
+      },
+      {
+        "turn": 13,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "parent company debt",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'parent company debt'",
+            "result_length": 49
+          }
+        ]
+      },
+      {
+        "turn": 14,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "68"
+            },
+            "result": "Section ID: 68\nTitle: Section 69: \u2022causing\tus\tto\trecord\ta\tloss\tin\tthe\tevent\tthe\tlender\tforecloses\ton\tthe\tassets;\ta\nType: text\nLevel: 1\n\nContent:\n\u2022causing\tus\tto\trecord\ta\tloss\tin\tthe\tevent\tthe\tlender\tforecloses\ton\tthe\tassets;\tand\n\n\u2022triggering\tdefaults\tin\tour\toutstanding\tdebt\tat\tthe\tParent\tCompany.\n\nFor\texample,\tour\tsenior\tsecured\tcredit\tfacilities\tand\toutstanding\tdebt\tsecurities\tat\tthe\tParent\tCompany\tinclude\tevents\tof\tdefault\tfor\tcertain\tbankruptcy\trelated events\tinvolving\tmaterial\tsubsidiaries.\tI...",
+            "result_length": 14462
+          }
+        ],
+        "assistant_content": "Let me look at section 68 which mentioned \"current\" debt:"
+      },
+      {
+        "turn": 15,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "balance sheet debt liabilities",
+              "max_results": 15
+            },
+            "result": "No results found for query: 'balance sheet debt liabilities'",
+            "result_length": 60
+          }
+        ],
+        "assistant_content": "Good information, but I need to find the specific breakdown of recourse debt. Let me search for balance sheet or debt note information:"
+      },
+      {
+        "turn": 16,
+        "forced_final": true,
+        "assistant_content": "Let me search for more specific information about the breakdown of recourse debt between current and long-term portions."
+      }
+    ],
+    "final_answer": "Let me search for more specific information about the breakdown of recourse debt between current and long-term portions.",
+    "total_tool_calls": 15,
+    "model": "dev-anthropic-claude-sonnet-4-5",
+    "is_anthropic": true,
+    "total_input_tokens": 135381,
+    "total_output_tokens": 1246
+  }
+}

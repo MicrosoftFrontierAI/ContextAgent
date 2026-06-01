@@ -1,0 +1,152 @@
+{
+  "example_id": "docfinqa_test_31",
+  "question": "what percent of total contractual obligations is categorized as long term debt?",
+  "expected_answer": "45.10%",
+  "model_answer": "29%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 1875,
+    "question": "what percent of total contractual obligations is categorized as long term debt?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "total contractual obligations",
+              "max_results": 10
+            },
+            "result": "No matches found for 'total contractual obligations'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "long term debt",
+              "max_results": 10
+            },
+            "result": "No matches found for 'long term debt'",
+            "result_length": 37
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "total contractual obligations",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 160 (similarity: 0.340) ---\nionally,\twith\tthe\tlack\tof\ta\thip\tresurfacing\tproduct\twithin\tour\tU.S.\thip\tportfolio,\twe expect\tto\tface\ta\tcontinuing\tchallenge\tin\thip\tsales\tgrowth\twith\tthe\tadoption\tof\thip\tresurfacing\tin\tthe\tU.S.\tmarket.\n\nAs\ta\tresult\tof\tthe\tdisruptive\tfactors\tdiscussed\tabove,\twe\tsuffered\tcustomer\tlosses\tduring\t2008.\tWe\testimate\tthat\tthese\tcustomer\tlosses\treduced\tour\tknee\tand\thip\tmarket\tshare\tby\t1.5\tto\t2.0\tpercent\tas\tmeasured\tfrom\tfourth quarter\tresul...",
+            "result_length": 887
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "contractual obligations",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 160 (similarity: 0.346) ---\nionally,\twith\tthe\tlack\tof\ta\thip\tresurfacing\tproduct\twithin\tour\tU.S.\thip\tportfolio,\twe expect\tto\tface\ta\tcontinuing\tchallenge\tin\thip\tsales\tgrowth\twith\tthe\tadoption\tof\thip\tresurfacing\tin\tthe\tU.S.\tmarket.\n\nAs\ta\tresult\tof\tthe\tdisruptive\tfactors\tdiscussed\tabove,\twe\tsuffered\tcustomer\tlosses\tduring\t2008.\tWe\testimate\tthat\tthese\tcustomer\tlosses\treduced\tour\tknee\tand\thip\tmarket\tshare\tby\t1.5\tto\t2.0\tpercent\tas\tmeasured\tfrom\tfourth quarter\tresul...",
+            "result_length": 887
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_structure",
+            "arguments": {},
+            "result": "{\n  \"title\": \"Document\",\n  \"sections\": [\n    {\n      \"id\": \"0\",\n      \"title\": \"Section 1: # Table\\tof\\tContents\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"1\",\n      \"title\": \"Section 2: # PART\\tI\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"2\",\n      \"title\": \"Section 3: We\\tcontinued\\tto\\tmeet\\tour\\tobligations\\tunder\\tthe\\tDeferred\\tProsecution\\tAgreement\\t(\\\"\",\n      \"level\": 1\n    },\n    {\n      \"id\": \"3\",\n      \"title\": \"Section 4: We\\tutilize\\tour\\texclusive\\tTrabecular\\tMetalTM\\tTechno...",
+            "result_length": 6728
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "16"
+            },
+            "result": "Section: Section 17: # Orthopaedic\tSurgical\tProducts\t(OSP)\tActions\nType: text\n\n\n# Orthopaedic\tSurgical\tProducts\t(OSP)\tActions\n\nIn\tthe\tfirst\thalf\tof\t2008,\twe\tinitiated\tvoluntary\tproduct\trecalls\tof\tcertain\tOSP\tpatient\tcare\tproducts\tmanufactured\tat\tour\tDover,\tOhio\tfacility\tthat\twe\tdetermined\tdid\tnot\tmeet\tinternal\tquality\tstandards\tand\twe\ttemporarily suspended\tproduction\tand\tsales\tof\tcertain\tOSP\tproducts\tmanufactured\tat\tthe\tDover\tfacility.\tWe\testimate\tthat\tthese\tactions\tadversely\timpacted\t2008\tOSP\tr...",
+            "result_length": 6723
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "20"
+            },
+            "result": "Section: Section 21: | Total | 1,790.9 | 1,634.2 | 10 |\nType: text\n\n| Total | 1,790.9 | 1,634.2 | 10 |\n| Trauma | 122.9 | 117.1 | 5 |\n| Spine | 160.3 | 146.9 | 9 |\n| OSP\\tand\\tother | 202.9 | 178.3 | 14 |\n| Total | $2,277.0 | $2,076.5 | 10 |\n\nThe\tNexGen\tComplete\tKnee\tSolution\tproduct\tline,\tincluding\tthe\tGender\tSolutions\tKnee\tFemoral\tImplants,\tNexGen\tLPS-Flex\tKnee,\tNexGen\tTrabecular\tMetal\tTibial\tComponents,\tthe\tNexGen\tLCCK\tRevision\tKnee\tand\tthe\tNexGen CR-Flex\tKnee\tled\tknee\tsales.\tThe\tZimmer\tUnico...",
+            "result_length": 5755
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "23"
+            },
+            "result": "Section: Section 24: Concentration\tof\tcredit\trisk\twith\trespect\tto\ttrade\taccounts\treceivable\tis\tlimite\nType: text\n\n\nConcentration\tof\tcredit\trisk\twith\trespect\tto\ttrade\taccounts\treceivable\tis\tlimited\tdue\tto\tthe\tlarge\tnumber\tof\tcustomers\tand\ttheir\tdispersion\tacross\ta\tnumber\tof\tgeographic\tareas\tand\tby\tfrequent\tmonitoring\tof\tthe\tcreditworthiness\tof\tthe customers\tto\twhom\tcredit\tis\tgranted\tin\tthe\tnormal\tcourse\tof\tbusiness.\tHowever,\tessentially\tall\tof\tour\ttrade\treceivables\tare\tconcentrated\tin\tthe\tpublic\t...",
+            "result_length": 10152
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "25"
+            },
+            "result": "Section: Section 26: | Total\\tCurrent\\tLiabilities | 771.1 | 748.6 |\nType: text\n\n| Total\\tCurrent\\tLiabilities | 771.1 | 748.6 |\n| Other\\tlong-term\\tliabilities | 353.9 | 328.4 |\n| Long-term\\tdebt | 460.1 | 104.3 |\n| Total\\tLiabilities | 1,585.1 | 1,181.3 |\n| Commitments\\tand\\tContingencies\\t(Note\\t16) |  |  |\n| Minority\\tInterest | 3.6 | 2.8 |\n| Stockholders'\\tEquity: |  |  |\n| Common\\tstock,\\t$0.01\\tpar\\tvalue,\\tone\\tbillion\\tshares\\tauthorized, |  |  |\n| 253.7\\tmillion\\t(252.2\\tmillion\\tin\\t2...",
+            "result_length": 3174
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [],
+        "assistant_content": "29%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "29%",
+    "total_tool_calls": 9,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "is_anthropic": false,
+    "total_input_tokens": 50032,
+    "total_output_tokens": 170
+  }
+}

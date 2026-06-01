@@ -1,0 +1,104 @@
+{
+  "example_id": "docfinqa_test_19",
+  "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+  "expected_answer": "1.6",
+  "model_answer": "1.59",
+  "is_correct": true,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 843,
+    "question": "what is the ratio of the total flight attendants to total maintenance personnel",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "flight attendants"
+            },
+            "result": "No matches found for 'flight attendants'",
+            "result_length": 40
+          },
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "maintenance personnel"
+            },
+            "result": "No matches found for 'maintenance personnel'",
+            "result_length": 44
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "number of flight attendants",
+              "num_results": 5
+            },
+            "result": "Found 0 similar excerpts:\n",
+            "result_length": 26
+          },
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "number of maintenance personnel",
+              "num_results": 5
+            },
+            "result": "Found 1 similar excerpts:\n\n\n--- Chunk 753 (similarity: 0.153) ---\nlidated\tfinancial\tstatements\tof\tAmerican\tAirlines,\tInc.\tand\tIndependent\tAuditors'\tReport\tare\tfiled\tas\tpart\tof\tthis\treport:\n\n| The\tfollowing\tconsolidated\tfinancial\tstatements\tof\tAmerican\tAirlines,\tInc.\tand\tIndependent\tAuditors'\tReport\tare\tfiled\tas\tpart\tof\tthis\treport: |  |\n| :--- | :--- |\n|  | Page |\n| Report\\tof\\tIndependent\\tRegistered\\tPublic\\tAccounting\\tFirm | \\t136 |\n| Consolidated\\tStatements\\tof\\tOperations\\tfor\\tthe\\tYears...",
+            "result_length": 887
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "employees"
+            },
+            "result": "[\n  {\n    \"chunk_id\": 37,\n    \"snippet\": \"...route networks.\\tSee\\t\\\"Ticket\\tDistribution\\tand\\tMarketing\\tAgreements\\\"\\tabove\\tfor\\tfurther\\tdiscussion.\\n\\n# Employees\\tand\\tLabor\\tRelations\\n\\nThe\\t airline\\t business\\t is\\t labor\\t intensive....\"\n  },\n  {\n    \"chunk_id\": 38,\n    \"snippet\": \"...route networks.\\tSee\\t\\\"Ticket\\tDistribution\\tand\\tMarketing\\tAgreements\\\"\\tabove\\tfor\\tfurther\\tdiscussion.\\n\\n# Employees\\tand\\tLabor\\tRelations\\n\\nThe\\t airline\\t business\\t is\\t labor\\t intensive. I...",
+            "result_length": 2661
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 42,
+              "context_chunks": 2
+            },
+            "result": "Chunks 40 to 44 (target: 42):\n\n\n--- Chunk 40 ---\nMB\tproffers\tbinding\tarbitration\tto\tthe\tparties.\tEither party\tmay\tdecline\tto\tsubmit\tto\tbinding\tarbitration.\tIf\tarbitration\tis\trejected\tby\teither\tparty,\tan\tinitial\t30-day\t\"cooling\toff\"\tperiod\tcommences.\tFollowing\tthe conclusion\t of\t that\t30-day\t\"cooling\toff\"\tperiod,\t if\tno\tagreement\thas\tbeen\treached,\t\"self-help\"\t(as\tdescribed\tbelow)\tcan\tbegin\tunless\ta\tPresidential Emergency\tBoard\t(PEB)\tis\testablished.\tA\tPEB\texamines\tthe\tparties'\tpositions\tand\trecomm...",
+            "result_length": 3156
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [],
+        "assistant_content": "1.59",
+        "final_response": true
+      }
+    ],
+    "final_answer": "1.59",
+    "total_tool_calls": 6,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 8636,
+    "total_output_tokens": 152
+  }
+}

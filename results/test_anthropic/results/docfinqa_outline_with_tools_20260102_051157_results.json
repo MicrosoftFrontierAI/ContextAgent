@@ -1,0 +1,62 @@
+[
+  {
+    "example_id": "docfinqa_test_0",
+    "question": "what is the net change in net revenue during 2015 for entergy corporation?",
+    "expected_answer": "94",
+    "model_answer": "Perfect! I found the information I need. According to the document:\n\n- 2014 net revenue: $5,735 million\n- 2015 net revenue: $5,829 million\n\nThe net change in net revenue during 2015 for Entergy Corporation (Utility segment) is:\n$5,829 - $5,735 = $94 million\n\n94",
+    "is_correct": true,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.7,
+    "latency_ms": 34479.10666465759,
+    "input_tokens": 285518,
+    "output_tokens": 1226,
+    "tool_calls": 13,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 14,
+      "total_tool_calls": 13,
+      "tools_used": [
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  },
+  {
+    "example_id": "docfinqa_test_1",
+    "question": "what percentage of total facilities as measured in square feet are leased?",
+    "expected_answer": "14%",
+    "model_answer": "Based on my extensive search of the document, I was unable to find specific information about the percentage of total facilities measured in square feet that are leased. \n\nWhile the document contains an \"ITEM 2. PROPERTIES\" section that describes Intel's major facilities locations (including facilities in the U.S., Ireland, Israel, China, Malaysia, and Vietnam), the actual table or data showing:\n- Total square footage of facilities\n- Square footage of leased facilities\n- Square footage of owned facilities\n- The percentage calculation\n\n...does not appear to be included in the sections I was able to access, or the information is not present in this particular document.\n\n**Unable to determine**",
+    "is_correct": false,
+    "exact_match": false,
+    "numeric_match": false,
+    "semantic_similarity": 0.0,
+    "latency_ms": 26260.29682159424,
+    "input_tokens": 133922,
+    "output_tokens": 1647,
+    "tool_calls": 20,
+    "strategy_name": "outline_with_tools",
+    "strategy_config": {
+      "max_context_tokens": 32000
+    },
+    "error": null,
+    "trajectory_summary": {
+      "total_turns": 13,
+      "total_tool_calls": 20,
+      "tools_used": [
+        "search_document",
+        "read_section",
+        "get_section_preview",
+        "list_all_sections",
+        "get_document_stats"
+      ]
+    }
+  }
+]

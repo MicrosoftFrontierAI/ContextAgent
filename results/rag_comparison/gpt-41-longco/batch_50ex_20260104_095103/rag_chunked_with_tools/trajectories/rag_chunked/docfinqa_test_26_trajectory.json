@@ -1,0 +1,131 @@
+{
+  "example_id": "docfinqa_test_26",
+  "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+  "expected_answer": "61545",
+  "model_answer": "$42,441",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have been provided with relevant excerpts from a document that were retrieved based on semantic similarity. You also have tools to explore the document further.\n\nAvailable tools:\n- search_similar: Find more excerpts similar to a query\n- search_keyword: Search for specific keywords/phrases\n- get_chunk_context: Get surrounding content for a chunk\n- get_document_structure: See the document outline\n\nGuidelines:\n- Start with the provided excerpts\n- Use tools if you need more context or different information\n- Reference which excerpt/chunk contains relevant information\n- Be thorough - make multiple tool calls if needed",
+    "initial_context_length": 9551,
+    "question": "what would the fair value of total securities available for sale be without the fair value of securities classified as corporate stocks as of december 31 , 2012?",
+    "tools_available": [
+      "search_similar",
+      "search_keyword",
+      "get_chunk_context",
+      "get_document_structure",
+      "read_section"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "securities available for sale",
+              "max_results": 10
+            },
+            "result": "No matches found for 'securities available for sale'",
+            "result_length": 52
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "corporate stocks",
+              "max_results": 10
+            },
+            "result": "[\n  {\n    \"chunk_id\": 359,\n    \"snippet\": \"...\\tregulatory\\tcapital ratios.\\n\\nThe\\texpected\\tweighted-average\\tlife\\tof\\tinvestment\\tsecurities\\t(excluding\\tcorporate stocks\\tand\\tother)\\twas\\t4.0\\tyears\\tat\\tDecember\\t31,\\t2012\\tand\\t3.7\\tyears\\tat December\\t31,\\t2011.\\n\\nWe\\testimate\\tthat...\"\n  }\n]",
+            "result_length": 303
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 359,
+              "context_chunks": 3
+            },
+            "result": "Chunks 356 to 362 (target: 359):\n\n\n--- Chunk 356 ---\nr\t31,\t2011.\n\nWe\tevaluate\tour\tportfolio\tof\tinvestment\tsecurities\tin\tlight\tof\tchanging\tmarket conditions\tand\tother\tfactors\tand,\twhere\tappropriate,\ttake\tsteps\tintended\tto improve\tour\toverall\tpositioning.\tWe\tconsider\tthe\tportfolio\tto\tbe\twell-diversified and\tof\thigh\tquality.\tU.S.\tTreasury\tand\tgovernment\tagencies,\tagency\tresidential mortgage-backed\tand\tagency\tcommercial\tmortgage-backed\tsecurities collectively\trepresented\t59%\tof\tthe\tinvestment\tsecuri...",
+            "result_length": 4412
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "fair value of securities",
+              "max_results": 10
+            },
+            "result": "No matches found for 'fair value of securities'",
+            "result_length": 47
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_keyword",
+            "arguments": {
+              "keyword": "available for sale",
+              "max_results": 10
+            },
+            "result": "No matches found for 'available for sale'",
+            "result_length": 41
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_similar",
+            "arguments": {
+              "query": "fair value of total securities available for sale as of December 31, 2012",
+              "num_results": 5
+            },
+            "result": "Found 5 similar excerpts:\n\n\n--- Chunk 1029 (similarity: 0.222) ---\nd\tLTV\t(inclusive\tof\tCLTV\tfor\tsecond\tlien\tpositions).\n\n(e) Updated\tLTV\t(inclusive\tof\tCLTV\tfor\tsecond\tlien\tpositions)\tare\testimated\tusing\tmodeled\tproperty\tvalues.\tThese\tratios\tare\tupdated\tsemi-annually.\tThe\trelated\testimates\tand\tinputs\tare\tbased\tupon\tan\tapproach\tthat uses\ta\tcombination\tof\tthird-party\tAVMs,\tHPI\tindices,\tproperty\tlocation,\tinternal\tand\texternal\tbalance\tinformation,\torigination\tdata\tand\tmanagement\tassumptions.\tIn\tcase...",
+            "result_length": 4218
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "get_chunk_context",
+            "arguments": {
+              "chunk_id": 361,
+              "context_chunks": 2
+            },
+            "result": "Chunks 359 to 363 (target: 361):\n\n\n--- Chunk 359 ---\nder\tcurrently\teffective\tcapital\trules. In\taddition,\tthe\tamount\trepresenting\tthe\tcredit-related\tportion\tof\tOTTI\ton available\tfor\tsale\tsecurities\twould\treduce\tour\tearnings\tand\tregulatory\tcapital ratios.\n\nThe\texpected\tweighted-average\tlife\tof\tinvestment\tsecurities\t(excluding\tcorporate stocks\tand\tother)\twas\t4.0\tyears\tat\tDecember\t31,\t2012\tand\t3.7\tyears\tat December\t31,\t2011.\n\nWe\testimate\tthat,\tat\tDecember\t31,\t2012,\tthe\teffective\tduration\tof\tinvestme...",
+            "result_length": 3164
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [],
+        "assistant_content": "$42,441",
+        "final_response": true
+      }
+    ],
+    "final_answer": "$42,441",
+    "total_tool_calls": 7,
+    "model": "dev-gpt-41-longco-2025-04-14",
+    "is_anthropic": false,
+    "total_input_tokens": 41167,
+    "total_output_tokens": 178
+  }
+}

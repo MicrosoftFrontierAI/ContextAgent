@@ -1,0 +1,182 @@
+{
+  "example_id": "docfinqa_test_99",
+  "question": "what percentage of 2005 industrial packaging sales are containerboard sales?",
+  "expected_answer": "19%",
+  "model_answer": "38.2%",
+  "is_correct": false,
+  "trajectory": {
+    "system_prompt": "You are a financial analyst expert answering questions about SEC filings and financial documents.\n\nINSTRUCTIONS:\n1. Analyze the document context carefully\n2. Use available tools to search and explore the document if needed\n3. Perform any required calculations (percentages, ratios, growth rates, etc.)\n\nCRITICAL - ANSWER FORMAT:\n- Your FINAL answer must be ONLY the value/number requested\n- Do NOT include explanations, reasoning, or full sentences in your final answer\n- Just output the raw answer value\n\nEXAMPLES:\n- Question: \"What was the revenue growth rate?\" \u2192 \"15.3%\"\n- Question: \"What is the total operating expense?\" \u2192 \"42.5\"\n- Question: \"What percentage of revenue came from services?\" \u2192 \"34.2%\"\n- Question: \"What was the net change?\" \u2192 \"94\"\n\nRemember: Final answer = just the value, nothing else.\n\n\nYou are a helpful assistant that answers questions about documents.\n\nYou have NO document content or structure provided upfront. You MUST use tools to explore the document.\n\nAvailable tools:\n- get_document_outline: Get the document structure and section list (START HERE)\n- search_document: Find content matching a search query\n- read_section: Read full content of a specific section\n- get_section_preview: Get a preview of a section\n\nGuidelines:\n1. FIRST call get_document_outline to understand what's in the document\n2. Use search_document to find relevant sections\n3. Use read_section to get detailed content\n4. Synthesize information from multiple sections if needed\n5. Be thorough - make multiple tool calls if necessary",
+    "initial_context_length": 114,
+    "question": "what percentage of 2005 industrial packaging sales are containerboard sales?",
+    "tools_available": [
+      "get_document_outline",
+      "search_document",
+      "read_section",
+      "get_section_preview",
+      "list_all_sections",
+      "get_document_stats"
+    ],
+    "turns": [
+      {
+        "turn": 1,
+        "tool_calls": [
+          {
+            "tool_name": "get_document_outline",
+            "arguments": {},
+            "result": "=== DOCUMENT OUTLINE ===\nDocument: Document\nType: text\nEstimated words: 61181\nSections/Pages: 138\n\nStructure:\n  [0] Section 1: UNITED\tSTATES\n  [1] Section 2: Indicate\tby\tcheck\tmark\twhether\tthe\tregistrant\tis\ta\tshell\tcompany\t(as\tdefined\tin\t\n  [2] Section 3: In\tthe\tUnited\tStates\tat\tDecember\t31,\t2006,\tthe\tCompany\toperated\t18 pulp,\tpaper\ta\n  [3] Section 4: | Container\\tof\\tthe\\tAmericas | 3,628 | 3,578 | 2,821 |\n  [4] Section 5: Jerome\t N.\t Carter,\t 58,\t senior\t vice\t president-human\t resources\t sinc...",
+            "result_length": 5665
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "2005 industrial packaging sales",
+              "max_results": 5
+            },
+            "result": "No results found for query: '2005 industrial packaging sales'",
+            "result_length": 61
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "industrial packaging sales",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'industrial packaging sales'",
+            "result_length": 56
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "2005 containerboard sales",
+              "max_results": 5
+            },
+            "result": "No results found for query: '2005 containerboard sales'",
+            "result_length": 55
+          }
+        ]
+      },
+      {
+        "turn": 5,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "containerboard sales",
+              "max_results": 5
+            },
+            "result": "No results found for query: 'containerboard sales'",
+            "result_length": 50
+          }
+        ]
+      },
+      {
+        "turn": 6,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "industrial packaging",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"section_id\": \"8\",\n    \"section_title\": \"Section 9: (h)Includes\\ta\\tgain\\tof\\t$268\\tmillion\\tbefore\\ttaxes\\tand\\tminority\\tinterest\\t($90 milli\",\n    \"snippet\": \"...\\t accepted\\t in\\t the\\t United States.\\n\\nInternational\\tPaper\\toperates\\tin\\tsix\\tsegments:\\tPrinting\\tPapers,\\tIndustrial Packaging,\\t Consumer\\t Packaging,\\t Distribution,\\t Forest\\t Products\\t and Specialty\\tBusinesses\\tand\\tOther.\\n\\nThe\\tf...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"13\",\n    \"section_...",
+            "result_length": 1350
+          }
+        ]
+      },
+      {
+        "turn": 7,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "2005 sales",
+              "max_results": 5
+            },
+            "result": "No results found for query: '2005 sales'",
+            "result_length": 40
+          }
+        ]
+      },
+      {
+        "turn": 8,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "2005",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"section_id\": \"2\",\n    \"section_title\": \"Section 3: In\\tthe\\tUnited\\tStates\\tat\\tDecember\\t31,\\t2006,\\tthe\\tCompany\\toperated\\t18 pulp,\\tpaper\\ta\",\n    \"snippet\": \"...ncial\\t Condition and\\tResults\\tof\\tOperations.\\n\\n# SALES\\tVOLUMES\\tBY\\tPRODUCT\\n\\n# (Unaudited)\\n\\n|  | 2006 | 2005 | 2004 |\\n| :--- | :--- | :--- | :--- |\\n| Printing\\\\tPapers\\\\t(In\\\\tthousands\\\\tof\\\\ttons) |  |  |  |\\n| B...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"3\",\n    \"section_title\": \"Section 4: ...",
+            "result_length": 2141
+          }
+        ]
+      },
+      {
+        "turn": 9,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "2"
+            },
+            "result": "Section ID: 2\nTitle: Section 3: In\tthe\tUnited\tStates\tat\tDecember\t31,\t2006,\tthe\tCompany\toperated\t18 pulp,\tpaper\ta\nType: text\nLevel: 1\n\nContent:\nIn\tthe\tUnited\tStates\tat\tDecember\t31,\t2006,\tthe\tCompany\toperated\t18 pulp,\tpaper\tand\tpackaging\tmills,\t94\tconverting\tand\tpackaging\tplants,\t24 wood\tproducts\t facilities\tand\tsix\tspecialty\tchemicals\tplants.\tProduction facilities\tat\tDecember\t31,\t2006\tin\tEurope,\tAsia,\tLatin\tAmerica\tand\tSouth America\tincluded\tsix\tpulp,\tpaper\tand\tpackaging\tmills,\t51\tconverting\tand ...",
+            "result_length": 6740
+          }
+        ]
+      },
+      {
+        "turn": 10,
+        "tool_calls": [
+          {
+            "tool_name": "search_document",
+            "arguments": {
+              "query": "containerboard",
+              "max_results": 5
+            },
+            "result": "[\n  {\n    \"section_id\": \"3\",\n    \"section_title\": \"Section 4: | Container\\\\tof\\\\tthe\\\\tAmericas | 3,628 | 3,578 | 2,821 |\",\n    \"snippet\": \"...r\\\\tPackaging | 525 | 421 | 745 |\\n| Industrial\\\\tand\\\\tConsumer\\\\tPackaging | 5,420 | 5,072 | 4,615 |\\n| Containerboard | 1,816 | 1,937 | 2,090 |\\n| Bleached\\\\tPackaging\\\\tBoard | 1,503 | 1,264 | 1,000 |\\n| Coated\\\\tBristols...\",\n    \"section_type\": \"text\"\n  },\n  {\n    \"section_id\": \"13\",\n    \"section_title\": \"Section 14: # Net\\tLosses\\ton\\tSales\\tand\\tI...",
+            "result_length": 2098
+          }
+        ]
+      },
+      {
+        "turn": 11,
+        "tool_calls": [
+          {
+            "tool_name": "read_section",
+            "arguments": {
+              "section_id": "3"
+            },
+            "result": "Section ID: 3\nTitle: Section 4: | Container\\tof\\tthe\\tAmericas | 3,628 | 3,578 | 2,821 |\nType: text\nLevel: 1\n\nContent:\n| Container\\tof\\tthe\\tAmericas | 3,628 | 3,578 | 2,821 |\n| European\\tContainer\\t(Boxes) | 1,267 | 1,073 | 1,049 |\n| Other\\tIndustrial\\tand\\tConsumer\\tPackaging | 525 | 421 | 745 |\n| Industrial\\tand\\tConsumer\\tPackaging | 5,420 | 5,072 | 4,615 |\n| Containerboard | 1,816 | 1,937 | 2,090 |\n| Bleached\\tPackaging\\tBoard | 1,503 | 1,264 | 1,000 |\n| Coated\\tBristols | 410 | 411 | 435 |...",
+            "result_length": 6410
+          }
+        ]
+      },
+      {
+        "turn": 12,
+        "tool_calls": [],
+        "assistant_content": "38.2%",
+        "final_response": true
+      }
+    ],
+    "final_answer": "38.2%",
+    "total_tool_calls": 11,
+    "model": "dev-gpt-4o-2024-05-13-chat-completions",
+    "total_input_tokens": 46609,
+    "total_output_tokens": 227
+  }
+}
